@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-22 12:36:25",
+  "updated_at": "2026-11-29 12:57:26",
   "translation": {
     "engine": "kimi",
     "model": "moonshot-v1-8k",
     "enabled": true,
     "success_count": 0,
-    "fail_count": 385,
+    "fail_count": 333,
     "failed_examples": [
       "Inequality and Racial Backlash: Evidence from the Reconstruction Era and the Fre :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
       "How do majority groups respond to narrowing inequality in racially polarized env :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
@@ -887,12 +887,22 @@
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-international-economics",
         "matched_count": 12,
-        "total_in_issue": 17,
+        "total_in_issue": 18,
         "papers": [
           {
             "title_en": "Love-for-variety: with an application to an Armington model of competitive trade",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.jinteco.2026.104345",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易"
+            ]
+          },
+          {
+            "title_en": "Reshaping factory Asia: How did the US-China trade war affect the Asian-Pacific supply chain?",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jinteco.2026.104327",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
@@ -910,16 +920,6 @@
               "产业经济",
               "企业创新",
               "创新药"
-            ]
-          },
-          {
-            "title_en": "Reshaping factory Asia: How did the US-China trade war affect the Asian-Pacific supply chain?",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104327",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
             ]
           },
           {
@@ -965,6 +965,16 @@
             ]
           },
           {
+            "title_en": "Communication costs, direct flights and international trade",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jinteco.2026.104352",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易"
+            ]
+          },
+          {
             "title_en": "Trade shocks and human capital: Evidence from Brazil’s trade liberalization",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.jinteco.2026.104334",
@@ -1005,17 +1015,6 @@
               "国际贸易",
               "产业经济"
             ]
-          },
-          {
-            "title_en": "Persistent global growth differences and euro area adjustment: Real activity, trade and the real exchange rate",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104313",
-            "abstract_en": "Since the launch of the euro, the Euro Area has combined weak growth with persistent trade surpluses, a rising trade share, and the absence of a real exchange rate trend. In academic and policy debates, the Euro Area's trade surplus is often viewed as reflecting weak domestic aggregate demand. This paper argues that a purely demand-based view of the trade balance is incomplete. Using an estimated two-region framework, we find that slower productivity growth in the Euro Area has been a major driver of the trade surplus since 1999, while demand shocks play an important role in the rising trade balance following the global financial crisis. We further show that real exchange rate dynamics cannot be understood from productivity growth differentials and aggregate demand shocks alone, but also reflect longer-run shifts in trade patterns.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "国际经济"
-            ]
           }
         ],
         "error": null
@@ -1028,7 +1027,7 @@
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-development-economics",
         "matched_count": 12,
-        "total_in_issue": 35,
+        "total_in_issue": 33,
         "papers": [
           {
             "title_en": "Relative affluence and mental health: Evidence from quasi-random class assignments",
@@ -1072,6 +1071,17 @@
             ]
           },
           {
+            "title_en": "Religious rituals, livestock mobility and infectious diseases: Evidence from Eid al-Adha",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jdeveco.2026.103969",
+            "abstract_en": "Religious rituals often generate synchronized economic activity and large-scale movement of people and goods with important public health consequences. This paper studies the link between the Islamic festival of Eid al-Adha, which mandates ritual animal sacrifice, and livestock infections. Using a new country–product–month panel comprising sixty Muslim countries and three halal livestock categories from 2004 to 2019, we examine whether Eid related international trade exposure or domestic livestock circulation result in higher livestock infections. Results show that country–product pairs with greater historical exposure to live animal imports during Eid periods experience significantly larger increases in livestock infections around Eid. Health impacts dissipate rapidly, vanishing after two months. In contrast, estimates based on domestic mobility exposure are sensitive to alternative functional forms, regional composition, and road infrastructure measures, precluding robust inference about this channel. The findings document a previously underexplored channel through which large-scale religious rituals may influence animal health and disease transmission.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "创新药"
+            ]
+          },
+          {
             "title_en": "Mobile internet connectivity and household wealth in the Philippines",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.jdeveco.2026.103946",
@@ -1092,6 +1102,16 @@
             ]
           },
           {
+            "title_en": "Gas flaring, agricultural productivity and labor reallocation: Evidence from Nigeria",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jdeveco.2026.103947",
+            "abstract_en": "of the Paper This paper investigates the impact of natural gas flaring—a byproduct of oil production—on agricultural productivity in Nigeria. Using a panel dataset of Nigerian households from the Living Standards Measurement Study (LSMS) spanning 2012–2018, combined with geocoded data on monthly gas flaring volumes from oil fields, the study employs variation in the timing of interview surveys to assess effects of gas flaring during harvest and planting seasons. The analysis focuses on southern Nigeria, where oil production is concentrated, and leverages a 2010 policy reform (Local Content Act) that increased local onshore oil activities and thus gas flaring. The empirical strategy includes fixed effects (household, and region-by-month-by-year) to control for unobserved heterogeneity, weather variables (precipitation and temperature), and an instrumental variable approach using global oil price changes interacted with pre-sample flaring intensity to address endogeneity. Key outcomes measured are real crop yield per hectare and labor productivity (real agricultural output divided by worker-days). The findings reveal significant negative effects during the harvest season, particularly in rainy periods, but minimal impacts during planting. Mechanisms are explored through satellite data on air pollutants, showing elevated levels of black carbon, sulfur dioxide, and nitrogen dioxide in flaring areas. Robustness checks confirm the results against various confounders like conflicts, oil spills, and placebo tests. The paper contributes to literature on the impact of air pollution on worker productivity and crop yields and climate change impacts on agriculture, highlighting policy needs to mitigate environmental costs from extractive industries in developing countries.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
             "title_en": "FDI spillovers in history: Interwar Japanese “Zaikabo” investment in China's cotton spinning industry",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.jdeveco.2026.103925",
@@ -1103,13 +1123,13 @@
             ]
           },
           {
-            "title_en": "Gas flaring, agricultural productivity and labor reallocation: Evidence from Nigeria",
+            "title_en": "Trade liberalisation and intergenerational educational mobility in India",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jdeveco.2026.103947",
-            "abstract_en": "of the Paper This paper investigates the impact of natural gas flaring—a byproduct of oil production—on agricultural productivity in Nigeria. Using a panel dataset of Nigerian households from the Living Standards Measurement Study (LSMS) spanning 2012–2018, combined with geocoded data on monthly gas flaring volumes from oil fields, the study employs variation in the timing of interview surveys to assess effects of gas flaring during harvest and planting seasons. The analysis focuses on southern Nigeria, where oil production is concentrated, and leverages a 2010 policy reform (Local Content Act) that increased local onshore oil activities and thus gas flaring. The empirical strategy includes fixed effects (household, and region-by-month-by-year) to control for unobserved heterogeneity, weather variables (precipitation and temperature), and an instrumental variable approach using global oil price changes interacted with pre-sample flaring intensity to address endogeneity. Key outcomes measured are real crop yield per hectare and labor productivity (real agricultural output divided by worker-days). The findings reveal significant negative effects during the harvest season, particularly in rainy periods, but minimal impacts during planting. Mechanisms are explored through satellite data on air pollutants, showing elevated levels of black carbon, sulfur dioxide, and nitrogen dioxide in flaring areas. Robustness checks confirm the results against various confounders like conflicts, oil spills, and placebo tests. The paper contributes to literature on the impact of air pollution on worker productivity and crop yields and climate change impacts on agriculture, highlighting policy needs to mitigate environmental costs from extractive industries in developing countries.",
+            "url": "https://doi.org/10.1016/j.jdeveco.2026.103974",
+            "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
-              "创新药"
+              "国际贸易"
             ]
           },
           {
@@ -1127,26 +1147,6 @@
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.jdeveco.2026.103957",
             "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Machine learning and heterogeneity in food aid impacts: Foundations for improved targeting",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jdeveco.2026.103926",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "The grass is not always greener: The effects of local labor market information on search and employment",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jdeveco.2026.103915",
-            "abstract_en": "We examine how information about local labor market conditions shapes search and employment outcomes for Indian job seekers. Participants were randomly shown information about either job postings, job applicants, or both from a popular job portal for their preferred city and occupation. Treated respondents are more likely to be employed seven months later. This overall effect varies considerably by baseline employment status. Among the initially employed , treatments reduce search off the portal and increase employment, with suggestive evidence of higher persistence in baseline jobs. In contrast, among the initially unemployed , treatments increase search activity but do not raise employment. Employment gains are concentrated among job seekers with less optimistic beliefs about labor market conditions. These findings suggest that limited information about labor market fundamentals may contribute to job churn in lower-income countries. • An RCT provides real-time local labor market information to urban job seekers. • Information raises employment by 12% after seven months. • Employment gains are concentrated among initially employed job seekers. • Employed workers retain jobs; unemployed search more but don’t find jobs. • Suggestive evidence shows largest gains for workers with lower expectations.",
             "abstract_zh": "",
             "matched_topics": [
               "创新药"
@@ -1330,124 +1330,60 @@
         "query_name": "RAND Journal of Economics",
         "issn": "0741-6261",
         "resolved_name": "The RAND Journal of Economics",
-        "issue_title": "Volume 57, Issue 3",
+        "issue_title": "Volume 57, Issue 4",
         "issue_url": "https://onlinelibrary.wiley.com/journal/17562171",
-        "matched_count": 11,
-        "total_in_issue": 16,
+        "matched_count": 5,
+        "total_in_issue": 7,
         "papers": [
           {
-            "title_en": "Pulp Friction: The Value of Quantity Contracts in Decentralized Markets",
+            "title_en": "Managing Procurement Auction Failure: Bid Requirements or Reserve Prices?",
             "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70068",
-            "abstract_en": "ABSTRACT Firms in decentralized markets often trade using quantity contracts, agreements specifying quantity prior to the point of sale. These contracts are valuable because they provide quantity assurance, as trading frictions could prevent a buyer and seller from matching in the spot market. However, quantity contracts prevent sellers from optimally allocating production across buyers after market conditions realize. Using proprietary invoice data, we estimate a model of quantity contracts in the pulp and paper industry. The average value of a quantity contract is 10% of profits, but would be 55% larger if sellers could optimally allocate production after market conditions realize.",
+            "url": "https://doi.org/10.1111/1756-2171.70055",
+            "abstract_en": "ABSTRACT This paper examines bid requirements, where the government may cancel a procurement contract unless two or more bids are received. Using a first‐price auction model with endogenous entry, we compare the bid requirement and reserve price mechanisms in terms of auction failure and procurement costs. We find that, in comparison with bid requirements, reserve prices can reduce procurement costs and substantially lower failure probabilities, especially when entry costs are high or signals are sufficiently informative. Bid requirements are more likely to result in zero entry, while reserve prices can sustain positive entry under broader conditions.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Distributional Effect of Insurer Competition on Premiums: Evidence From the Employer‐Sponsored Health Insurance Market",
+            "title_zh": "",
+            "url": "https://doi.org/10.1111/1756-2171.70065",
+            "abstract_en": "ABSTRACT We study how insurer competition affects premiums for fully‐insured plans in the employer‐sponsored health insurance market. By utilizing quasi‐experimental variations induced by mergers among national insurers, we show that increased insurer concentration leads to higher premiums, but there exists substantial heterogeneity. In particular, we find that a increase in insurer concentration increases premiums for mid‐sized firms by but reduces premiums for large firms by . We explore additional sources of heterogeneity to shed light on the underlying mechanisms and conclude by discussing policy implications.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "产业经济"
+            ]
+          },
+          {
+            "title_en": "Demand Estimation with Text and Image Data",
+            "title_zh": "",
+            "url": "https://doi.org/10.1111/1756-2171.70052",
+            "abstract_en": "ABSTRACT We propose a demand estimation approach that leverages unstructured data to infer substitution patterns. Using pre‐trained deep learning models, we extract embeddings from product images and textual descriptions and incorporate them into a mixed logit demand model. This approach enables demand estimation even when researchers lack data on product attributes or when consumers value hard‐to‐quantify attributes such as visual design. Using a choice experiment, we show this approach substantially outperforms standard attribute‐based models at counterfactual predictions of second choices. We also apply it to 40 product categories offered on Amazon.com and consistently find that unstructured data are informative about substitution patterns.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Network Structure and the Efficiency Gains from Mergers: Evidence from U.S. Freight Railroads",
+            "title_zh": "",
+            "url": "https://doi.org/10.1111/1756-2171.70043",
+            "abstract_en": "ABSTRACT The trade‐off between market power and efficiency gains is central to antitrust analyses of mergers, but empirical evidence quantifying efficiencies remains limited. Using transaction‐level data from U.S. freight railroads (1985–2005), this article quantifies merger‐induced cost efficiencies, driven mainly by eliminating inter‐railroad interchange costs and reoptimization of routing and resource allocation within integrated networks. I develop a spatial equilibrium model with oligopolistic competition to assess equilibrium merger effects. Counterfactual analyses show mergers reduce shipment costs by 12.9% and prices by 8.8%. Markups increase by 7.2%, driven primarily by non‐merging firms reallocating resources away from regions where merged firms achieve large cost reductions.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "产业经济"
+            ]
+          },
+          {
+            "title_en": "Full Discretion is Inevitable",
+            "title_zh": "",
+            "url": "https://doi.org/10.1111/1756-2171.70051",
+            "abstract_en": "ABSTRACT This article studies a dynamic project‐selection game between a Principal and an Agent with conflicting interests. Only the Agent knows what projects are feasible. In each period before a project is selected, the Principal imposes a restriction set. The Agent can select any feasible project within this set, thereby ending the game. The Agent can also stay silent, in which case the game will proceed to the next period. Importantly, the Principal cannot commit to her future restriction sets. I show that when the Agent is sufficiently patient, the Principal fully delegates to the Agent in the unique equilibrium.",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易"
-            ]
-          },
-          {
-            "title_en": "The Incidence of Coarse Certification: Evidence From the ENERGY STAR Program",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70071",
-            "abstract_en": "ABSTRACT A coarse certification provides simple but incomplete information. Its rationale is to help consumers trade off dimensions of quality that are complex and lack salience. In imperfectly competitive markets, it may induce excess bunching at the certification requirement, crowd out quality, and facilitate price discrimination. Who will ultimately benefit from a coarse certification thus depends on the degree of market power firms can exercise as well as on consumers' sophistication in responding to such information. I use a structural econometric model of the U.S. appliance market to illustrate these insights using the ENERGY STAR certification as a case study.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "Welfare Effects of Trade Associations: The Case of the Chilean Salmon Export Industry",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70073",
-            "abstract_en": "ABSTRACT This article examines the welfare consequences of a trade association in an exporting country on consumers in destination countries. We estimate a structural model of the Chilean Salmon exporting industry that endogenizes firms' pricing and export decisions. Our results show that the trade association has a positive effect on consumer utility and involves higher marginal costs of production, consistent with higher quality products. Reduced form analysis estimates price effects associated with trade association membership of 3 to 8 percent. Our counterfactual analysis reveals that eliminating the trade association would reduce consumer welfare by 1.7 billion USD in destination countries.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "The Competitive Effects of Mergers with Cournot Competition",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70059",
-            "abstract_en": "ABSTRACT This article provides a full characterization of the competitive effects of horizontal mergers in the Cournot model with heterogeneous firms and constant marginal costs. We show that price effects depend only on the smaller merging firm's market share and the number of firms but are independent of the distribution of market shares among other firms. Standard concentration measures, instead, are often misleading. We also provide simple—yet general—closed‐form solutions for merger effects based on pre‐merger parameters. Moreover, we extend the model to study the combination of output and input market power and relate our results to the Merger Guidelines.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Market Effects of Brand Search Advertising",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70060",
-            "abstract_en": "ABSTRACT We study the market effects of sponsored search auctions for advertising space on searches for brands. In our model, firms simultaneously choose the price of their product and the bids for the advertising auctions triggered by their own and rivals' brand keywords search. In any symmetric equilibrium, each firm wins its own keyword auction, and relative to a no‐ads benchmark, online advertising raises the winning brand's marginal cost and ultimately market prices. Only in an environment with strong initial asymmetries do we find that brand advertising might be beneficial.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Nonlinear Pricing in Oligopoly: How Brand Preferences Shape Market Outcomes",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70061",
-            "abstract_en": "ABSTRACT We study oligopolistic competition by firms practicing second‐degree price discrimination. In line with the literature on demand estimation, our theory allows consumers' propensity to switch brands to vary with tastes for product quality. If low‐type consumers are sufficiently more (respectively, less) prone to switch brands than are high types, (i) quality provision is inefficiently low at the bottom (respectively, high at the top) of the product line, and (ii) informational rents are positive (respectively, negative) for high types and negative (respectively, positive) for low types. Interestingly, we show that an increase in the number of competing firms may decrease welfare (by tightening incentive constraints), so much so that monopoly may be welfare superior to oligopoly. Pure‐strategy equilibria fail to exist, resulting in price‐quality dispersion across firms, whenever the propensity to switch brands is sufficiently different across consumers types.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "Mergers in the Presence of Adverse Selection",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70070",
-            "abstract_en": "ABSTRACT In the presence of adverse selection, mergers can increase welfare through a reduction in inefficient sorting. I characterize the sorting externality internalized between merging firms in a tractable discrete choice model. Mergers benefit consumers when the firms are small, willingness to pay is moderately increasing in cost, and consumer costs are skewed. Applying the model to the non‐group health insurance market, 13% of potential mergers would improve consumer surplus. In markets where the sorting distortion exceeds $5 per person, nearly one‐third of mergers improve consumer surplus, highlighting the importance of considering adverse selection in merger evaluation.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "What Causes Geographic Variation in Drug Prescribing? Evidence from Physician Migration",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70069",
-            "abstract_en": "ABSTRACT In this article, we examine the importance of individual physicians in explaining the significant variation in prescription drug spending in Medicare Part D. By tracking prescribing behavior before and after physician relocations, we find that movers' prescribing converges toward the average of their new location. However, this convergence is far from complete, highlighting the importance of idiosyncratic physician‐specific factors. Overall, these physician‐specific factors explain about 60 to 70 percent of the cross‐sectional variation in prescription drug spending, suggesting that physicians are one of the most important supply‐side determinants of this variation. We investigate several potential mechanisms behind this partial convergence.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
-            ]
-          },
-          {
-            "title_en": "Cleaner but Volatile Energy? The Effect of Coal Plant Retirement on Market Competition in the Wholesale Electricity Market",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70064",
-            "abstract_en": "ABSTRACT The energy transition from coal to gas is reshaping the power sector to rely more on gas generation, which is cleaner but has more variable input costs. Using counterfactual analysis, I study the competitive effects of this transition, by considering several transition paths that differ in the types of firms involved in retiring coal plants and investing in gas plants. I show that the variable nature of the marginal cost of gas generation creates an environment in which market power could increase after the transition. However, the transition's impact on competition depends on the characteristics of the firms investing in new gas generation; the adverse impact is mitigated under a well‐planned transition that leads to a more competitive industry structure.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Price Discrimination With Manipulable Observables",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70058",
-            "abstract_en": "ABSTRACT This article studies price discrimination by a seller who uses data on observables that buyers can control (or manipulate) at a cost. If the seller's discriminatory prices are offered covertly, equilibrium market segmentation is always coarse, resulting in limited price discrimination. In contrast, if prices must be transparently posted, every buyer pays a personalized price in equilibrium, though this does not always reduce buyer or social welfare. The analysis sheds new light on calls for transparency in how sellers utilize consumer data to customize prices and highlights potential issues with assessing welfare using (only) observed prices, pricing conduct, and market coverage.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "Output Quality, Productivity, and Demand: Evidence from the Chinese Steel Industry",
-            "title_zh": "",
-            "url": "https://doi.org/10.1111/1756-2171.70063",
-            "abstract_en": "ABSTRACT Unobserved objective output quality complicates the analysis of firm productivity and demand because higher‐quality products entail higher costs but offer greater consumption benefits. Using a panel of firms with output quality data, we decompose quantity‐based productivity into fundamental productivity and the costs of quality, and separate the demand residual into fundamental demand and quality benefits. Fundamental demand accounts for most revenue variation, whereas quality's revenue‐enhancing benefits are largely offset by its costs. During the 2008 global financial crisis, shifts in quality diverged from changes in fundamental productivity and demand, highlighting the role of quality in assessing firm and industry performance.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
             ]
           }
         ],
@@ -1458,94 +1394,11 @@
         "query_name": "International Journal of Industrial Organization",
         "issn": "0167-7187",
         "resolved_name": "International Journal of Industrial Organization",
-        "issue_title": "Published 2026-12",
+        "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/international-journal-of-industrial-organization",
-        "matched_count": 8,
-        "total_in_issue": 17,
-        "papers": [
-          {
-            "title_en": "Gatekeepers and the endogenous design of consumer preferences under personalized pricing",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103320",
-            "abstract_en": "We develop a Hotelling duopoly model of competition on a gatekeeper platform in which firms choose between uniform pricing and personalized pricing. Implementing personalized pricing requires access to a platform-provided pricing technology and entails a per-transaction fee set by the platform. The platform also designs rankings and recommendations that affect the distribution of consumers between loyal and marginal types. We show that the platform may strategically reshape the demand environment to make personalized pricing more attractive to firms and thereby raise the fee it can charge. By reallocating mass from loyal to marginal and more disloyal consumers, the platform intensifies competition under uniform pricing and relaxes firms’ adoption constraint. Excessive centralization, however, erodes the rents that sustain fee extraction, so the platform chooses an interior degree of demand centralization. Relative to a no-manipulation benchmark, this reallocates surplus toward the gatekeeper and away from firms and consumers. When the platform also appropriates a share of seller profits, its incentives may reverse: it may favor loyalty-enhancing designs that soften downstream competition. The analysis highlights how platform monetization and recommendation design jointly determine downstream competition and its welfare consequences.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Convergence to collusion in algorithmic pricing",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103339",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "Channel coordination on exclusive vs. non-exclusive content under endogenous consumer homing",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103343",
-            "abstract_en": "We analyze competition between two digital platforms selling subscriptions for unlimited access to their content catalogs. An upstream content provider offers additional content and chooses between a per-consumer wholesale price and a non-marginal contract, modeled as revenue sharing. The platforms independently decide whether to buy this additional content, so that exclusive or non-exclusive distribution arises endogenously. With low initial exclusivity, the content provider and both platforms prefer per-consumer wholesale pricing, yielding non-exclusive distribution and full consumer singlehoming. With high initial exclusivity, all parties prefer a non-marginal contract, yielding exclusive distribution and partial multihoming. Allowing contracts contingent on exclusivity does not change these predictions.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "Evaluating substitutes for federal antitrust: The case of COPAs",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103335",
-            "abstract_en": "Are state-imposed behavioral remedies effective substitutes for federal antitrust enforcement? We evaluate state regulation of hospital mergers under Certificates of Public Advantage (COPAs). Using hospital data from 1996–2022, we estimate the treatment effect of mergers for both COPA-regulated events and unregulated but similar anticompetitive events, each relative to non-merging controls. The difference between the two treatment effects isolates the impact of state-imposed behavioral remedies: in highly concentrated markets, COPA mergers result in an 11.1 p.p. lower price effect but a 0.5 p.p. greater 30-day mortality effect. We find a negative correlation between price and mortality effects for COPA mergers, consistent with theoretical predictions that binding price caps exacerbate quality deterioration. Our findings suggest that COPA contracts are poor substitutes for traditional antitrust enforcement.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "Netflix and chilling effect? The impact of streaming video licenses on paid digital downloads",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103324",
-            "abstract_en": "Digital distribution has expanded monetization opportunities for media firms, but it also introduces complex tradeoffs across channels. A central challenge for studios and networks is negotiating fixed-fee licensing deals with bundled subscription video-on-demand (SVOD) platforms like Netflix, whose flat-rate access model may cannibalize à la carte sales on transactional platforms such as iTunes. We exploit the natural experiment of Netflix’s launch in Australia to estimate the causal effect of licensing a film to the service on its digital sales. On average, licensing reduces à la carte downloads by 52.5%, with effects that persist even after titles are removed from Netflix – evidence that temporary bundling can have durable effects on competing transactional channels. Crucially, we show that this treatment effect is heterogeneous: the direction and magnitude of the effect vary systematically with a film’s à la carte price and its latent demand. Lower-priced titles exhibit positive treatment effects following Netflix inclusion while higher-priced titles experience substantial declines, consistent with a framework in which subscriber substitution and cross-segment exposure operate in opposite directions and are differently moderated by the à la carte price. Our findings offer rare revealed-preference evidence on how SVOD bundling interacts with underlying demand, addressing classic questions in industrial organization around bundling and channel conflict.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "Dynamics and determinants of exporter survival: A machine learning approach",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103340",
-            "abstract_en": "Exporting is precarious. In Australia, one-third of exporters in a given year are entrants; however, around 60 percent of these entrants exit within their first year. These firms start small, but those that survive expand rapidly and drive the country’s total trade in the subsequent years. One explanation in the literature is that exporters are hit with an ex-post shock upon entry; hence, some survive, and others do not. The paper finds that the answer is more nuanced. Using Australian administrative data, the study: i) applies conventional econometric and machine learning techniques, along with Shapley values, to predict and understand exporter survival; ii) provides a systematic comparison of the predictive performance of ML and conventional approaches. The study documents two key findings. First, exporter survival is shaped by firms’ ex-ante heterogeneity, such as export portfolio, size, and prior export experience, as well as strategic complementarities through compatriot-firm networks. Second, ML models outperform conventional approaches in out-of-sample prediction and deliver more balanced reductions in misclassification errors and their associated costs. The results shed light on the determinants of exporter survival and highlight the value of ML for solving prediction problems such as targeting of export promotion activities, which tend to be distributed ad hoc.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
-            ]
-          },
-          {
-            "title_en": "Procompetitive effects of vertical mergers? Evidence from the European Union",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103321",
-            "abstract_en": "This study examines the relationship between mergers and firm-level financial measures using a sample of 4,482 acquisition targets in the European Union from 2007 to 2021. Findings suggest that horizontal mergers lack statistically significant results, whereas vertical mergers entail changes in markups (-0.7%), market share (+2.5%), Return on Fixed Assets (ROFA) (+2.3%), and capital intensity (-7.2%). The result for vertical mergers increases over time, and is larger when the number of pre-existing subsidiaries is greater. Our results suggest the elimination of double profit margins as a potential explanation.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "Antitrust enforcement and market power: Evidence from DOJ field-office closures",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.ijindorg.2026.103347",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济"
-            ]
-          }
-        ],
+        "matched_count": 0,
+        "total_in_issue": 2,
+        "papers": [],
         "error": null
       },
       {
@@ -1553,136 +1406,26 @@
         "query_name": "Research Policy",
         "issn": "0048-7333",
         "resolved_name": "Research Policy",
-        "issue_title": "Volume 56, Issue 1",
+        "issue_title": "Volume 56, Issue 2",
         "issue_url": "https://www.sciencedirect.com/journal/research-policy",
-        "matched_count": 12,
-        "total_in_issue": 17,
+        "matched_count": 2,
+        "total_in_issue": 2,
         "papers": [
           {
-            "title_en": "The effects of national security assessments in public procurement on competition, sustainability, innovation, and critical technology procurement",
+            "title_en": "Does training in AI affect PhD students' careers? Evidence from France",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105657",
-            "abstract_en": "By strategically leveraging public procurement, governments can harness market competition to drive business innovation and sustainable development. It remains unclear, however, how this premise is affected by heightened security awareness due to increasing geopolitical tensions. Focusing on European Union (EU) member states, we examine how security-oriented practices in public procurement affect tender outcomes. Using data from a recent pan-European survey of 1613 procurement projects, coupled with data from the EU's tender platform Tender Electronic Daily, we test the effect of using national security assessments (NSAs) during tender preparation on competition, innovation, sustainability, and critical technology procurement. We find that conducting such assessments has positive effects on innovation and on critical technology procurement, but only for tenders won by domestic suppliers. NSAs can thus create urgency and mobilize resources to innovate through public procurement, but possibly in a way that reinforces national rather than EU-wide technological development. We identify a tension between the need for research and coordination of NSA development at the EU level to avoid market distortions arising from uncontrolled NSA proliferation versus a heightened bureaucratic burden for suppliers. We also argue that stimulating joint cross-border innovation procurement, particularly of critical technologies, is key to fully leveraging the benefits of the EU internal market when pursuing strategic policy goals.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际经济",
-              "企业创新",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Peer benchmarking and digital upgrading: Field experiments on business websites",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105630",
-            "abstract_en": "Can low-cost comparative information trigger firms to improve the performance of a digital asset they already own? Using two large-scale randomised controlled trials with approximately 7000 UK firms in the distilling and retail sectors, we study whether peer benchmarking of website performance prompts measurable improvement. Firms receiving benchmarked website metrics and targeted recommendations exhibit modest average improvements, with more favourable effects among initially underperforming firms, consistent with partial convergence towards the industry frontier. The catch-up dynamic is strongest on mobile metrics, including as a spillover in the first experiment, in which reports contained desktop metrics only, a pattern consistent with firms focusing improvement efforts where performance gaps are greatest. Treated firms also show suggestive report-aligned increases in the adoption of mobile-optimisation and content-delivery technologies. These patterns are consistent with comparative performance information helping firms identify and respond to performance shortfalls. The findings position peer benchmarking as a scalable, low-cost instrument for narrowing the digital divide among SMEs: informational aspiration cues generate more favourable responses among firms furthest behind than among firms nearer the frontier.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Industrial policy in times of market power",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105638",
-            "abstract_en": "We explore the effects of different industrial policies in a macroeconomic agent-based model calibrated to reproduce the decline in US business dynamism over the last half-century. R&D subsidies to innovators raise GDP growth but exacerbate the trend toward rising market power, while financial subsidies to adopters and standard capital-replacement schemes have negligible aggregate effects. A meaningful reversal of market power emerges only when innovation support is paired with adoption-oriented measures that relax the knowledge constraints of small adopters, e.g. the establishment of a National Competence Center providing technology transfer and knowledge upgrading. The effectiveness of each policy is dependent on the underlying technological regime: the growth–dynamism trade-off is sharpest in science-based regimes and attenuated in scale-intensive and supplier-dominated ones.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "产业经济",
-              "企业创新",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Mobilizing ecosystem support for architectural innovation: Broker-mediated expectation formation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105633",
-            "abstract_en": "Architectural innovators must mobilize coordinated ecosystem support to commercialize unproven technologies, yet research has paid limited attention to how prospective ecosystem participants become convinced that a not-yet-existent ecosystem is likely to emerge. We address this problem by theorizing broker-mediated expectation formation as a mechanism of ecosystem emergence. Rather than simply connecting firms or transferring information, brokers assemble alliance portfolios whose visible pattern of commitments provides evidence that the complementary conditions necessary for ecosystem success are beginning to take shape. We argue that brokers with related technological experience and multiparty alliance experience are better able to assemble alliance portfolios with broad adoption-chain coverage, making distributed commitments more visible to prospective ecosystem participants. As adoption-chain coverage expands, ecosystem members become more willing to ally with the innovator. We test our arguments in the context of Qualcomm's effort to commercialize its unproven CDMA architecture between 1989 and 1999, a preparadigmatic period characterized by substantial uncertainty regarding technological feasibility, ecosystem coordination, and adoption-chain support. Using event-history analysis of alliance formation, we find that broker technological experience and multiparty alliance experience increase adoption-chain coverage, which subsequently increases the likelihood prospective ecosystem members form alliances with Qualcomm. Our findings suggest that prospective ecosystem participants use the visible commitments represented in broker alliance portfolios to infer whether ecosystem-specific commitments are accumulating across the adoption chain, identifying broker-mediated expectation formation as a mechanism through which ecosystem support for architectural innovation broadens.",
+            "url": "https://doi.org/10.1016/j.respol.2026.105667",
+            "abstract_en": "The rise of Artificial Intelligence (AI) urges us to better understand its impact on the labor market. This paper is the first to analyze the supply of individuals with AI training entering the labor market. We estimate the relationship between AI training and individuals' careers for the entire population of French STEM PhD graduates who graduated between 2010 and 2018. After matching on observable characteristics, we compare the careers of PhD students trained in AI with those of a control sample of similar students who had no AI training. We find that AI training is not associated with the probability of pursuing a career in research and development (R&D) after graduation. However, students who receive AI training during their PhD and pursue an R&D career show a greater probability of publishing on AI topics and higher research impact after graduation than their non-AI counterparts. We also observe heterogeneity across disciplines. In Computer Science, AI-trained students are less likely to join private research organizations after graduation than their non-AI counterparts, whereas in disciplines other than Computer Science, AI training is associated with greater patenting activity and international mobility after graduation.",
             "abstract_zh": "",
             "matched_topics": [
               "企业创新"
             ]
           },
           {
-            "title_en": "Scaling up to the cloud: Cloud technology use and growth rates in small and large firms",
+            "title_en": "Product cannibalization, corporate restructuring, and innovation: A theory of how existing product lines affect firms’ innovation and commercialization incentives",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105644",
-            "abstract_en": "Using a unique combination of micro-level data sources on French firms, this paper explores the relationship between cloud technologies and firm growth. Whereas digital technologies have generally been found to disproportionately benefit larger firms, we document that cloud use is positively associated with firm growth and this association is significantly stronger for smaller firms. Distinguishing between Infrastructure-as-a-Service (IaaS) and Software-as-a-Service (SaaS), we find that the size-contingent association is driven entirely by SaaS. Crucially, this small-firm advantage is conditional on complementary assets as it emerges only among firms endowed with ICT capabilities. Our results are robust across a range of specifications, including instrumental variable strategies. SaaS cloud use is further associated with internal workforce reorganisation toward ICT, managerial, and intermediate occupations and away from manual and clerical ones, particularly among smaller firms, consistent with SaaS cloud operating as an organisational innovation enabling digitalisation and scaling. Finally, we present descriptive sectoral evidence of a negative correlation between cloud and industry concentration.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Synergistic gains between high skilled labor and workplace automation: The case of corporate innovation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105659",
+            "url": "https://doi.org/10.1016/j.respol.2026.105666",
             "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Innovation adoption across regions: psychological openness and the early diffusion of digital platforms",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105610",
-            "abstract_en": "Early regional adoption is crucial for platform-enabled innovations because their viability depends on enough people within a region adopting them to generate network effects. Existing research on regional innovation diffusion explains early adoption largely through demographic, economic, infrastructural, or institutional conditions, paying limited attention to regional population psychology. We conceptualize regional psychological openness as an invisible social infrastructure that is relevant for understanding early platform adoption. To test this idea, we introduce a newly curated dataset that allows us to trace the initial development of three major platform innovations (i.e., accommodation sharing platforms, ride-sharing platforms, social media platforms) across hundreds of U.S. metropolitan regions. Across all three platform types, regions differ markedly in early adoption. We link these adoption data to large-scale geo-referenced personality information from millions of U.S. residents ( N = 3,234,899). Results show that regional psychological openness consistently predicts earlier uptake even after accounting for demographic, socio-economic, social, infrastructural, geographical, and other psychological characteristics. In sum, the study advances a behavioral perspective on regional innovation adoption by integrating population psychology into explanations of platform diffusion.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Institutional reform and persistent innovation: Novel evidence from a quasi-natural experiment in pilot free trade zones",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105654",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Staying on topic: How research knowledge spills over via university education to regional entrepreneurial activity",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105646",
-            "abstract_en": "Innovative entrepreneurship is an important driver of regional economic development. According to the Knowledge Spillover Theory of Entrepreneurship (KSTE), universities contribute directly to innovative entrepreneurship by conducting state-of-the-art research and educating talent. A key assumption of the KSTE is that human interactions play a pivotal role in transferring knowledge from universities to entrepreneurship, implying that educating students on research topics provides an indirect route for knowledge to spill over into innovative entrepreneurship. Yet this mechanism has not been tested at the level of knowledge specificity where such human interactions actually occur. In this paper, we introduce topics as a novel level of analysis to examine these processes empirically. We define topics as knowledge organized around a coherent theme or problem orientation, making them understandable, transmittable, and usable across institutional contexts through human interaction. Using this topic-level approach, we answer the following question: What is the direct and indirect influence of the amount of university research and education on the level of regional innovative entrepreneurial activity on a topic? We apply Latent Dirichlet Allocation to different documents to extract the amount of educational, research, and entrepreneurial activity per topic in two university regions in the Netherlands. We then connect these activities on a topic through a series of regression models. Our results show that education on a topic has a strong direct effect and largely mediates the positive effect of research on innovative entrepreneurial activity on that topic. Our results further suggest that spillovers to innovative entrepreneurial activity mostly take place within topics rather than between them. Finally, we find evidence that research on related topics can pull talent away from innovative entrepreneurship on a topic. In practical terms, our results suggest that education on state-of-the-art research topics is an important mechanism for promoting innovative entrepreneurship.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "企业创新",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Selective industrial policy for the EU open strategic autonomy: The role of products' relatedness",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105656",
-            "abstract_en": "The European Union has adopted the concept of Open Strategic Autonomy (OSA) to reduce strategic dependencies while preserving openness to international trade. An important policy question is therefore which countries are best positioned to develop new trade advantages in strategic products. Building on the literature on relatedness and export diversification, we address this question by complementing the standard notion of product distance, measuring how close a country is to a product compared to other countries, and how close a product is to a country's productive structure compared to other products. We term these concepts absolute and relative distance advantages. We argue that relative distance advantages reflect countries' incentives to diversify into a product, whereas absolute distance advantages capture their ability to successfully develop new trade advantage in that product. Using trade data for EU countries, we show that both dimensions significantly predict the emergence of new export specializations in products identified by the EU as strategic.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "From dual-use to omni-use: How firms' strategic responses reproduce institutional lock-in in European technology governance",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105662",
-            "abstract_en": "Technologies with both civilian and military applications are increasingly boundaryless, yet European technology governance still classifies them through the category of dual-use. This paper asks why the category persists despite its growing misalignment with omni-use technologies, and how the firms governed by it sustain that persistence. Combining institutional isomorphism with Oliver's (1991) strategic responses, and drawing on 32 semi-structured interviews with venture capitalists, policymakers, military officials, prime contractors, entrepreneurs, and scholars, we treat Germany as an extreme case. The findings show that coercive, normative, and mimetic institutional pressures place firms in a dual bind: they must appear civilian to secure civilian capital and pass environmental, social and governance (ESG) screens, yet remain defence-relevant to access defence procurement and public funding. Firms navigate this bind through acquiescence, compromise, and avoidance. Although individually rational, these strategic responses collectively validate the civilian-military separation and withdraw firms from the defence channel, thereby reproducing the category that constrains them. The result is a self-reinforcing institutional lock-in that limits innovation and restricts capital for deep-tech firms. Because the firm-level responses do not alter the institutional conditions that generate the bind, breaking the lock-in requires changes to those conditions by the actors who control them, particularly policymakers.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Unveiling the J-curve: How intangibles drive productivity mismeasurement",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105663",
-            "abstract_en": "This paper identifies a firm-level Productivity J-curve induced by intangible investment. Using novel microdata on business-to-business transactions for Belgian firms, we construct a comprehensive measure of intangibles covering software, R&D, design, training, and organizational capital. Because these investments are expensed instead of capitalized, conventional TFP measures misclassify them as intermediate inputs, overstating inputs relative to output. Exploiting their lumpy timing in a difference-in-differences event study, we show that TFP is underestimated by about 1.7%–3.0% over seven years. Intangible investment spikes are followed by higher profits and lower marginal costs, indicating that the J-curve reflects mismeasured, rather than absent, returns to intangible investment. Linking intangible capital to systematic mismeasurement provides new evidence on the productivity slowdown and highlights intangibles as a source of downward measurement bias.",
             "abstract_zh": "",
             "matched_topics": [
               "企业创新"
@@ -1895,6 +1638,16 @@
             ]
           },
           {
+            "title_en": "Who will I be? Refugee entrepreneurship and founder identity",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jbusvent.2026.106657",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
             "title_en": "The judgment-based approach to entrepreneurship: The uncertainty–heterogeneity nexus",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.jbusvent.2026.106660",
@@ -1904,16 +1657,6 @@
               "国际贸易",
               "企业创新",
               "创新药"
-            ]
-          },
-          {
-            "title_en": "Who will I be? Refugee entrepreneurship and founder identity",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106657",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
             ]
           },
           {
@@ -1954,131 +1697,40 @@
         "query_name": "Technovation",
         "issn": "0166-4972",
         "resolved_name": "Technovation",
-        "issue_title": "Published 2027-01",
+        "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/technovation",
-        "matched_count": 12,
-        "total_in_issue": 16,
+        "matched_count": 3,
+        "total_in_issue": 4,
         "papers": [
           {
-            "title_en": "Design principles for entrepreneurial validation: An integrative review from a design science perspective",
+            "title_en": "The innovation trade-offs of CSR specialization: Evidence from independent and collaborative innovation",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103753",
-            "abstract_en": "Entrepreneurial validation is a central activity in entrepreneurship through which entrepreneurs collect and analyse information to validate assumptions about a potential market's needs, the appropriateness of the proposed solution, and/or the viability of the business model. Although research on entrepreneurial validation is developing, knowledge remains fragmented across scholarly and practitioner literatures, resulting in limited coherence and a lack of evidence-based guidance for entrepreneurs. Drawing on design science, we employ the Context-Agency-Mechanism-Outcome (CAMO) framework to integrate research on entrepreneurial validation from different fields and synthesise the empirical findings into four design principles. We contribute by organising concepts that prior literature has tended to conflate or treat interchangeably, setting a new research agenda, and extending design knowledge through the development of evidence-based design principles of entrepreneurial validation. Overall, we advance evidence-based entrepreneurship by strengthening entrepreneurial validation's theoretical foundations and offering practitioners an initial, provisional step towards a more actionable, empirically grounded validation practice.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Gearing up for impact: Embedding design science in innovation and entrepreneurship research",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103777",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103780",
             "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Organizational design for breakthrough innovation in established firms",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103749",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Designing research for impact: Moving from publication to purpose in innovation scholarship",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103754",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "AI washing in technology markets: The divergent roles of patient capital in innovation signaling distortion",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103748",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Configuring innovation portfolio management practices in an era of emerging digital technologies",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103752",
-            "abstract_en": "Organizations that innovate with emerging digital technologies increasingly manage portfolios in which activities differ not only in risk and maturity, but in the kind of management they require. Research on innovation portfolio management has often approached the portfolio as a managerial object whose practices can be optimized, offering limited guidance for managing heterogeneous portfolios in contexts shaped by emerging digital technologies. Drawing on interviews with 26 informants in seven incumbent Scandinavian organizations, this study explores how organizations differentiate and configure their innovation portfolio management practices. Through an abductive analysis, we develop a taxonomy comprising three innovation portfolio management practice configurations: the product-developing, platform-mediating, and problem-solving configuration. The taxonomy helps explain portfolio heterogeneity by showing how qualitatively different innovation activities correspond to different configurations of innovation portfolio management practices. By reconceptualizing portfolio heterogeneity as the coexistence of qualitatively different practice configurations, the study extends innovation portfolio management theory and offers a practical framework for managing innovation portfolios in contexts shaped by emerging digital technologies.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "How digital dynamic capabilities relate to breakthrough innovation: The role of ambidextrous knowledge integration under organizational inertia",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103772",
-            "abstract_en": "In the context of accelerating digital transformation and technological turbulence, firms increasingly rely on digital dynamic capabilities (DDC) to achieve breakthrough technological innovation (BKTI). However, the mechanisms through which DDC are associated with such innovation outcomes remain insufficiently specified, particularly regarding how digitally enabled capabilities translate into knowledge processes. Drawing on dynamic capability theory and the knowledge-based view, we develop and test a theoretical framework in which ambidextrous knowledge integration, exploratory and exploitative, mediates the relationship between DDC and BKTI. Furthermore, we theorize organizational inertia as a critical boundary condition that may constrain the efficacy of this capability to innovation pathway. Using a multi-source dataset from firms across diverse industries in China, we find that DDC's primary impact on BKTI occurs through AKI, with XKI exerting a stronger mediating effect than EKI. Organizational inertia significantly weakens these effects, particularly for XKI, highlighting the contingent nature of capability-driven innovation. This study contributes to the literature in three ways. First, it clarifies how the “digital” dimension of dynamic capabilities relates to knowledge integration processes. Second, it refines the ambidexterity perspective by specifying how EKI and XKI jointly support BKTI without assuming rigid sequencing. Third, it introduces a more contingent view of capability-innovation relationships by incorporating organizational inertia. Given the China-based sample, the findings should be interpreted as contextually embedded, particularly in digitally intensive environments.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Mapping the dominant technological trajectory in global FinTech: The role of cross-border collaboration in country-level entry",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103771",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际经济"
-            ]
-          },
-          {
-            "title_en": "Innovation profile mismatch and innovation communication responsiveness",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103776",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "When and how green AI practices shape sustainable innovation: The role of green innovation planning, societal accountability, and technological turbulence",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103775",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "The input value of complementors in digital platform ecosystems: the reverse knowledge spillovers perspective",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103750",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Exploring the role of open innovation in circular supply chain practices: Stakeholder pressure and circular economy performance",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103778",
-            "abstract_en": "As focal firms in supply chains, manufacturing firms encounter growing supply chain stakeholder pressure from upstream and downstream stakeholders (which include suppliers, wholesalers, retailers, and end consumers) to adopt circular practices and improve circular economy performance. However, the use of appropriate innovation strategies by focal firms to transform this pressure into circular supply chain practices remains underexplored. Using stakeholder theory and the open innovation perspective, this study proposes that focal firms respond to supply chain stakeholder pressure through the strategic configuration of open innovation across different supply chain contexts: outbound open innovation in forward (open-loop) supply chains and inbound open innovation in reverse (closed-loop) supply chains. These open innovation mechanisms are proposed to facilitate the adoption of circular supply chain practices, which, in turn, are expected to enhance circular economy performance. Whether participation in a supply chain ecosystem strengthens the relationship between circular supply chain practices and circular economy performance is also examined. Survey data from 492 manufacturing firms operating in the Belt and Road Initiative context reveal the positive association between supply chain stakeholder pressure and circular supply chain practices, both directly and indirectly through outbound and inbound open innovation, and the significant and positive association between circular supply chain practices and circular economy performance. However, the moderating effect of supply chain ecosystem participation on the circular supply chain practices–circular economy performance relationship is not statistically significant. Therefore, this study contributes to circular supply chain management literature by elucidating the firm-level mechanisms linking stakeholder pressure to circular practices and by demonstrating how open innovation strategies operate across forward and reverse supply chains.",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "Addressing Grand Challenges through Co-Creation: The Biodiversity-STI Policy Paradox across Nested Arenas",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103781",
+            "abstract_en": "While science, technology, and innovation (STI) policy has long focused on supporting the development and diffusion of new technologies, biodiversity has historically remained marginal within its agendas. We conceptualize STI policy and biodiversity as elements of a paradox, and examine how biodiversity was co-created and progressively integrated into STI policy agendas, and why its institutionalization remains bounded. Using the OECD Technology and Innovation Policy (TIP) Working Party as a setting, we adopted an action research design, drawing on qualitative data collected between 2023 and 2025. We find that a common set of factors generates four interrelated tensions of belonging, organizing, prioritization, and temporal, which recur differently across international and domestic arenas. A repertoire of co-creation mechanisms allows navigation of these tensions and carries biodiversity to collective recognition. However, institutionalization remains bounded because the enabling conditions that would convert it into durable action remain under-deployed where the authority to act resides. We theorize a nested process model of this dynamic, and we contribute to research on co-creation for sustainable innovation, paradox theory, and the governance of Grand Challenges.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Developing human capability with artificial intelligence: Toward a recursive capability-development theory of AI-enabled technological innovation",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103790",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
               "企业创新"
             ]
           }
@@ -2233,8 +1885,8 @@
         "resolved_name": "Journal of Health Economics",
         "issue_title": "Published 2026-12",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-health-economics",
-        "matched_count": 5,
-        "total_in_issue": 15,
+        "matched_count": 6,
+        "total_in_issue": 16,
         "papers": [
           {
             "title_en": "Does advertising expand the market for hospital services? Evidence from Medicare",
@@ -2278,6 +1930,17 @@
             "abstract_zh": "",
             "matched_topics": [
               "企业创新"
+            ]
+          },
+          {
+            "title_en": "Downstream effects of restricted access to contraception: Evidence from hospitals with religious directives",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jhealeco.2026.103198",
+            "abstract_en": "As demand for postpartum contraception increases, a growing number of hospitals are adopting religious restrictions known as the Ethical and Religious Directives (ERDs) that explicitly prohibit contraception provision. Yet, despite ongoing state and federal policy debates, causal evidence on the longer term health consequences of institutional religious restrictions remains scarce. We use quasi-random variation in geographic proximity to hospitals with and without ERDs to evaluate the effect of giving birth at an ERD-adherent hospital on postpartum contraception and downstream reproductive health outcomes. Our instrumental variable approach uses data on 11 million birth hospitalizations from 2010-2023 across ten states. We find giving birth at an ERD-adherent hospital reduces permanent contraception by 3.72 percentage points (pp), a 60% decrease relative to the mean, with insignificant effects on non-permanent contraception in the full sample. However, this pooled estimate masks important differences by patient location: rural patients who delivered at an ERD-adherent hospital experienced 64% and 63% relative decreases in permanent and non-permanent contraception, respectively. Rural patients who gave birth at ERD-adherent hospitals were then 4.18 pp more likely to be pregnant within 18 months compared to those who delivered at non-ERD-adherent hospitals (a 30% relative increase), and also faced elevated risks of short-interval pregnancies complicated by severe maternal morbidity or preterm birth. For urban patients, ERD-adherent hospitalization did not significantly impact non-permanent contraception or short-interval pregnancy, consistent with greater access to non-hospital contraception options. These findings provide the first causal evidence linking hospital religious restrictions to adverse downstream health outcomes, informing policy debates on hospital transparency, merger oversight, and institutional conscience protections.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "产业经济"
             ]
           },
           {
@@ -2395,26 +2058,67 @@
         "query_name": "Value in Health",
         "issn": "1098-3015",
         "resolved_name": "Value in Health",
-        "issue_title": "Volume 29, Issue 11",
+        "issue_title": "Volume 29, Issue 12",
         "issue_url": "https://www.valueinhealthjournal.com/",
-        "matched_count": 9,
+        "matched_count": 11,
         "total_in_issue": 24,
         "papers": [
           {
-            "title_en": "Exploratory Economic Evaluation of a Genome Precision Report in Kidney and Liver Transplantation Care",
+            "title_en": "Super Learner G-Computation as a Model-Specification Sensitivity Analysis for Population-Adjusted Indirect Comparisons in Health Technology Assessment",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jval.2026.06.013",
-            "abstract_en": "OBJECTIVES: To investigate the impact of including 4 domains of kidney and liver transplantation care (tacrolimus optimization, postoperative complications prevention, screening, and familial testing) on the cost-effectiveness of a genome precision report and identify key parameters driving the cost-effectiveness. METHODS: A decision tree model-based cost-utility analysis comparing a genome precision report with standard nongenomic practice from the Australian healthcare system perspective was conducted, using data from the literature (lifetime costs and quality-adjusted life-years [QALYs] discounted at 3% to 5%, following the source studies) and the Clinical Change Project study. Costs were in 2024 Australian dollars (US dollar values converted using purchasing power parities). We conducted a stepped evaluation that sequentially added each domain, and deterministic and probabilistic sensitivity analyses. RESULTS: With only the tacrolimus optimization and the postoperative complication prevention domains included, the incremental cost and QALY compared with standard practice were AU$2030 (US$1471) and 0.0003, respectively (incremental cost-effectiveness ratio: AU$6.2 million [US$4.5 million] per QALY gained). Including all 4 domains reduced the incremental cost to AU$1800 (US$1300) and increased the QALYs gained to 0.0170 (incremental cost-effectiveness ratio: AU$106 000 [US$77 000] per QALY gained). Results were sensitive to genomic test cost, incremental cost and QALY after germline cancer and cardiovascular conditions screening, rejection rates, and cascade-testing uptake. The probability of cost-effectiveness was 0.14 to 0.79 at AU$50 000 to 150 000 (US$36 234-108 701) per QALY thresholds. CONCLUSION: Considering wider benefits of genomic medicine can materially change its estimated cost-effectiveness. Lower genomic test cost and better quantification of genotype-guided tacrolimus dosing benefits could improve its cost-effectiveness in Australia.",
+            "url": "https://doi.org/10.1016/j.jval.2026.07.010",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "医疗创新"
+            ]
+          },
+          {
+            "title_en": "Economic Evaluation of Mindfulness-Oriented Recovery Enhancement for the Treatment of Opioid Misuse",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jval.2026.06.022",
+            "abstract_en": "OBJECTIVE: Opioid misuse exacts a tremendous toll on society. Mindfulness-Oriented Recovery Enhancement (MORE) is an efficacious treatment for opioid misuse. Yet, the cost-effectiveness of this intervention remains unknown. METHODS: Cost-effectiveness analyses of a randomized clinical trial with enrollment of 250 adults with chronic pain prescribed long-term opioid therapy who were misusing opioids. Participants were randomized to MORE (training in mindfulness, reappraisal, and savoring positive experiences) or supportive group psychotherapy across 8 weekly 2-hour groups. Incremental cost-effectiveness ratios were computed using the primary outcome of opioid misuse at 9-month follow-up, as assessed by a composite measure based on self-report, clinical interview, and urine screen. RESULTS: A total of 250 randomized patients (64.0% female) had an average age of 51.8 years (SD = 11.9), were mostly taking oxycodone or hydrocodone (69%), and had mean morphine equivalent opioid dose of 101.0 (IQR = 74) mg. At the 9-month follow-up, the difference in the probability of having a positive drug misuse index rating was 0.24 (0.54 for MORE participants vs 0.78 for controls). The incremental cost-effectiveness ratios of MORE relative to supportive psychotherapy was $116.3 per averted case of opioid misuse. CONCLUSIONS: Given MORE's cost-effectiveness and a benefit-to-cost of 12:1, private and public payers should consider disseminating this evidence-based therapy broadly across the nation to reduce mortality and morbidity associated with the ongoing opioid crisis.",
             "abstract_zh": "",
             "matched_topics": [
               "创新药"
             ]
           },
           {
-            "title_en": "Developing Best Practice for Analyzing Individual Patient Utility Data in Health Technology Assessment: A Modified Delphi Study",
+            "title_en": "From Harmonization to Clinically Accountable Implementation: Refining Health Technology Assessment for Digital Health Technologies",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jval.2026.05.016",
-            "abstract_en": "OBJECTIVES: Accurate health utilities are critical for health economic models because quality-adjusted life-years combine health utilities and life-years. Individual patient utility data are an important source of these inputs because they are used to calculate health-state utility values; yet, no dedicated best practice guidance exists for analyzing patient-level utility data. This research aimed to develop guidance for analyzing such data and identify gaps. METHODS: We conducted a scoping survey, literature and National Institute for Health and Care Excellence technology appraisal reviews, and a modified Delphi process to generate consensus-based recommendations. The research examined key analysis considerations including utility distributions (eg, upper bounded), data characteristics (eg, missing data, repeated collection), and associated analytical methods (eg, regression models). It also examined post-hoc adjustments required to address specific data properties. The derivation of individual patient utility data was out of scope. RESULTS: Thirty-one participants-predominantly health economists, alongside statisticians-from academia, industry, consultancies, and National Institute for Health and Care Excellence contributed to the Delphi process. Thirteen topics were discussed, covering 3 stages of analysis: core methods, potential adjustments, and sensitivity analyses. Although no new recommendations emerged, the panel refined wording, added clarifications, and expanded recommendations. Broad consensus across all recommendations was achieved by the end of round 3. CONCLUSION: The research informed the development of best practice guidance for analyzing individual patient utility data. Important evidence gaps remain in the published literature, particularly regarding optimal methods for responding to data characteristics. These findings support health technology assessment agencies in providing clearer, more consistent instructions for robust and transparent analysis of these data.",
+            "url": "https://doi.org/10.1016/j.jval.2026.07.014",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "医疗创新"
+            ]
+          },
+          {
+            "title_en": "Health-Related Quality of Life and Utility Values in Chinese Patients With Non-Small Cell Lung Cancer: A Multicenter Study",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jval.2026.07.002",
+            "abstract_en": "OBJECTIVES: Despite the growing interest in cost-effectiveness analysis in China, evidence to support robust economic evaluation remains limited. This study aimed to assess health-related quality of life in Chinese patients with non-small cell lung cancer and generate utility values for economic evaluations. METHODS: We conducted a multicenter cross-sectional survey in 20 hospitals across China from October 2022 to March 2024. Demographic characteristics, clinical details, and health-related quality of life data measured using EuroQol 5-Dimension 5-Level (EQ-5D-5L), Short Form 6-Dimension (SF-6D), and Quality of Life Questionnaire Core 30 (QLQ-C30) were collected. Mean and standard deviation (SD) of utility index scores were reported. Determinants of utility were examined using ordinary least squares regression with bias-corrected bootstrapped cluster-robust standard errors. RESULTS: A total of 947 patients were included (mean age 61.6 years; 36.3% female). Most had stage III or IV cancer (83.1%), with 58.3% and 21.7% receiving first-line and second-line treatment, respectively. The mean EQ-5D-5L utility index score was 0.801 (SD: 0.273) overall, and 0.889 (SD: 0.141), 0.814 (SD: 0.255), and 0.776 (SD: 0.298) for stage I/II, III, and IV, respectively. Across lines of treatment, the EQ-5D-5L utility index scores ranged from 0.809 (SD: 0.271, first line) to 0.742 (SD: 0.291, fourth line and above). The mean SF-6D and Quality of Life Utility-Core 10 Dimensions (QLU-C10D) utility index scores (0.644, SD: 0.254; 0.754, SD: 0.205) were lower than that of the EQ-5D-5L. Pain/discomfort was the most impaired EQ-5D dimension, whereas physical functioning was the worst SF-6D and QLU-C10D dimension. CONCLUSION: This study provides EQ-5D-5L, SF-6D, and QLU-C10D utility values for Chinese patients with non-small cell lung cancer, noting instrument-dependent differences and cross-sectional limitation, to inform cost-effectiveness analyses.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Therapeutic Drug Monitoring–Guided Vedolizumab Treatment in Ulcerative Colitis in Cyprus: A Cost-Effectiveness Analysis",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jval.2026.07.009",
+            "abstract_en": "OBJECTIVES: Vedolizumab (VDZ) is indicated for patients with ulcerative colitis who have not responded to antitumor necrosis factor therapies. Lack of response often leads to surgical intervention due to exhaustion of pharmacological options, with surgery associated with substantial costs and morbidity. Emerging evidence suggests that therapeutic drug monitoring (TDM)-guided VDZ dose optimization may improve clinical response and reduce the need for surgery. This study assessed the cost-effectiveness of TDM-guided VDZ optimization in Cyprus. METHODS: An exploratory cost-utility analysis compared a TDM-guided VDZ strategy with standard VDZ care from the Cypriot healthcare payer perspective. A Markov model with a 10-year time horizon estimated costs and quality-adjusted life-years (QALYs). Decision uncertainty was explored through probabilistic/deterministic and expected value of perfect information analyses. RESULTS: Compared with standard care, TDM-guided VDZ resulted in an incremental cost of €16 924 and an incremental gain of 0.16 QALYs. The resulting incremental cost-effectiveness ratio was €108 297 per QALY, exceeding the €90 000 per QALY threshold and indicating that TDM-guided VDZ was not cost-effective. Threshold analysis showed that reductions in VDZ acquisition costs would render the intervention cost-effective. Expected value of perfect information analysis suggested that additional evidence would be valuable in the Cypriot context. CONCLUSION: TDM-guided vedolizumab improved health outcomes but increased costs and was not cost-effective at current prices. However, threshold analyses indicate that managed entry agreements linking price to real-world outcomes may enable cost-effective adoption by addressing patient heterogeneity and uncertainty.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "医药产业",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Domains in Health Technology Assessment of Digital Health Technologies: A Mapping Review",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jval.2026.06.017",
+            "abstract_en": "OBJECTIVES: Health technology assessment (HTA) plays an important role in evaluating digital health technologies (DHTs) to inform decision making. Commonly used HTA frameworks have been criticized as inadequate for assessing DHTs leading to the development of many DHT-specific HTA frameworks. The proliferation of frameworks creates a lack of clarity around evidence expectations for DHT HTA and perceptions of divergence in approach to HTA. This study, which was completed for the European Digital Health Technology Assessment (EDiHTA) project, reviews the domains used for DHT HTA. METHODS: The study had 3 parts: (1) scoping review; (2) targeted search of HTA agency websites and hospitals for DHT methods documents; (3) review of European DHT HTA reports. Data were extracted into a common template and analyzed descriptively to identify the domains and topics included in the documents. RESULTS: A total of 44 documents were included: (1) 11 published studies; (2) 13 HTA agencies' methods documents; (3) a sample of 20 DHT HTA reports. From these documents, 13 domains were identified. Topics relating to HTA domains health condition, technology use, clinical safety, clinical effectiveness, economic aspects, and organizational aspects appeared consistently in retrieved documents. Topics relating to environmental, technical, legal and regulatory, and some ethical and human aspects were not consistently included or reported in the documents. CONCLUSION: This study identifies commonalities in DHT HTA across established areas of HTA and areas of DHT HTA in which there remains inconsistency in reporting of information and where efforts toward further alignment and refinement are still needed.",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
@@ -2423,76 +2127,58 @@
             ]
           },
           {
-            "title_en": "The Costs, Cost-Effectiveness, and Methods for Evaluating Clinical Registries: A Systematic Scoping Review",
+            "title_en": "Measuring Cause-Specific Tolerance for Health Inequalities Using the Social Marginal Rate of Substitution",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jval.2026.05.002",
-            "abstract_en": "OBJECTIVES: Clinical registries are critical components of digital health infrastructure, supporting quality improvement, research, and system performance monitoring. The economic value and cost-effectiveness of registries across clinical areas remain poorly understood. This systematic scoping review aimed to synthesize evidence on the costs, cost-effectiveness, and methods in economic evaluation of clinical registries. METHODS: Medline, Embase, CINAHL, and the Cochrane Library were searched from inception to February 2025, for economic evaluations or costing analyses of clinical registries. Eligible studies included full economic evaluations, cost-only studies, and gray literature reporting registry costs. Data were extracted and summarized descriptively. Methodological quality was assessed using the Consolidated Health Economic Evaluation Reporting Standards, the Joanna Briggs Institute checklist for economic evaluations, and the cost-of-illness checklist for cost analyses. RESULTS: Twenty-two primary studies and 11 gray literature sources were included. Six full economic evaluations demonstrated registries were cost-effective or cost-saving, with reported returns on investment, derived from costs and estimated cost savings, ranging from 1.5 to over 2250 per £1 invested. Sixteen cost-only studies and 11 gray literature reports provided costs across diverse registry types. Cost patterns showed economies of scale, with higher per-patient costs in smaller registries and greater efficiencies in larger or national programs. Equity-focused analyses were rare, only 1 study examined subgroup impacts. CONCLUSIONS: Clinical registries represent strategic, cost-effective investments in digital health systems. Their economic benefits and efficiencies support ongoing national and international investment. Future evaluations should adopt standardized costing methods, integrating equity and distributional analyses to enhance comparability.",
+            "url": "https://doi.org/10.1016/j.jval.2026.07.007",
+            "abstract_en": "OBJECTIVES: We examine if tolerance for a fixed health inequality varies by whether it is caused by differences in household income, freely chosen lifestyles, or genetics. Distributional cost-effectiveness analysis (DCEA) uses equity weights to reflect societal preferences over improving total health and reducing health inequality, and cause-specific tolerance can ground DCEA in empirical preferences. METHODS: Using benefit trade-off tasks in an unassisted online survey, respondents recruited from the Spanish public (n = 497) chose between hypothetical options that traded total health for reduced health inequality between 2 equally sized population halves. For a given inequality in healthy life-years, we use the social marginal rate of substitution (SMRS) as a direct measure of tolerance. We elicited indifference points (IPs), compared paired IP distributions nonparametrically, and estimated implied SMRS with individual fixed-effects regressions. RESULTS: Most respondents traded total health for equality with a sizeable nontrading minority. Implied mean SMRS by cause were 3.60 (Income), 3.25 (Genetics), and 1.74 (Lifestyles). Income-Lifestyles and Genetics-Lifestyles differences were significant (P < .001); Income-Genetics difference was not (P = .512). Results were robust to scenario order and to recoding IPs for nontraders. CONCLUSIONS: Tolerance for a given health inequality depends on its perceived cause: tolerance was higher when inequality was caused by lifestyles than income or genetics, between which no significant difference was found. Thus, \"natural\" (genetics-caused) inequalities are not viewed as more legitimate than income-caused ones. Cause-specific SMRS can help inform the calibration of DCEA equity weights to capture not only the extent of inequality but also its cause.",
             "abstract_zh": "",
             "matched_topics": [
-              "医疗创新",
-              "创新药"
+              "国际贸易"
             ]
           },
           {
-            "title_en": "Physician-Led Switching From Reference Biologics to Biosimilars: What Is the Effect on Selected Health-Related Outcomes and Costs for Patients With Inflammatory Bowel Disease in Germany?",
+            "title_en": "The Impact of the Choice of Health-Related Quality-of-Life Measure on Outcomes in Mental Health: A Systematic Review and Meta-Analysis of Head-to-Head Comparisons",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jval.2026.06.006",
-            "abstract_en": "OBJECTIVES: Biologics have broadened the therapeutic options for many diseases, but their high costs have raised concerns about long-term affordability for patients and health systems. A potential cost-containment strategy is physician-led switching from originator (ie, reference) biologics to biosimilars. We assessed the effect of this form of switching on selected health-related outcomes and costs in patients with inflammatory bowel disease. METHODS: We analyzed German claims data from 2014 to 2022 for patients with inflammatory bowel disease (ICD K50, K51, and K52.3) who received infliximab (ATC L04AB02) or adalimumab (ATC L04AB04) during the observation period. Patients who did not switch to a biosimilar were reweighed to resemble those who did. We then estimated the effect of switching for a follow-up period of up to 4 years using difference-in-differences regression. Additionally, we analyzed treatment persistence using a 2-period difference-in-differences regression. RESULTS: We identified 3464 patients who met our inclusion criteria, including 914 who switched from an originator biologic to a biosimilar (infliximab: 445; adalimumab: 469). Although most health-related outcomes appeared unaffected by the switch, we observed significantly higher treatment persistence among patients who switched to a biosimilar compared with those who continued treatment with the originator biologic. The switch reduced costs by lowering pharmaceutical spending, with significant reductions observed during the first 2 years. CONCLUSIONS: Our results indicate that physician-led switching from originator biologics to biosimilars does not lead to worse health-related outcomes and results in lower costs. Thus, it appears to be an effective cost-containment strategy in the management of inflammatory bowel disease.",
+            "url": "https://doi.org/10.1016/j.jval.2026.05.011",
+            "abstract_en": "OBJECTIVES: In mental health, there are concerns that generic preference-weighted health-related quality-of-life (HRQoL) measures are not appropriate. Newer measures developed specifically for mental health are available. This systematic review and meta-analysis aimed to evaluate the impact of the choice of HRQoL measure on decision-making. METHODS: We searched electronic databases to identify studies from Organization for Economic Cooperation and Development countries reporting health utilities, quality-adjusted life-years, or incremental cost-effectiveness ratios from 2 or more preference-weighted HRQoL measures for mental health populations. We summarized and identified literature and completed random-effects meta-analyses for within-country comparisons. RESULTS: We identified 71 studies that reported head-to-head comparisons of HRQoL measures. We observed differences between EQ-5D and Recovering QoL both at baseline and change from baseline, and some studies show differences between other measures. These differences can translate into substantial differences in incremental quality-adjusted life-years and incremental cost-effectiveness ratios that could influence decision making. CONCLUSION: A substantial body of literature provides head-to-head comparisons of HRQoL measures and suggests that there can be important differences between HRQoL measures. Our findings contribute to the discussion around the appropriateness of HRQoL measures for mental health populations and do not support changing from EQ-5D as a preferred HRQoL measure for health technology assessment bodies, including the National Institute for Health and Care Excellence, for evaluations in adult mental health. Researchers should consider exploring the impact of HRQoL measures on under-researched populations and ensure comparisons for relevant outcomes are included in the validation of new HRQoL measures.",
             "abstract_zh": "",
             "matched_topics": [
-              "医药产业",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Stakeholder Perspectives on Potential Open-Label Bias in Patient-Reported Outcome Results From Cancer Clinical Trials: Evidence From the IMPROvE Project",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jval.2026.06.002",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Modeling Systemic Lupus Erythematosus Treatment Cost-Effectiveness Based on a Novel Lupus Low Disease Activity State Treat-to-Target Approach",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jval.2026.06.014",
-            "abstract_en": "OBJECTIVES: To demonstrate a new cost-effectiveness modeling approach in systemic lupus erythematosus (SLE), using treat-to-target health states defined by Lupus Low Disease Activity State (LLDAS). METHODS: A Markov Cohort State Transition Model evaluated the cost-effectiveness of anifrolumab plus standard of care (SOC) versus SOC in patients with moderate to severe SLE, by integrating the effects of disease activity and oral corticosteroid use on organ damage and mortality into 24 health states defined by LLDAS (\"in LLDAS\" or \"Not in LLDAS\") and Systemic Lupus International Collaborating Clinics/American College of Rheumatology Damage Index scores (SDI 0 to ≥5). Transition probabilities, costs, and utilities were derived from observational cohort studies and phase 3 TULIP trial data. Quality-adjusted life-years (QALYs) and incremental cost-effectiveness ratios (ICERs) were calculated (Australian dollars, 2023 prices), and supported by sensitivity analyses. RESULTS: Anifrolumab base-case results were $298 031 for discounted total costs and 9.099 for discounted total QALYs; SOC values were $280 426 and 8.952, respectively. There were incremental costs of $17 605 and QALYs of 0.147 with anifrolumab, leading to an ICER of $119 841/QALY. Probabilistic sensitivity analyses supported these findings. One-way sensitivity analyses identified LLDAS attainment rates at week 24 with anifrolumab vs SOC as the most influential parameter to the ICER, followed by mortality for patients \"Not in LLDAS\" vs \"in LLDAS.\" Health-related quality of life and flares also influenced the ICER. CONCLUSIONS: Our model offers a simple and robust approach to assessing the cost-effectiveness of SLE treatments using validated and recommended treatment targets for patients with SLE.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "A Competency Framework for Health Technology Assessment Expertise: Results From a Delphi Study",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jval.2026.06.007",
-            "abstract_en": "OBJECTIVES: Competencies for health technology assessment (HTA) professionals can guide development of tailored training development and capacity building. Therefore, the aim of this study was to define new competencies and competency domains for HTA professionals, define competencies on 3 levels of expertise, and build international consensus on the competency descriptions using a Delphi approach. METHODS: We updated an existing framework by defining the existing competencies on 3 levels of expertise. New competencies and competency domains were added to the framework. A 2-round Delphi survey was conducted to build consensus on the relevance and description of the updated competencies, new competencies, and competency domains. RESULTS: The first Delphi survey included 100 panelists. No consensus was reached on 6 out of 69 competencies. Consensus was reached on the relevance and description of competencies within the competency domains of Environmental aspects and Artificial Intelligence use in HTA. No consensus was reached on the relevance of including competencies related to performance and achievements, except for the competency of Scientific principles. These outcomes were used as input for the second Delphi survey, which included 74 panelists. The level of agreement on the renewed competency descriptions did not differ significantly between rounds 1 and 2. CONCLUSIONS: A comprehensive competency framework for HTA professionals on competent, proficient, and expert level was developed. The competency framework facilitates capacity building on individual, organizational, and environmental level.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "医疗创新",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Psychometric Properties of the Experimental and Modified EQ-HWB and EQ-HWB-9 in Patients with Anxiety and/or Depression in China",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jval.2026.06.004",
-            "abstract_en": "OBJECTIVES: We aimed to examine the psychometric properties of the EuroQol Health and Wellbeing (EQ-HWB) and its short form (EQ-HWB-9) in patients with anxiety and/or depression. A secondary objective was to assess the performance of item modifications proposed by the EQ-HWB developers after the initial version was published. METHODS: A multicenter cross-sectional study included 900 patients with anxiety and/or depression in China. The survey included the modified 25-item EQ-HWB and the 12 experimental items that differ between the experimental (2022) and modified (2024) versions. EQ-HWB-9 responses were derived from the EQ-HWB (modified version, 2024). Psychometric evaluation included distributional characteristics, convergent validity (correlations with EQ-5D-5L, Generalized Anxiety Disorder Scale-7, Patient Health Questionnaire-9, Recovering Quality of Life-10, and Short Warwick-Edinburgh Mental Well-being Scale), known-groups validity, test-retest reliability, and exploratory cross-instrument dimensionality (principal component analysis). RESULTS: No ceiling effect was observed (0.8% EQ-HWB, 2.4% EQ-HWB-9). The sleep (9.0%), anxiety (9.4%), and exhaustion (13.4%) items had the lowest ceilings. Convergent validity was strong, particularly with Patient Health Questionnaire-9 and Generalized Anxiety Disorder Scale-7 (items ≤ 0.78; scale ≤ 0.90). Known-groups validity showed large effect sizes across anxiety and depression severity groups. Test-retest reliability was good (item-level Gwet's AC2 0.60-0.97; instrument-level intraclass correlation coefficient 0.72-0.73). EQ-HWB items loaded on 5 factors (mental health and cognition, positive well-being, physical health, pain and discomfort, and social relationships). The differences in psychometric performance between the modified and experimental items varied across items. CONCLUSION: The EQ-HWB/EQ-HWB-9 demonstrate good validity and reliability for assessing health and well-being in Chinese patients with anxiety and/or depression. Results support the potential usefulness of the 2 instruments for cross-sectoral decision making in anxiety and/or depression.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Official Digital Health Technology Assessment Guidelines: An International Comparative Review and Analysis",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jval.2026.04.010",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
+              "国际贸易",
               "医疗创新"
+            ]
+          },
+          {
+            "title_en": "Economic Evaluations of Hypertension Interventions in Pregnancy Lack Standardization: Results of a Systematic Review",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jval.2026.06.025",
+            "abstract_en": "OBJECTIVES: Hypertensive disorders of pregnancy (HDP), including preeclampsia, pose lifelong health risks for women and infants. Although HDP interventions are increasingly evaluated for cost-effectiveness, methodological challenges and heterogeneity between studies exist. This systematic review examines how economic evaluations have been conducted, focusing on methodology, outcome measurement, perspectives, time horizons, and cost-effectiveness conclusions. METHODS: Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 guidelines, we searched MEDLINE, Embase, EconLit, and Web of Science from inception to December 31, 2024 for cost-effectiveness, cost-utility, cost-benefit, cost-consequence, and cost-minimization analyses of HDP interventions. Searching was updated on November 4, 2025. Data on costs, outcomes, and methodology were extracted. Reporting quality was evaluated using Consolidated Health Economic Evaluation Reporting Standards 2022. RESULTS: Thirty-five included studies covered interventions from prevention to management. One-third of cost-effectiveness and cost-utility studies reported only women's outcomes. Among those capturing maternal and infant outcomes, more than half estimated cost-effectiveness using outcomes for only 1 party. The remainder generated results for mothers and infants but using different approaches. Long-term maternal cardiovascular risks and infant outcomes were rarely extrapolated. Most studies adopted healthcare perspectives. Screening, prevention, and diagnostic interventions were frequently cost-effective, whereas evidence for treatment and management strategies was mixed. Most studies reported cost per preeclampsia case averted; fewer applied generic measures, limiting comparability. CONCLUSIONS: Economic evaluations of HDP interventions face methodological challenges, particularly in capturing joint maternal and infant impacts. Furthermore, future studies should use adequate time horizons, wider perspectives, and generic health outcomes to ensure that cost-effectiveness evidence captures the full value of HDP interventions and informs policies optimizing maternal and neonatal health.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Psychometric Properties of Multiattribute Utility Instruments in Pediatric Solid Organ Transplantation and Related Conditions: A COnsensus-based Standards for the selection of health Measurement INstruments (COSMIN) Systematic Review",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jval.2026.05.007",
+            "abstract_en": "OBJECTIVES: This study aimed to systematically review the psychometric properties of multiattribute utility instruments (MAUIs) used in pediatric solid organ transplant populations. METHODS: Studies reporting psychometric properties of MAUIs in pediatric solid organ transplant recipients were peer-reviewed. Searches were conducted in PubMed, Scopus, Web of Science, CINAHL, and ProQuest between May and June 2025. Methodological quality was evaluated using the Consensus-Based Standards for the Selection of Health Measurement Instruments Risk-of-Bias checklist. Reliability and interrater and intrarater agreement were assessed using the intraclass correlation coefficient or kappa statistic (κ). Construct validity and responsiveness were evaluated based on the confirmation of previous established hypotheses. Evidence was synthesized according to Grading of Recommendations Assessment, Development, and Evaluation approach. RESULTS: A total of 15 studies were analyzed, identifying 7 MAUIs. Overall, the psychometric evidence was indirect because few studies explicitly aimed to evaluate psychometric properties. The most frequently used instruments were HUI2 and HUI3; however, their psychometric performance was inconsistent. Content validity was only explored for 16D and 17D instruments. Evidence related to EQ-5D-Y-3L focused on its dimensions and visual analog scale scores, with no studies assessing utility scores. The 16D instrument demonstrated good convergent validity with Pediatric Quality-of-Life Inventory, whereas findings for the Child Health Utility Instrument-9, HUI2, and HUI3 were insufficient. Data on interpretability were also inconsistent. CONCLUSIONS: None of the instruments used in pediatric transplant populations demonstrated better psychometric properties than others, which may be related to variability and sample size indirect nature of the evidence. Significant gaps remain in the implementation of these instruments and in the use of value set utility scores, particularly in clinically complex populations and among toddlers or infants.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Reframing NICE’s Cost-Effectiveness Threshold: Technical Benchmark or Policy Signal? A Documentary Content Analysis",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jval.2026.07.004",
+            "abstract_en": "OBJECTIVES: This study aimed to examine how governmental, industry, academic, consultancy, journalistic, and international health technology assessment (HTA) stakeholders framed the cost-effectiveness threshold (CET) uplift announced for the National Institute for Health and Care Excellence (NICE) in December 2025 during the early phase of policy debate. METHODS: A qualitative documentary content analysis was conducted following the READ framework (Ready your materials, Extract data, Analyse data, and Distil your findings) for systematic document analysis in health policy research. Twenty-seven publicly available documents published between October 2025 and March 2026 were purposively sampled across government, NICE, industry, academia, consultancy, journalism, civil society, and international HTA actors. Data were analyzed through iterative coding and thematic synthesis. RESULTS: The 2025 to 2026 debate extended beyond technical discussions of cost-effectiveness and revealed 5 interrelated themes. First, government documents explicitly reframed the CET as an instrument of industrial policy, economic growth, and pharmaceutical competitiveness. Second, substantial disagreement emerged regarding HTA governance and ministerial involvement in threshold setting. Third, stakeholders advanced competing interpretations of the consequences of the reform, with government and industry emphasizing innovation access, whereas academic and public-interest sources highlighted opportunity costs, service displacement, and population-health impacts. Fourth, many documents situated the reform within broader geopolitical and pharmaceutical-policy dynamics, including trade negotiations, investment incentives, and potential international spillovers. Finally, stakeholders expressed contrasting views regarding transparency, consultation, and procedural legitimacy. CONCLUSIONS: The NICE threshold uplift was framed as a politically mediated reform with implications for industrial strategy, HTA governance, healthcare resource allocation, and public trust. The findings demonstrate how CETs can become sites of broader political, economic, and institutional contestation, extending beyond their conventional role within health-economic evaluation.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "企业创新",
+              "医药产业",
+              "医疗创新",
+              "创新药"
             ]
           }
         ],
