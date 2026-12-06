@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-11-29 12:57:26",
+  "updated_at": "2026-12-06 12:50:08",
   "translation": {
     "engine": "kimi",
     "model": "moonshot-v1-8k",
     "enabled": true,
     "success_count": 0,
-    "fail_count": 333,
+    "fail_count": 320,
     "failed_examples": [
-      "Inequality and Racial Backlash: Evidence from the Reconstruction Era and the Fre :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
-      "How do majority groups respond to narrowing inequality in racially polarized env :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
-      "The Returns to Government R&amp;D: Evidence from US Appropriations Shocks :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
-      "Based on a narrative classification of all significant postwar changes in R&D ap :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
-      "Residential Segregation and Unequal Access to Local Public Services in India: Ev :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
-      "We study residential segregation and access to public services across 1.5 millio :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p"
+      "Difference-in-Differences with a Continuous Treatment :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
+      "This paper analyzes difference-in-differences designs with a continuous treatmen :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
+      "Investment, Emissions, and Reliability in Electricity Markets :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
+      "This paper explores how to reduce emissions from electricity generation while pr :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
+      "Optimal Monetary Policy during a Cost of Living Crisis :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
+      "How should monetary policy respond to sectoral shocks in a world where consumpti :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p"
     ],
     "note": "Set KIMI_API_KEY to enable Chinese translation."
   },
@@ -167,72 +167,69 @@
         "query_name": "American Economic Review",
         "issn": "0002-8282",
         "resolved_name": "American Economic Review",
-        "issue_title": "Volume 116, Issue 11",
+        "issue_title": "Volume 116, Issue 12",
         "issue_url": "https://www.aeaweb.org/journals/aer",
         "matched_count": 6,
-        "total_in_issue": 11,
+        "total_in_issue": 14,
         "papers": [
           {
-            "title_en": "Inequality and Racial Backlash: Evidence from the Reconstruction Era and the Freedmen's Bureau",
+            "title_en": "Difference-in-Differences with a Continuous Treatment",
             "title_zh": "",
-            "url": "https://doi.org/10.1257/aer.20241561",
-            "abstract_en": "How do majority groups respond to narrowing inequality in racially polarized environments? We study this by examining the Freedmen's Bureau, an agency created after the US Civil War to aid former slaves and launch institutional reform in the South. Using new historical records and an event-study approach, we estimate the bureau's impact on political, social, and economic outcomes. Vote shares for Democrats, the party that previously championed slavery and opposed Black civil rights, initially eroded in bureau counties, but these impacts faded as federal oversight weakened. Racial backlash emerged rapidly and persisted, suggesting White majorities sought to offset Black progress. (JEL D63, D72, J15, N31, N41)",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "The Returns to Government R&amp;D: Evidence from US Appropriations Shocks",
-            "title_zh": "",
-            "url": "https://doi.org/10.1257/aer.20231684",
-            "abstract_en": "Based on a narrative classification of all significant postwar changes in R&D appropriations for five major federal agencies, we find that an increase in nondefense R&D appropriations leads to increases in various measures of innovative activity and higher business-sector productivity in the long run. We structurally estimate the production function elasticity of nondefense government R&D capital using the SP-IV methodology of Lewis and Mertens (2024) and obtain implied returns of 140 to 210 percent over the postwar period. The estimates indicate that government-funded R&D accounts for one-fifth of business-sector TFP growth since WWII and imply substantial underfunding of nondefense R&D. (JEL D24, E23, H50, O31, O33, O38)",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Residential Segregation and Unequal Access to Local Public Services in India: Evidence from 1.5 Million Neighborhoods",
-            "title_zh": "",
-            "url": "https://doi.org/10.1257/aer.20240179",
-            "abstract_en": "We study residential segregation and access to public services across 1.5 million urban and rural neighborhoods in India. Muslim and Scheduled Caste segregation in India is high by global standards and only slightly lower than Black-White segregation in the United States. Within cities, public facilities and infrastructure are systematically less available in Muslim and Scheduled Caste neighborhoods. Nearly all regressive allocation is across neighborhoods within cities—at the most informal and least studied form of government. These inequalities are not visible in the aggregate data typically used for research and policy. (JEL H76, J15, O15, O17, O18, R23)",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "The Unequal Economic Consequences of Carbon Pricing",
-            "title_zh": "",
-            "url": "https://doi.org/10.1257/aer.20230448",
-            "abstract_en": "This paper studies the economic impacts of carbon pricing. Exploiting institutional features of the European carbon market and high-frequency data, I identify carbon policy shocks and trace their dynamic effects. A restrictive carbon policy shock raises energy prices, reduces emissions, spurs green innovation, but decreases economic activity—disproportionately burdening poorer households. Not only are the poor more affected because of their higher energy spending, but they also experience larger income losses. These indirect, general equilibrium effects via income and employment play an important role in the transmission of carbon pricing policies, accounting for about two-thirds of the aggregate consumption response. (JEL E23, E24, O44, Q41, Q54, Q55, Q58)",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "产业经济",
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Union Bargaining Power and the Amenity-Wage Trade-Off",
-            "title_zh": "",
-            "url": "https://doi.org/10.1257/aer.20240766",
-            "abstract_en": "This paper studies how collective bargaining affects wages and amenities. By merging collective bargaining agreements (CBAs) to linked employer-employee data in Brazil, I combine rich contracted amenities with wage information. I implement a difference-in-differences strategy that exploits a court ruling enforcing CBA continuation (i.e., ultra-activity) to estimate the effects of union bargaining power. Strengthening unions raises wages and amenities without reducing employment—increasing retention despite some labor-labor substitution. A revealed-preference approach shows that amenities account for 45 percent of total compensation gains. These findings suggest that collective bargaining can offset monopsony power, but employers retain the right-to-manage workforce composition. (JEL J31, J32, J42, J51, J52, O15)",
+            "url": "https://doi.org/10.1257/aer.20240137",
+            "abstract_en": "This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having important limitations as meaningful summaries of treatment effects. Finally, we introduce estimation procedures that avoid these drawbacks and demonstrate them in an empirical application. (JEL C14, C21, C23, D33, I13, I18)",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易"
             ]
           },
           {
-            "title_en": "The Causal Effects of Global Supply Chain Disruptions on Macroeconomic Outcomes: Evidence and Theory",
+            "title_en": "Investment, Emissions, and Reliability in Electricity Markets",
             "title_zh": "",
-            "url": "https://doi.org/10.1257/aer.20250081",
-            "abstract_en": "We study the causal effects of global supply chain disruptions by constructing a new index of real-time port congestion using Automatic Identification System data from container ships and a spatial clustering algorithm. We develop a model with search frictions between producers and retailers that links upstream production slack to downstream supply shortages and captures output and price responses to supply chain shocks. The co-movements of output, prices, spare capacity, and market tightness provide novel identification restrictions. We find that demand and supply shocks drove US disinflation in 2020, while the inflation surge in 2021 was driven mainly by supply chain shocks. (JEL C43, E31, F14, F23, L14, L92)",
+            "url": "https://doi.org/10.1257/aer.20240168",
+            "abstract_en": "This paper explores how to reduce emissions from electricity generation while preventing blackouts. Wind and solar are zero-emissions but intermittent, which can lead to blackouts if the entry of renewables causes more reliable power plants to retire. I build a structural dynamic oligopoly model of investment in generators of different energy sources. Using data from Western Australia, I show that a combination of carbon taxes and capacity subsidies substantially reduces emissions while keeping reliable generators from retiring, thereby maintaining a low risk of blackouts. I also explore the impact of renewable subsidies and storage. (JEL D43, H23, L94, L98, Q42, Q48, Q54)",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Optimal Monetary Policy during a Cost of Living Crisis",
+            "title_zh": "",
+            "url": "https://doi.org/10.1257/aer.20240338",
+            "abstract_en": "How should monetary policy respond to sectoral shocks in a world where consumption baskets vary systematically across households? We present a multisector New Keynesian model with generalized, nonhomothetic preferences and inequality. The output gap is governed by a marginal consumer price index (MCPI) rather than the regular CPI. Policy trade-offs are shaped by a novel wedge in the New Keynesian Phillips curve (NKPC). Analytical results and quantitative simulations show that, following negative shocks to necessity sectors, the NKPC is shifted upward, increasing CPI inflation but decreasing the output gap. We find that the optimal policy response is relatively accommodative. (JEL D31, E12, E21, E23, E31, E52, E58)",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易"
+            ]
+          },
+          {
+            "title_en": "The Long-Term Effects of Management and Technology Transfers: Comment",
+            "title_zh": "",
+            "url": "https://doi.org/10.1257/aer.20250473",
+            "abstract_en": "Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
+            "title_zh": "",
+            "url": "https://doi.org/10.1257/aer.20240699",
+            "abstract_en": "This paper studies robust mechanism design in bilateral trade under limited information. I introduce a new class of mechanisms in which the buyer and seller submit a bid and an ask, and trade occurs when the bid-ask difference exceeds a random spread drawn from a publicly known distribution. Conditional on trade, the asset is sold at the midpoint price, and each trader pays the same commission, which depends on the bid-ask difference through a function determined by the random spread distribution. I show that these mechanisms, termed generalized double auctions, are strategy proof and include both welfare-guarantee-maximizing and profit-guarantee-maximizing mechanisms. (JEL C72, D44, D82, D83)",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易"
+            ]
+          },
+          {
+            "title_en": "Default and Interest Rate Shocks: Renegotiation Matters",
+            "title_zh": "",
+            "url": "https://doi.org/10.1257/aer.20241072",
+            "abstract_en": "We develop a sovereign default model with debt renegotiation in which interest rate shocks affect default incentives through two mechanisms. Under the standard mechanism, higher interest rates tighten the government's budget constraint. Under the renegotiation mechanism, higher rates increase lenders’ opportunity cost of holding delinquent debt, which makes lenders accept larger haircuts and makes default more attractive for the government. We argue that our novel renegotiation mechanism reconciles standard sovereign default models with the narrative that the sharp increase in the real interest rate in the United States was a relevant factor in the defaults of the early 1980s. (JEL E43, E44, F34, G21, G28, O16, O19)",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
             ]
           }
         ],
@@ -377,7 +374,7 @@
             "title_en": "Environmental Consequences of Hydrocarbon Infrastructure Policy",
             "title_zh": "",
             "url": "https://doi.org/10.1086/742713",
-            "abstract_en": "The U.S. shale boom has profoundly increased crude oil movements by both pipelines-the traditional mode of transportation-and railroads.This paper develops a model of how pipeline investment and railroad use are determined in equilibrium, emphasizing how railroads' flexibility allows them to compete with pipelines.We show that policies that address crude-by-rail's environmental externalities by increasing its costs should lead to large increases in pipeline investment and substitution of oil flows from rail to pipe.Similarly, we find that policies enjoining pipeline construction would cause 80-90% of the displaced oil to flow by rail instead.",
+            "abstract_en": "The U.S. shale boom has profoundly increased crude oil movements by both pipelines-the traditional mode of transportation-and railroads. This paper develops a model of how pipeline investment and railroad use are determined in equilibrium, emphasizing how railroads' flexibility allows them to compete with pipelines. We show that policies that address crude-by-rail's environmental externalities by increasing its costs should lead to large increases in pipeline investment and substitution of oil flows from rail to pipe. Similarly, we find that policies enjoining pipeline construction would cause 80-90% of the displaced oil to flow by rail instead.",
             "abstract_zh": "",
             "matched_topics": [
               "医药产业",
@@ -388,7 +385,7 @@
             "title_en": "Why Is Intermediating Houses So Difficult? Evidence from iBuyers",
             "title_zh": "",
             "url": "https://doi.org/10.1086/742710",
-            "abstract_en": "We study the frictions in dealer-intermediation in residential real estate through the lens of \"iBuyers,\" technology entrants, who purchase and sell residential real estate through online platforms.iBuyers supply liquidity to households by allowing them to avoid a lengthy sale process.They sell houses quickly and earn a 5% spread.Their prices are well explained by a simple hedonic model, consistent with their use of algorithmic pricing.iBuyers choose to intermediate in markets that are liquid, and in which automated valuation models have low pricing error.These facts suggest that iBuyers' speedy offers may come at the cost of information loss concerning house attributes that are difficult to capture in an algorithm, resulting in adverse selection.We calibrate a dynamic structural search model with adverse selection to understand and quantify the economic forces underlying the tradeoffs of dealer intermediation in this market.The model reveals the central tradeoff to intermediating in residential real estate.To provide valuable liquidity service, transactions must be closed quickly.Yet, the intermediary must also be able to price houses accurately to avoid adverse selection, which is difficult to accomplish quickly.We find that low underlying liquidity exacerbates adverse selection.Our analysis suggests that iBuyers' technology provides a middle ground: they can transact quickly limiting information loss.Even with this technology, intermediation is only profitable in the most liquid and easy to value houses.Therefore, iBuyers' technology allows them to supply liquidity, but only in pockets where it is relatively least valuable.We also find limited scope for dealer intermediation even with improved pricing technology, suggesting that underlying liquidity will be an impediment for intermediation in the future.",
+            "abstract_en": "We study the frictions in dealer-intermediation in residential real estate through the lens of \"iBuyers,\" technology entrants, who purchase and sell residential real estate through online platforms.iBuyers supply liquidity to households by allowing them to avoid a lengthy sale process. They sell houses quickly and earn a 5% spread. Their prices are well explained by a simple hedonic model, consistent with their use of algorithmic pricing.iBuyers choose to intermediate in markets that are liquid, and in which automated valuation models have low pricing error. These facts suggest that iBuyers' speedy offers may come at the cost of information loss concerning house attributes that are difficult to capture in an algorithm, resulting in adverse selection. We calibrate a dynamic structural search model with adverse selection to understand and quantify the economic forces underlying the tradeoffs of dealer intermediation in this market. The model reveals the central tradeoff to intermediating in residential real estate. To provide valuable liquidity service, transactions must be closed quickly. Yet, the intermediary must also be able to price houses accurately to avoid adverse selection, which is difficult to accomplish quickly. We find that low underlying liquidity exacerbates adverse selection. Our analysis suggests that iBuyers' technology provides a middle ground: they can transact quickly limiting information loss. Even with this technology, intermediation is only profitable in the most liquid and easy to value houses. Therefore, iBuyers' technology allows them to supply liquidity, but only in pockets where it is relatively least valuable. We also find limited scope for dealer intermediation even with improved pricing technology, suggesting that underlying liquidity will be an impediment for intermediation in the future.",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
@@ -399,7 +396,7 @@
             "title_en": "Peer Effects and Rank Concerns in the Classroom",
             "title_zh": "",
             "url": "https://doi.org/10.1086/742714",
-            "abstract_en": "I examine how disruptions to students' environments propagate to their classmates to understand the mechanisms behind peer interactions in the classroom.I combine administrative and survey data from Chile with detailed measures of housing damages from the 2010 earthquake, one of the most violent ever recorded.Damages to a student's own home reduced achievement and raised self-reported cost of study effort.Average damages among classmates induced schools to reallocate resources towards student support and increased achievement.In contrast, dispersion in classmates' damages had heterogeneous achievement effects across the prior performance distribution, which schools did not appear to mitigate, pointing to peer interactions.Motivated by evidence suggesting students value classroom rank, I show that a game-of-status model of competition for grades rationalizes the findings.The results suggest that, beyond production complementarities and a desire to conform, a desire to compete could shape peer effects on learning.2 Examples of studies using naturally occurring exogenous variation in peer characteristics to account for confounding effects are Hoxby (2000); Angrist and Lang (2004); Hoxby and Weingarth (2005); Lavy, Paserman, and Schlosser (2012); Imberman, Kugler, and Sacerdote (2012).3 I gratefully acknowledge Prof. Sergio Ruiz of the Geology Department at the University of Chile, a leading expert on the seismic vulnerability of Chilean buildings, for feedback on the damage measure.The measure falls within Deterministic Earthquake Loss Estimation, which aims to estimate losses from a specific seismic event.It stands in contrast to Probabilistic Earthquake Loss Estimation, which aims to predict potential losses from many possible seismic events (McGuire (2004)).",
+            "abstract_en": "I examine how disruptions to students' environments propagate to their classmates to understand the mechanisms behind peer interactions in the classroom.I combine administrative and survey data from Chile with detailed measures of housing damages from the 2010 earthquake, one of the most violent ever recorded. Damages to a student's own home reduced achievement and raised self-reported cost of study effort. Average damages among classmates induced schools to reallocate resources towards student support and increased achievement. In contrast, dispersion in classmates' damages had heterogeneous achievement effects across the prior performance distribution, which schools did not appear to mitigate, pointing to peer interactions. Motivated by evidence suggesting students value classroom rank, I show that a game-of-status model of competition for grades rationalizes the findings. The results suggest that, beyond production complementarities and a desire to conform, a desire to compete could shape peer effects on learning.2 Examples of studies using naturally occurring exogenous variation in peer characteristics to account for confounding effects are Hoxby (2000); Angrist and Lang (2004); Hoxby and Weingarth (2005); Lavy, Paserman, and Schlosser (2012); Imberman, Kugler, and Sacerdote (2012).3 I gratefully acknowledge Prof. Sergio Ruiz of the Geology Department at the University of Chile, a leading expert on the seismic vulnerability of Chilean buildings, for feedback on the damage measure. The measure falls within Deterministic Earthquake Loss Estimation, which aims to estimate losses from a specific seismic event. It stands in contrast to Probabilistic Earthquake Loss Estimation, which aims to predict potential losses from many possible seismic events (McGuire (2004)).",
             "abstract_zh": "",
             "matched_topics": [
               "创新药"
@@ -482,6 +479,16 @@
             ]
           },
           {
+            "title_en": "The Social Learning Barrier",
+            "title_zh": "",
+            "url": "https://doi.org/10.3982/ecta24769",
+            "abstract_en": "Long‐lived agents interact repeatedly in a social network. In each period, each agent observes a private signal, chooses an action, and then observes the actions of her neighbors. We show that the learning rate of the slowest‐learning agent is capped by a constant that depends only on the distribution of the most informative private signal, but not on the number of agents, the network structure, correlations between the private signals, or the agents' strategies. For equilibrium learning with rational agents, the same result bounds the learning rate of every agent in any equilibrium under a broad class of conditions. The result is driven by an information‐theoretic tradeoff between optimal action choices and information revelation.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易"
+            ]
+          },
+          {
             "title_en": "Two‐Sided Markets Shaped by Platform‐Guided Search",
             "title_zh": "",
             "url": "https://doi.org/10.3982/ecta22288",
@@ -499,16 +506,6 @@
             "abstract_zh": "",
             "matched_topics": [
               "创新药"
-            ]
-          },
-          {
-            "title_en": "The Social Learning Barrier",
-            "title_zh": "",
-            "url": "https://doi.org/10.3982/ecta24769",
-            "abstract_en": "Long‐lived agents interact repeatedly in a social network. In each period, each agent observes a private signal, chooses an action, and then observes the actions of her neighbors. We show that the learning rate of the slowest‐learning agent is capped by a constant that depends only on the distribution of the most informative private signal, but not on the number of agents, the network structure, correlations between the private signals, or the agents' strategies. For equilibrium learning with rational agents, the same result bounds the learning rate of every agent in any equilibrium under a broad class of conditions. The result is driven by an information‐theoretic tradeoff between optimal action choices and information revelation.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
             ]
           }
         ],
@@ -884,136 +881,20 @@
         "query_name": "Journal of International Economics",
         "issn": "0022-1996",
         "resolved_name": "Journal of International Economics",
-        "issue_title": "Published 2026-12",
+        "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-international-economics",
-        "matched_count": 12,
-        "total_in_issue": 18,
+        "matched_count": 1,
+        "total_in_issue": 1,
         "papers": [
           {
-            "title_en": "Love-for-variety: with an application to an Armington model of competitive trade",
+            "title_en": "“Oh, give me a home (trade share)”: Differential import price inflation and gains from trade across U.S. households",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104345",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
-            ]
-          },
-          {
-            "title_en": "Reshaping factory Asia: How did the US-China trade war affect the Asian-Pacific supply chain?",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104327",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
-            ]
-          },
-          {
-            "title_en": "Input sourcing, trade liberalization, and diversifying mergers",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104347",
-            "abstract_en": "We show that a firm’s expertise in managing specific inputs—its core competence—is a key driver of diversifying mergers. While prior work shows that such capabilities drive organic, within-firm product expansion, we demonstrate that they also motivate firms’ inorganic growth through acquisition of external firms. Using China’s 2001 WTO accession as a natural experiment, we find that a reduction in tariffs on common inputs of two industries significantly increases the likelihood of a diversifying merger between these two industries. The effect is concentrated in differentiated and innovation-intensive inputs, indicating that the valuable capability lies in mastering complex, knowledge-intensive inputs rather than in sourcing generic ones. The main result holds in a global sample covering 71 economies. Our findings extend the core competence theory by highlighting how input-related capabilities shape firm boundaries across industries.",
+            "url": "https://doi.org/10.1016/j.jinteco.2026.104354",
+            "abstract_en": "Consumers are differentially exposed to trade based on their expenditures, but there is little data on how imported consumption differs across consumer groups and over time. In this paper, we construct “home trade shares” that vary by age, race, marital status, education, and urban status, and use these to analyze differences in inflation and welfare gains from trade for the 1996–2018 period. We find import prices (inclusive of the effects of taste change) held down overall inflation for all groups. Although we estimate gains from trade relative to autarky of around 6%, with heterogeneity across consumer groups, welfare gains over our time period accounting for the effects of taste change are smaller. Gains from trade were high for rural households and young households, and low for Black households. Young households face the highest inflation impact from a uniform increase in import prices, while older households are the least affected.",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
-              "产业经济",
-              "企业创新",
               "创新药"
-            ]
-          },
-          {
-            "title_en": "Exporter survival with uncertainty and experimentation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104311",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
-            ]
-          },
-          {
-            "title_en": "Climate policies as a catalyst for green FDI",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104331",
-            "abstract_en": "This paper assesses the role of climate policies as a catalyst for the deployment of low carbon technologies through foreign direct investment (FDI). Leveraging detailed cross-border project-level information, it identifies “green” FDI and finds that a larger number of active climate policies is associated with higher green FDI inflows. Importantly, climate policies are not linked to lower non-green FDI inflows. The paper also finds heterogeneity across sectors and policy instruments. The association between climate policies and green projects is stronger in energy and manufacturing, and when the recipient’s climate portfolio is tilted towards binding policies (taxes and regulation) and expenditure measures. Finally, results point to policy spillovers, whereby larger climate policy portfolios in the source country are linked to higher green FDI outflows. Moreover, larger climate policy portfolios in the source country can amplify the role of climate policies in the destination country as a catalyst for green FDI.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "国际经济"
-            ]
-          },
-          {
-            "title_en": "Horizontal regulatory barriers in international trade: Evidence from electric plugs",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104312",
-            "abstract_en": "Domestic policies regulating the horizontal dimensions of product differentiation can impede international trade and have become a major concern in contemporary trade negotiations. We estimate trade frictions associated with incompatible designs of electric plugs, a well-known example of a horizontal regulatory barrier. Our findings indicate that fewer electronic devices are exported to destinations with incompatible electric plugs, and this effect operates through both the extensive margin and the intensive margin of exports. These results are further corroborated by an online survey of Chinese electronics exporters. Moreover, incompatible plugs are associated with lower average quality of exported electronic devices, suggesting that horizontal regulatory barriers are linked to variation in the vertical dimension of product differentiation.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
-            ]
-          },
-          {
-            "title_en": "The elusive link between FDI and economic growth: Sectoral heterogeneity and global value chains",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104337",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "国际经济"
-            ]
-          },
-          {
-            "title_en": "Communication costs, direct flights and international trade",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104352",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
-            ]
-          },
-          {
-            "title_en": "Trade shocks and human capital: Evidence from Brazil’s trade liberalization",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104334",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
-            ]
-          },
-          {
-            "title_en": "Transportation networks, technology adoption, and structural transformation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104325",
-            "abstract_en": "We investigate how transportation networks influence agricultural technology adoption and structural transformation. Our empirical results show that improved transport networks lower non-labor input prices relative to wages and promote the adoption of more productive labor-saving technologies. These changes increase agricultural labor productivity and facilitate structural transformation. In our calibrated model, transportation improvements alone account for a 2.2–2.5 percentage-point decline in India’s agricultural employment share, representing approximately 16–18 percent of the total decline observed in the data. A counterfactual exercise in which farmers cannot choose their technology results in a smaller structural transformation, highlighting the role of farmers’ adoption decision in the process of structural transformation.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Spillover effects of foreign currency loans: The role of the bank lending channel",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104342",
-            "abstract_en": "Exchange rate shocks can affect firms borrowing only in local currency when their banks suffer foreign currency loan losses. Using Hungarian credit registry data and the unexpected January 2015 Swiss franc (CHF) appreciation, banks’ CHF corporate loan exposure is associated with a contraction in local currency credit supply. Comparing banks lending to the same local currency borrower, a one standard deviation higher exposure is associated with about a 10 percentage point larger decline in local currency loan growth, on both the intensive and extensive margins. Consistent with a balance sheet mechanism, more exposed banks experience worse CHF loan performance and lower capital adequacy, and local currency lending contracts more for banks with weaker capital and liquidity. Local currency borrowers cannot fully substitute towards less exposed lenders, and investment declines when internal liquidity is insufficient. Foreign currency lending can transmit exchange rate shocks to local currency borrowers through banks.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际经济",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Global production networks and imperfect competition",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jinteco.2026.104315",
-            "abstract_en": "How do global production networks and market structure interact to shape the welfare effects of trade and competition policy? We develop a model with two-sided firm heterogeneity, matching frictions, and imperfect supplier competition. More productive buyers match with more suppliers, inducing tougher competition among them, lower input costs, and higher profits. Entry upstream thus benefits primarily high-productivity buyers, while lower trade or matching costs favor mid-productivity buyers. Reduced-form evidence confirms that larger French and Chilean firms import higher quantities at lower prices as more Chinese suppliers enter, and that suppliers charge diversified buyers lower markups. We estimate the model by adapting recent methods for combinatorial, discrete-choice problems. Counterfactuals reveal that the interaction of endogenous networks and markups significantly amplifies the gains from policies that facilitate supplier entry or firm matching, as well as from modern trade agreements that combine trade cost cuts with such policies.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "产业经济"
             ]
           }
         ],
@@ -1027,7 +908,7 @@
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-development-economics",
         "matched_count": 12,
-        "total_in_issue": 33,
+        "total_in_issue": 36,
         "papers": [
           {
             "title_en": "Relative affluence and mental health: Evidence from quasi-random class assignments",
@@ -1102,12 +983,13 @@
             ]
           },
           {
-            "title_en": "Gas flaring, agricultural productivity and labor reallocation: Evidence from Nigeria",
+            "title_en": "Constraints on children’s education: Enrollment, effort, and work decisions in Mexico",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jdeveco.2026.103947",
-            "abstract_en": "of the Paper This paper investigates the impact of natural gas flaring—a byproduct of oil production—on agricultural productivity in Nigeria. Using a panel dataset of Nigerian households from the Living Standards Measurement Study (LSMS) spanning 2012–2018, combined with geocoded data on monthly gas flaring volumes from oil fields, the study employs variation in the timing of interview surveys to assess effects of gas flaring during harvest and planting seasons. The analysis focuses on southern Nigeria, where oil production is concentrated, and leverages a 2010 policy reform (Local Content Act) that increased local onshore oil activities and thus gas flaring. The empirical strategy includes fixed effects (household, and region-by-month-by-year) to control for unobserved heterogeneity, weather variables (precipitation and temperature), and an instrumental variable approach using global oil price changes interacted with pre-sample flaring intensity to address endogeneity. Key outcomes measured are real crop yield per hectare and labor productivity (real agricultural output divided by worker-days). The findings reveal significant negative effects during the harvest season, particularly in rainy periods, but minimal impacts during planting. Mechanisms are explored through satellite data on air pollutants, showing elevated levels of black carbon, sulfur dioxide, and nitrogen dioxide in flaring areas. Robustness checks confirm the results against various confounders like conflicts, oil spills, and placebo tests. The paper contributes to literature on the impact of air pollution on worker productivity and crop yields and climate change impacts on agriculture, highlighting policy needs to mitigate environmental costs from extractive industries in developing countries.",
+            "url": "https://doi.org/10.1016/j.jdeveco.2026.103971",
+            "abstract_en": "When children work, their education competes for their time and effort. This paper develops and estimates a structural model in which Mexican students finishing primary school choose whether to enroll in secondary school, whether to work while in school, and how much study effort to exert. Choices depend on local school options, travel distance, and local labor market wages. The model is estimated using test scores, survey data from students and parents, school locations, and census-derived wage data. These estimates are then used to investigate the key barriers to students’ academic success and evaluate a range of educational policies. Counterfactual exercises show that even modest enforcement of child labor restrictions raises enrollment by more than eliminating travel distance entirely, showing the importance of opportunity costs. Results also show significant heterogeneity in student effort choices, with effort being more productive in high-quality schools. This heterogeneity implies that policies equalizing school access cannot fully equalize students’ educational outcomes without also addressing differences in school quality. The paper also evaluates alternative conditional cash transfer program designs, some of which condition transfers on academic performance.",
             "abstract_zh": "",
             "matched_topics": [
+              "国际贸易",
               "创新药"
             ]
           },
@@ -1123,13 +1005,24 @@
             ]
           },
           {
+            "title_en": "Gas flaring, agricultural productivity and labor reallocation: Evidence from Nigeria",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jdeveco.2026.103947",
+            "abstract_en": "of the Paper This paper investigates the impact of natural gas flaring—a byproduct of oil production—on agricultural productivity in Nigeria. Using a panel dataset of Nigerian households from the Living Standards Measurement Study (LSMS) spanning 2012–2018, combined with geocoded data on monthly gas flaring volumes from oil fields, the study employs variation in the timing of interview surveys to assess effects of gas flaring during harvest and planting seasons. The analysis focuses on southern Nigeria, where oil production is concentrated, and leverages a 2010 policy reform (Local Content Act) that increased local onshore oil activities and thus gas flaring. The empirical strategy includes fixed effects (household, and region-by-month-by-year) to control for unobserved heterogeneity, weather variables (precipitation and temperature), and an instrumental variable approach using global oil price changes interacted with pre-sample flaring intensity to address endogeneity. Key outcomes measured are real crop yield per hectare and labor productivity (real agricultural output divided by worker-days). The findings reveal significant negative effects during the harvest season, particularly in rainy periods, but minimal impacts during planting. Mechanisms are explored through satellite data on air pollutants, showing elevated levels of black carbon, sulfur dioxide, and nitrogen dioxide in flaring areas. Robustness checks confirm the results against various confounders like conflicts, oil spills, and placebo tests. The paper contributes to literature on the impact of air pollution on worker productivity and crop yields and climate change impacts on agriculture, highlighting policy needs to mitigate environmental costs from extractive industries in developing countries.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
             "title_en": "Trade liberalisation and intergenerational educational mobility in India",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.jdeveco.2026.103974",
-            "abstract_en": "",
+            "abstract_en": "This study examines how India’s 1991 trade liberalisation affected intergenerational educational mobility. We construct a relative rank-based measure of mobility across two generations of the same household from the India Human Development Survey (2011-12) and use district tariff shocks as exogenous variation in trade exposure. Exposure is continuous: the share of an individual’s schooling-continuation years falling after the reform. In a within-district design, a 10-percentage-point tariff cut raises the probability that a household remains in the same educational quintile across generations by 4.1 percentage points at full exposure, against 3.6 under a binary coding. Upward mobility is unaffected. Attainment in years moves by a similar amount but is imprecisely estimated, because the response is concentrated where a year of schooling moves rank most. Tariff cuts fell disproportionately on skill-intensive industries, compressing regional skill premia and household education spending, weakening the incentive for investment that would have changed relative position.",
             "abstract_zh": "",
             "matched_topics": [
-              "国际贸易"
+              "国际贸易",
+              "创新药"
             ]
           },
           {
@@ -1140,16 +1033,6 @@
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易"
-            ]
-          },
-          {
-            "title_en": "Do black politicians matter? Political leadership and racial composition in top public sector positions",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jdeveco.2026.103957",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
             ]
           }
         ],
@@ -1285,16 +1168,16 @@
         "query_name": "Journal of Industrial Economics",
         "issn": "0022-1821",
         "resolved_name": "Journal of Industrial Economics",
-        "issue_title": "Volume 74, Issue 3",
+        "issue_title": "Volume 74, Issue 4",
         "issue_url": "https://onlinelibrary.wiley.com/journal/14676451",
-        "matched_count": 3,
+        "matched_count": 5,
         "total_in_issue": 7,
         "papers": [
           {
             "title_en": "Issue Information",
             "title_zh": "",
-            "url": "https://doi.org/10.1111/joie.70043",
-            "abstract_en": "rst in 1952, the Journal of Industrial Economics has a very wide international circulation, and is recognized as a leading journal in the fi eld of industrial economics.It was founded to promote the analysis of modern industry, particularly the behaviour of fi rms and the functioning of markets.Contributions are welcomed in all areas of industrial economics including: organisation of industry, applied oligopoly theory, product diff erentiation and technical change; theory of the fi rm and internal organisation; regulation, monopoly, merger and technology policy.These subjects may often draw on adjacent areas such as international economics, labour economics and law, but it is not the goal of this journal to publish papers that would better fi t in specialized journals in these other fi elds.The Journal has a tradition of publishing a blend of theory and evidence.Theoretical papers are welcomed and should be presented so as to highlight their implications for policy and/or empirical analysis.Likewise, empirical papers should have a sound theoretical base; and where novel econometric techniques are applied, these should be clearly explained.Case studies should be motivated by, and inform, economic theory and should avoid pure description.The Editors are ready to publish shorter notes which report signifi cant new data or empirical results, or are short comments on subjects which have featured in previous issues of the Journal.",
+            "url": "https://doi.org/10.1111/joie.70055",
+            "abstract_en": "first in 1952, the Journal of Industrial Economics has a very wide international circulation, and is recognized as a leading journal in the field of industrial economics. It was founded to promote the analysis of modern industry, particularly the behaviour of firms and the functioning of markets. Contributions are welcomed in all areas of industrial economics including: organisation of industry, applied oligopoly theory, product differentiation and technical change; theory of the firm and internal organisation; regulation, monopoly, merger and technology policy. These subjects may often draw on adjacent areas such as international economics, labour economics and law, but it is not the goal of this journal to publish papers that would better fit in specialized journals in these other fields. The Journal has a tradition of publishing a blend of theory and evidence. Theoretical papers are welcomed and should be presented so as to highlight their implications for policy and/or empirical analysis. Likewise, empirical papers should have a sound theoretical base; and where novel econometric techniques are applied, these should be clearly explained. Case studies should be motivated by, and inform, economic theory and should avoid pure description. The Editors are ready to publish shorter notes which report significant new data or empirical results, or are short comments on subjects which have featured in previous issues of the Journal.",
             "abstract_zh": "",
             "matched_topics": [
               "国际经济",
@@ -1302,24 +1185,43 @@
             ]
           },
           {
-            "title_en": "RPM and Vertical Integration With Upstream Competition and Noncontractible Efforts",
+            "title_en": "Asymmetric Pass‐Through and Competition",
             "title_zh": "",
-            "url": "https://doi.org/10.1111/joie.70026",
-            "abstract_en": "ABSTRACT We study RPM and vertical integration in a common agency setting with two differentiated manufacturers and one retailer, where consumer demand depends on both the manufacturers' and retailer's noncontractible efforts. Under vertical separation, the adoption of maximum RPM by both manufacturers is an equilibrium and intensifies competition, since manufacturing margins are positive to incentivize manufacturing effort. This benefits consumers and may lower industry profits relative to a scenario where RPM is not available. Vertical integration between the retailer and one of the manufacturers increases industry profits and, when retail effort is also important, may benefit consumers by mitigating double marginalization.",
+            "url": "https://doi.org/10.1111/joie.70036",
+            "abstract_en": "ABSTRACT We study the retail price pass‐through of four major tax changes in petroleum products using daily pricing data from gas stations on small Greek islands. We find that (i) the pass‐through of the tax hikes is five times higher than for the tax decrease, (ii) the pass‐through of the tax hikes increases with competition, while that of the tax decrease does not, (iii) there is significant asymmetry in the speed of price adjustments, and (iv) the asymmetric price adjustment can be rationalized by either tacit collusion or consumer search behavior, as the most plausible explanations.",
             "abstract_zh": "",
             "matched_topics": [
-              "国际贸易",
               "产业经济"
             ]
           },
           {
-            "title_en": "Microcredit From Delaying Bill Payments",
+            "title_en": "Simultaneous and Sequential Competition With Asymmetric Information and Externalities",
             "title_zh": "",
-            "url": "https://doi.org/10.1111/joie.70028",
-            "abstract_en": "ABSTRACT Delaying bill payments to public utilities may provide an important strategy for households with volatile incomes to smooth their consumption. At the same time, allowing late payments may reduce net revenues for utilities, which often leads to higher prices to cover costs. Using billing records from a large water utility in Manila, this paper estimates a household consumption and savings model to evaluate counterfactual payment policies. A popular proposal to ensure upfront payments—prepaid metering—recoups less revenue than is needed to compensate households for their loss of consumption smoothing. Alternatively, a revenue‐neutral policy allowing more late payments increases welfare by encouraging greater consumption smoothing.",
+            "url": "https://doi.org/10.1111/joie.70034",
+            "abstract_en": "ABSTRACT This paper examines the joint role of strategic timing, asymmetric private demand and cost information, and common ownership in shaping equilibrium outcomes in oligopolistic markets. We develop a three‐firm model and study Cournot and Stackelberg competition. The main results are as follows. (1) Mover advantages are determined by relative signal precision: the leader benefits most when the second mover has a more precise signal, the second mover benefits most when the last mover has high signal precision, and the last mover benefits when both followers have sufficiently noisy signals. (2) Cournot competition generates greater consumer and total surplus and lower total profits than Stackelberg competition if neither follower has significantly higher signal precision than the leader. (3) Common ownership increases consumer and total surplus but reduces total profits in Stackelberg competition if and only if the last mover is not substantially better informed than the leader. These findings have implications for contests, partnership, network, public good, common resource, and gas emission games with altruistic preferences. Since total profit in oligopoly models can be interpreted as aggregate welfare in these environments, the welfare rankings are reversed.",
             "abstract_zh": "",
             "matched_topics": [
-              "国际贸易"
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Lurking Patent Claims and Strategic Royalty Contracts",
+            "title_zh": "",
+            "url": "https://doi.org/10.1111/joie.70031",
+            "abstract_en": "ABSTRACT This paper analyzes optimal licensing contracts when a licensee faces the risk of future infringement claims by unknown patent holders. In a setting where a noncompeting licensor contracts with a monopolistic manufacturer, fixed‐fee licensing is optimal absent such claims. We show that the possibility of future patent claims makes it optimal to include a per‐unit royalty. The royalty reduces the surplus available to potential third‐party claimants and serves as a rent‐protection device, trading off allocative inefficiency against hold‐up risk. Restrictions on the contracting space can be justified when more realistic features of demand uncertainty or stochastic patent arrival are considered.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "Make or Buy Decisions and Data Sharing",
+            "title_zh": "",
+            "url": "https://doi.org/10.1111/joie.70030",
+            "abstract_en": "ABSTRACT Firms can share data to discover potential synergies between their data sets and algorithms, eventually leading to more efficient mergers and acquisitions (M&A) decisions. However, data sharing also modifies the competitive balance when firms do not merge, and a company may be reluctant to share data with potential rivals. Under general conditions, we show that firms benefit from (partially) sharing data. By doing so, they can merge conditionally based on high synergies. Compared to a laissez‐faire situation, the presence of a regulator allowing or refusing the M&A may increase or decrease data sharing, with a concomitant increase or decrease in consumer surplus. Hence, regulation can reduce the surplus of consumers it is willing to protect. We revisit the Google/Fitbit acquisition through the lens of this interplay between strategic data sharing and antitrust policy.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "产业经济"
             ]
           }
         ],
@@ -1396,9 +1298,20 @@
         "resolved_name": "International Journal of Industrial Organization",
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/international-journal-of-industrial-organization",
-        "matched_count": 0,
-        "total_in_issue": 2,
-        "papers": [],
+        "matched_count": 1,
+        "total_in_issue": 3,
+        "papers": [
+          {
+            "title_en": "Asymmetric information, liquidity constraints, and efficient trade",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.ijindorg.2026.103349",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易"
+            ]
+          }
+        ],
         "error": null
       },
       {
@@ -1408,17 +1321,40 @@
         "resolved_name": "Research Policy",
         "issue_title": "Volume 56, Issue 2",
         "issue_url": "https://www.sciencedirect.com/journal/research-policy",
-        "matched_count": 2,
-        "total_in_issue": 2,
+        "matched_count": 5,
+        "total_in_issue": 7,
         "papers": [
           {
-            "title_en": "Does training in AI affect PhD students' careers? Evidence from France",
+            "title_en": "From connectivity to capability: The impact of structured support on internet use in underserved areas",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105667",
-            "abstract_en": "The rise of Artificial Intelligence (AI) urges us to better understand its impact on the labor market. This paper is the first to analyze the supply of individuals with AI training entering the labor market. We estimate the relationship between AI training and individuals' careers for the entire population of French STEM PhD graduates who graduated between 2010 and 2018. After matching on observable characteristics, we compare the careers of PhD students trained in AI with those of a control sample of similar students who had no AI training. We find that AI training is not associated with the probability of pursuing a career in research and development (R&D) after graduation. However, students who receive AI training during their PhD and pursue an R&D career show a greater probability of publishing on AI topics and higher research impact after graduation than their non-AI counterparts. We also observe heterogeneity across disciplines. In Computer Science, AI-trained students are less likely to join private research organizations after graduation than their non-AI counterparts, whereas in disciplines other than Computer Science, AI training is associated with greater patenting activity and international mobility after graduation.",
+            "url": "https://doi.org/10.1016/j.respol.2026.105668",
+            "abstract_en": "The digital divide continues to be an important policy concern. Despite significant progress in broadband access and digital inclusion in recent years, disparities persist, particularly for marginalized and underserved communities. In many cases, the digital divide is closely linked to broader issues of economic inequality and social exclusion. This study analyzes the impacts of a policy intervention designed to expand broadband access and structured digital support in underserved communities across the United States. Household-level surveys track the same treatment and control households before and after broadband service provision. We use these data to estimate the effects of broadband access on challenges faced in using digital technologies and on internet use for socio-economically meaningful activities, including employment, education, healthcare. Drawing on a capability-based framework, we distinguish between connectivity as a technological resource and digital capability as the capacity to translate that resource into productive use. The findings indicate that broadband deployment reduces technical barriers but increases higher-order uses—such as job search, telehealth, financial services—only when access is combined with structured training and support from service providers and local organizations. While many policy initiatives focus primarily on expanding broadband infrastructure and device access, the results indicate that access alone is not sufficient. Infrastructure investments yield broader social returns when paired with complementary capability-building mechanisms. Digital support and training are therefore essential for sustainable digital empowerment in underserved communities.",
             "abstract_zh": "",
             "matched_topics": [
-              "企业创新"
+              "国际贸易"
+            ]
+          },
+          {
+            "title_en": "Leaders and laggards: Examining R&amp;D efficiency and the demand for external technology",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105670",
+            "abstract_en": "We develop a novel theoretical framework and provide empirical evidence on how a firm's R&D efficiency in converting R&D investments into commercial outputs shapes its R&D strategy. We distinguish leaders from laggards based on their efficiency in converting R&D investments into commercial outputs relative to their industry peers, an indicator consistent with differences in technology–market alignment. We explain that laggards, compared to leaders, are more inclined to address gaps by technology licensing from external sources. Licensing has unique properties that disproportionately benefit laggards, as they can quickly target external technologies that have already been validated in the industry. Internal R&D investments yield fewer benefits for laggards and reach an optimal level sooner. To further explicate the underlying mechanisms, we also examine two boundary conditions affecting the relationship between relative R&D efficiency and licensing: industry R&D investments and product market competition. Using a 2SLS instrumental variable approach, we find that a larger gap in R&D efficiency is associated with greater reliance on licensing among laggards. This relationship becomes stronger as industry R&D investments increase and market competition intensifies. Our results contribute to the literature on R&D strategy and the market for technology by systematically distinguishing between laggards and leaders and explaining how the unique properties of licensing make it an important response to gaps in R&D efficiency.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "企业创新",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Reinterpreting economic complexity in multiple dimensions",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105669",
+            "abstract_en": "We revisit Hidalgo and Hausmann's Economic Complexity framework through its interpretation as Correspondence Analysis (CA). This strand of the economic complexity literature has largely focused on the first dimension generated by CA. We show that a multidimensional treatment of CA, and in particular canonical correspondence analysis (CCA), provides a much richer interpretation of economic complexity. CCA identifies complexity dimensions through their maximal correlations with economic development indicators, such as GDP per capita and economic growth, thereby linking the different dimensions of economic complexity directly to distinct aspects of development. Economic complexity and the idea of a product space have so far only been loosely connected in the literature that follows Hidalgo and Hausmann, but the geometry intrinsic to CA provides a common space in which countries and products are positioned in mutual correspondence according to their trade relationships. Development indicators can likewise be represented in the same space by their correlation to country-level complexity dimensions. In other words, CA provides a common framework in which the idea of the product space, relatedness between countries and products, and economic complexity are already integrated at a foundational level. In this way, the so-called biplot, a charting tool widely used in the ecology literature, represents a lower-dimensional product space that visualizes products, countries and development indicators together. We draw these biplots for different periods and conclude that they provide an account of development hat has much in common with the literature on economic catching up.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "创新药"
             ]
           },
           {
@@ -1426,6 +1362,16 @@
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.respol.2026.105666",
             "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "Does training in AI affect PhD students' careers? Evidence from France",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105667",
+            "abstract_en": "The rise of Artificial Intelligence (AI) urges us to better understand its impact on the labor market. This paper is the first to analyze the supply of individuals with AI training entering the labor market. We estimate the relationship between AI training and individuals' careers for the entire population of French STEM PhD graduates who graduated between 2010 and 2018. After matching on observable characteristics, we compare the careers of PhD students trained in AI with those of a control sample of similar students who had no AI training. We find that AI training is not associated with the probability of pursuing a career in research and development (R&D) after graduation. However, students who receive AI training during their PhD and pursue an R&D career show a greater probability of publishing on AI topics and higher research impact after graduation than their non-AI counterparts. We also observe heterogeneity across disciplines. In Computer Science, AI-trained students are less likely to join private research organizations after graduation than their non-AI counterparts, whereas in disciplines other than Computer Science, AI training is associated with greater patenting activity and international mobility after graduation.",
             "abstract_zh": "",
             "matched_topics": [
               "企业创新"
@@ -1482,108 +1428,78 @@
         "query_name": "Management Science",
         "issn": "0025-1909",
         "resolved_name": "Management Science",
-        "issue_title": "Volume 72, Issue 11",
+        "issue_title": "Volume 72, Issue 12",
         "issue_url": "https://pubsonline.informs.org/journal/mnsc",
         "matched_count": 12,
-        "total_in_issue": 19,
+        "total_in_issue": 20,
         "papers": [
           {
-            "title_en": "Health Shocks and Annuity Choices",
+            "title_en": "Transfer Learning, Cross Learning and Co-Learning with Operational Data Analytics (ODA)",
             "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2025.00682",
-            "abstract_en": "This study examines how a first-time malignant cancer diagnosis, acting as an informational shock to perceived longevity, affects the demand for life annuities. Using a quasi-experimental design and exploiting Swedish administrative data, we show that receiving a cancer diagnosis close to retirement reduces annuitization rates by 5.5%. The diagnosis lowers the money’s worth ratio of a life annuity by 33%, representing a substantial financial loss. Combined with the modest behavioral response, this yields a low demand elasticity of 0.17 with respect to the perceived annuity value. Evidence from a complementary laboratory experiment indicates that this limited adjustment is driven by the influence of a default option that reduces responsiveness to private health information and may disadvantage individuals in poor health. This paper was accepted by Camelia Kuhnen, finance. Funding: This work was supported by The Henry Crown Institute of Business Research in Israel [Grant 08923100], the Israel Science Foundation [Grant 1637/23], the Jeremy Coller Foundation [Grant 0612017581], the Hamrin Foundation [Grant 2023-09], the Solomon Lew Center for Consumer Behavior [Grant 08923200], the Swedish Research Council for Health Working Life and Welfare [Grant 2023-00046], and the Center for Agriculture, Environment and Natural Resource [Grant 0004]. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2025.00682 .",
+            "url": "https://doi.org/10.1287/mnsc.2023.03688",
+            "abstract_en": "Making decisions with limited data and incomplete statistical characterization is challenging. The typical statistical-machine-learning approaches would call for migrating the experience of a related system with ample data through transfer learning or leveraging the similarity of multiple systems with limited data through data pooling. We, instead, develop new solution concepts to learn across related systems by adapting the parametric Operational Data Analytics (ODA) framework, which is known to produce uniformly optimal data-integrated decisions in the corresponding parametric settings, for nonparametric decision-making. We demonstrate, through the application of newsvendor systems, that transfer learning can, indeed, improve decision performance in the focal system by utilizing a model pretrained with ample data in a related system. However, through the lens of the ODA framework, the best transfer-learning decision falls in a subclass of operational statistics, limiting the ultimate optimality. In contrast, the ODA cross-learning approach utilizes the ample data from the related system to mimic the stochastic environment of the focal system. When the data from the old system are sufficiently large, the cross-learning solutions derived outperform any transfer-learning solution, and they are shown to asymptotically approach the parametric ODA solutions. When there are multiple related systems with limited data, we aggregate the data from different systems to create a generic stochastic environment for the decision-making problem, which facilitates the implementation of the parametric ODA solutions. We show that the derived co-learning solutions are asymptotically optimal for the aggregate system and for each subsystem. This approach outperforms the existing data-pooling techniques in the sense that the latter focuses only on the aggregated performance, and the chosen solution may be (asymptotically) suboptimal for individual subsystems. Our results underscore the roles of domain knowledge and the structural relationships between the data and the decision in designing efficient learning solutions with limited data. Though we demonstrate our development through the application of newsvendor systems, the solutions developed in this study apply to a much wider class of operational decision-making problems that exhibit certain homogeneous properties. This paper was accepted by David Simchi-Levi, operations management. Funding: L. Li’s research is partly supported by the Research Grants Council of Hong Kong [Grant 15515324] and The Hong Kong Polytechnic University under Grant 1-BEAT. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2023.03688 .",
             "abstract_zh": "",
             "matched_topics": [
               "创新药"
             ]
           },
           {
-            "title_en": "The Effects of Personal Data Management on Competition and Welfare",
+            "title_en": "Investing in Growth Stocks: Bimodal Payoff Distribution and Expected Returns",
             "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2024.08024",
-            "abstract_en": "This study examines the impact of consumers’ personal data management on firm competition in the data collection and application markets, as well as on welfare outcomes. Consumers purchase products from differentiated firms in these two markets. Initially, in the data collection market, firms compete to collect consumer data to predict preferences in the data application market, enabling them to offer personalized prices to their targeted customers. Before firms set prices in the data application market, targeted consumers can erase their data at a fixed cost, thereby becoming untargeted. We show that personal data management leads to higher prices, lower firm profits, negative externalities among consumers, and reduced consumer surplus in the data application market. In the data collection market, personal data management intensifies competition and improves consumer surplus. Our analysis further explores extended scenarios of personal data management—including the rights to opt out of data collection, data portability, and data ownership—and reveals that firms’ two-market profits and total consumer surplus change nonmonotonically with consumers’ data rights. Specifically, granting consumers data rights beyond simple data erasure can reverse the effects of erasure alone, benefiting firms while harming consumers. Moreover, data management influences cross-market competition quite differently depending on which market consumers exercise their data rights. Finally, we discuss proactive strategies firms can employ to maintain profitability under personal data laws. This paper was accepted by Dmitri Kuksov, marketing. Funding: J. Cong acknowledges the financial support from National Natural Science Foundation of China (Projects 72473024, 72192845) and support from the Shenzhen Research Institute, City University of Hong Kong. The authors gratefully acknowledge the financial support from the Japan Society for the Promotion of Science (JSPS), KAKENHI [Grants JP19H01483, JP20H05631, JP21H00702, JP21K01452, JP21K18430, JP23K20593, and JP23K25515], Nomura Foundation, the International Joint Research Promotion Program at University of Osaka, and the program of the Joint Usage/Research Center for “Behavioral Economics” at ISER, University of Osaka. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.08024 .",
+            "url": "https://doi.org/10.1287/mnsc.2023.00980",
+            "abstract_en": "This paper documents that the payoffs from investing in growth stocks, as measured by the decile-rank distributions (DRD) of future revenues, earnings, investment, and stock returns, follow a bimodal U-shaped pattern. In contrast, the DRD of value stocks follows a traditional bell-shaped distribution. This divergence in payoff structures suggests growth stocks are more prone to structural shocks, such as disruptive technologies. Consequently, their pricing is heavily influenced by investors’ attitude toward exceptional outcomes, resulting in lower expected stock returns in equilibrium. We find that stocks with more pronounced bimodal payoffs are associated with significantly lower subsequent stock returns. This paper was accepted by Eric So, accounting. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2023.00980 .",
             "abstract_zh": "",
             "matched_topics": [
-              "创新药"
+              "产业经济"
             ]
           },
           {
-            "title_en": "Forecasting GDP Growth Rates Using Accounting Earnings: A Large Panel Microdata Approach",
+            "title_en": "Before the Storm: Firm Policies and Varying Recession Risk",
             "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2025.01549",
-            "abstract_en": "Economists and econometricians typically use aggregate economic and financial variables for gross domestic product (GDP) prediction. However, aggregation often results in a loss of valuable information, diminishing key features such as heterogeneity, interactions, nonlinearity, and structural breaks. We propose a novel microforecasting approach, using large panel data of firm accounting earnings from corporate financial reports to forecast GDP. By employing machine learning methods, we can effectively exploit this large microlevel information set to achieve substantially more accurate GDP forecasts. Our findings highlight the advantages and potential of utilizing microlevel data for macroprediction, diverging from the conventional macroforecasting paradigm that relies on aggregate data to forecast macrovariables. This paper was accepted by Will Cong for the Special Issue on Digital Finance. Funding: Y. Hong is supported by the MOE Social Sciences Innovative Group on Complex Systems Modeling in Economic Management in the Era of Digital Intelligence, University of Chinese Academy of Sciences [Grant E5820801] and the National Science Foundation of China (NSFC) Basic Science Center Project “Econometric Modeling and Economic Policy Studies” [Grant 71988101]. N. Huang is supported by the NSFC [Grant 72473166]. Y. Wang is supported by the Shenzhen Municipal Government, National Natural Science Foundation of China [Grant 20220810114654001]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01549 .",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "The Demand for Government Debt",
-            "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2025.00332",
-            "abstract_en": "We document that the sectoral composition and marginal buyers of government debt differ notably across jurisdictions and over time. We use instrumental variables derived from monetary policy surprises to estimate the demand elasticities of various sectors. In the United States, commercial banks and mutual funds exhibit the most price-elastic demand, whereas the foreign official sector has a price-inelastic demand. Based on these estimates and under certain assumptions, we find that a 1% increase in the Central Bank holdings of U.S. Treasuries results in an around 8- to 13-basis-point drop in long-term yields depending on the market composition. Elasticities of individual sectors do not differ in a statistically significant manner when the Central Bank share in the Treasury market increases or decreases. However, different market compositions during various quantitative easing (QE) and quantitative tightening (QT) programs have led to an asymmetric effect with the impact of QE on yields being greater than that of QT. Our results suggest that, overall, the demand for U.S. Treasuries is considerably more elastic than for equities, corporate bonds, and emerging market sovereign bonds found in the literature. We also repeat the analysis for other jurisdictions and compare estimates for different sectors. This paper was accepted by Lukas Schmid, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00332 .",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Tobin Tax Policy, Housing Speculation, and Property Market Dynamics",
-            "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2022.00370",
-            "abstract_en": "Hong Kong introduced a Tobin property tax—the Special Stamp Duty (SSD)—in 2010, which substantially increased the selling costs of short-term residential property holders. This study examines the effectiveness of this Tobin tax in curbing speculation and cooling down the housing market. We find that the SSD effectively curtails flippers who hold homes for less than two years and reduces their market presence from 23.2% in 2009% to 2.4% in 2011 and 0.9% in 2013. However, one year after implementing the tax, housing prices grow by 12.64% and 15.76% in the primary and secondary markets, respectively, indicating a lack of a market cooling effect. Flippers strategically defer sales to circumvent the SSD charges, resulting in the sharp bunching of urgent sales immediately after the lock-in period ends. Further, the SSD effectively increases selling costs and prolongs potential sellers’ holding periods, thereby significantly reducing liquidity and driving up prices in the secondary market. The unintended externality is that the unmet housing demand from the secondary market triggers a buying frenzy in the primary market, which increases the prices in the primary market as well. Our findings have policy implications for the viability of Tobin taxes for regulating real estate markets. This paper was accepted by Agostino Capponi, finance. Funding: S. Agarwal was supported by the National Natural Science Foundation of China [Grant 72495154]. Supplemental Material: The internet appendix and data files are available at https://doi.org/10.1287/mnsc.2022.00370 .",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Quality Disclosures and Disappointment: Evidence from the Academy Nominations",
-            "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2024.09016",
-            "abstract_en": "This study examines the unintended consequences of quality disclosures, focusing on how Academy Award nominations impact consumer satisfaction in the movie industry. Awards and certifications typically signal high quality and increase consumer expectations. Yet, if the experience falls short of the expectation, they may also lead to disappointment. Using a novel data set from MovieLens, we analyze user ratings for movies surrounding Academy Award nominations from 1995 to 2019. We first implement a difference-in-differences strategy comparing nominated and non-nominated films and then introduce a novel recommendation-based matching approach that leverages vector representations of user preferences trained prior to the nominations. Our analysis removes taste-based selection and isolates changes in user experience: users who rate a movie after its nomination assign significantly lower ratings than similar users who rated the same film earlier. This effect accounts for more than 7% of the prenomination rating gap between nominated and non-nominated films and is most pronounced among less experienced users. Our findings are validated with data from IMDb, where the effect is even more pronounced, likely reflecting differences in the composition of the user base across platforms. Additional textual analysis of user-generated content on both platforms provides further evidence that the postnomination decline in ratings is driven by disappointment, rather than disinterest, deteriorating viewing conditions, or snob effects associated with mainstream popularity. This paper was accepted by Duncan Simester, marketing. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.09016 .",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Private Equity, Consumers, and Competition: Evidence from the Nursing Home Industry",
-            "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2023.01486",
-            "abstract_en": "This paper studies how product market competition shapes the impact of private equity (PE) acquisitions on consumers. We examine nursing home buyouts and observe that PE-owned facilities exhibit greater competitive sensitivity: competing more aggressively when competitive incentives are strong and exploiting market power more aggressively when competitive incentives are weak. We find that PE-owned facilities are more sensitive to local market competition—even when comparing effects only across facilities purchased as part of the same acquisition—and are more responsive to a pro-competitive policy helping consumers compare facilities. This suggests that regulators should attend to the competitive sensitivity of acquirers and the concentration of markets where acquisitions occur, as well as consider pro-competitive policies to mitigate or even reverse PE’s potentially adverse consequences. This paper was accepted by Carrie Chan, healthcare management. Funding: This work was supported by the UCLA Price Center for Entrepreneurship and Innovation and the UCLA Fink Center for Finance and Investment. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.01486 .",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济",
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Measuring the Driving Forces of Predictive Performance: Application to Credit Scoring",
-            "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2023.02025",
-            "abstract_en": "Because they play an increasingly important role in determining access to credit, credit scoring models are under growing scrutiny from banking supervisors and internal model validators. These authorities need to monitor the model performance and identify its key drivers. To facilitate this, we introduce the explainable performance (XPER) methodology to decompose a performance metric (e.g., area under the curve (AUC), [Formula: see text]) into specific contributions associated with the various features of a forecasting model. XPER is theoretically grounded on Shapley values and is both model-agnostic and performance metric-agnostic. Furthermore, it can be implemented either at the model level or at the individual level. Using a novel data set of car loans, we decompose the AUC of a machine-learning model trained to forecast the default probability of loan applicants. We show that a small number of features can explain a surprisingly large part of the model performance. Notably, the features that contribute the most to the predictive performance of the model may not be the ones that contribute the most to individual forecasts (Shapley additive explanation). Finally, we show how XPER can be used to deal with heterogeneity issues and improve performance. This paper was accepted by Kay Giesecke, finance. Funding: The authors thank the Institut Universitaire de France, the Autorité de contrôle prudentiel et de résolution Chair in Regulation and Systemic Risk, the HEC-Deloitte Chair on Artificial Intelligence for Business Innovation, the Excellence Initiative of Aix-Marseille University [A*MIDEX], and the French National Research Agency [Grants AMSE ANR-17-EURE-0020, Ecodec ANR-11-LABX-0047, and MLEforRisk ANR-21-CE26-0007] for supporting our research. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2023.02025 .",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Exchange-Traded Funds and the Wash Sale Loophole",
-            "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2024.06944",
-            "abstract_en": "Tax wash sale rules prohibit the recognition of capital losses when substantially identical securities are sold and immediately repurchased within short windows. This study examines whether institutional investors use exchange-traded funds (ETFs) to circumvent wash sale rules. Consistent with tax-motivated demand for ETFs, incumbent ETFs both create more shares and experience more trading volume upon the introduction of nearly identical ETFs, particularly when recent returns are negative. We show that tax-sensitive institutions’ investment in highly correlated ETFs has proliferated in recent years, exceeding a quarter of their assets under management. Furthermore, tax-sensitive institutions holding more ETFs are significantly more likely to engage in swapping nearly identical ETFs. This swapping behavior has become widespread, with tax-sensitive institutional investors swapping $417 billion of nearly identical ETFs since 2001. We estimate that tax-sensitive institutions realized more than $84 billion dollars in losses in highly correlated ETFs associated with the swapping activity since 2001. This paper was accepted by Shiva Rajgopal, accounting. Funding: The authors thank their institutions for financial support. M. Dambra thanks the Kenneth W. Colwell endowment for research support, C. M. C. Lee thanks the Kermit O. Hanson endowment for research support, and P. J. Quinn thanks PricewaterhouseCoopers for research support. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.06944 .",
+            "url": "https://doi.org/10.1287/mnsc.2024.08861",
+            "abstract_en": "Recession risk fluctuates substantially “before the storm,” yet little is known about how firms of different sizes adapt their policies accordingly. We embed time-varying recession risk into a model of liquidity management and investment, allowing firms to time their precautionary policies. Estimation reveals that small firms are less sensitive than large firms in their issuance, payout, and investment strategies to variations in recession risk. This is because small firms proactively build larger cash reserves relative to their current cash flow volatility during periods of low recession risk, anticipating that aggressive investment will gradually drain liquidity, grow cash flow volatility, and raise the risk of liquidation if a recession occurs. In contrast, large firms rely on robust cash flows to replenish liquidity during periods of low recession risk, deferring other precautionary actions until recession risk intensifies. These results have important implications for estimating the impact of recessions and macroprudential policy. This paper was accepted by Lukas Schmid, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08861 .",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易"
             ]
           },
           {
-            "title_en": "Frozen-State Value Iteration: Faster Reinforcement Learning by Freezing Slow States",
+            "title_en": "Analyzing Network Formation Using Big Data Analytics: A Study of Degree Distribution, Clustering Coefficient, Diameter, and Assortativity",
             "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2023.00012",
-            "abstract_en": "We study infinite-horizon Markov decision processes (MDPs) with fast–slow structure, in which some state variables evolve rapidly (fast states), whereas others change more gradually (slow states). This structure commonly arises in practice when decisions must be made at high frequencies over long horizons and when slowly changing information still plays a critical role in determining optimal actions. Examples include inventory control under slowly changing demand indicators or dynamic pricing with gradually shifting consumer behavior. Modeling the problem at the natural decision frequency leads to MDPs with discount factors close to one, making them computationally challenging. We propose a novel approximation strategy that freezes slow states during phases of lower level planning and subsequently applies value iteration to an auxiliary upper level MDP that evolves on a slower timescale. Freezing states for short periods of time leads to easier to solve lower level problems, whereas a slower upper level timescale allows for a more favorable discount factor. On the theoretical side, we analyze the regret incurred by our frozen-state approach, and this leads to simple insights on how to trade off regret versus computational cost. Empirically, we benchmark our new frozen-state methods on three domains: (i) inventory control with fixed order costs, (ii) a grid world problem with spatial tasks, and (iii) dynamic pricing with reference price effects. We demonstrate that the new methods produce high-quality policies with significantly less computation, and we show that simply omitting slow states is often a poor heuristic. This paper was accepted by J. George Shanthikumar, data science. Funding: This research is based upon work supported by the U.S. National Science Foundation [Grant 1807536]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00012 .",
+            "url": "https://doi.org/10.1287/mnsc.2023.00475",
+            "abstract_en": "This research presents an innovative approach to network development which goes beyond conventional models that use connection rules for individual agents. We show that agents can produce diverse network structures through uniform edge searches which involve random connection attempts without preference. This model offers a new viewpoint on network formation by emphasizing edges in contrast to nodes. Within this framework, edges are considerably more crucial than those in other network formation models as they represent tangible interactions such as question-and-answer exchanges, commercial transactions, and coauthorships, rather than abstract relationships. We prove that the model converges to a stationary equilibrium degree distribution, implying that in the long term, the probability of observing certain network characteristics stabilizes and becomes time-invariant. Furthermore, we derive closed‐form asymptotic expressions for key network statistics and validate them through both simulations and real‐world data sets. Our research shows that three core dimensions are inherently in competition with one another: (1) quantity (mean degree), reflecting agents’ overall connectivity; (2) quality (clustering coefficient), capturing local cohesion; and (3) equity (skewness of the in-degree distribution), indicating how strongly connections concentrate on a few nodes. Our results show that raising the search times boosts quantity but lowers quality by diluting clustering, whereas raising the secondary connection probability enhances clustering yet decreases equity by concentrating in-degree and intensifying the Matthew effect. These trade-offs reveal essential limits of network formation while providing a flexible framework which connects theoretical insight to practical decisions in network design and management. This paper was accepted by J. George Shanthikumar, data science. Funding: The research of J. Qi is funded by the National Natural Science Foundation of China [Grant 72422005] and the Hong Kong Research Grant Council [Grants GRF 16209923, 16213424, and TRS T32-615/24-R]. Y.-J. Chen acknowledges financial support from the Hong Kong Research Grant Council [Grants C6020-21GF, 16212821, and 16204521]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00475 .",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Distributionally Robust Group Testing with Correlation Information",
+            "title_zh": "",
+            "url": "https://doi.org/10.1287/mnsc.2023.04308",
+            "abstract_en": "Motivated by the need for more efficient and reliable methods of group testing during widespread infectious outbreaks, this paper introduces a novel operational improvement to the widely used Dorfman’s group testing procedure, where a single test is conducted on the pooled sample, followed by individual testing of positive pools. Our method minimizes a weighted sum of testing volume and misclassifications, taking prevalence rates and interindividual Pearson correlation coefficients as inputs, and employs a distributionally robust optimization (DRO) framework to address the ambiguity in the joint infection distribution induced by these correlations. We study two correlation structures within a population. In single-cluster cases, where all subject pairs share equal correlation, we connect our analysis to Nash equilibrium principles and show that higher correlation favors larger testing groups, whereas higher prevalence often calls for individual testing. In multicluster cases, where the population consists of several intracorrelated but interindependent clusters, we highlight the effectiveness of mixed-cluster testing strategies, particularly under low prevalence and correlation. This is a notable addition to the prevailing view that advocates pooling correlated individuals. We provide polynomial-time solutions for both correlation structures and demonstrate the trade-offs and benefits of our DRO approach through a thorough comparison with stochastic alternatives. Using a case study based on a real-world COVID-19 data set, we show that our proposed pooling strategy can save up to 0.1 tests per individual compared with an independence-based pooling scheme and up to 0.5 tests per individual compared with a heuristic pooling strategy implemented in the studied region. This paper was accepted by Jeannette Song, operations management. Funding: This research was supported by the National Natural Science Foundation of China [Grants 72293582 and 72422005], the Hong Kong Research Grants Council [Collaborative Research Fund C6103-20GF, General Research Fund 14210523, 16209923, and 16213424], and the Natural Sciences and Engineering Research Council of Canada [Grants RGPIN-2024-05910 and DGECR-2024-00094]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.04308 .",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "A Meta-Analysis of Quasi-Hyperbolic Discounting",
+            "title_zh": "",
+            "url": "https://doi.org/10.1287/mnsc.2023.04003",
+            "abstract_en": "This paper reports a meta-analysis of 86 studies of the two parameters of quasi-hyperbolic ([Formula: see text]) discounting, the dominant model of self-control failures in behavioral economics. The central tenet of the model is that decision makers have a “present bias,” [Formula: see text], for immediate rewards, on top of standard exponential discounting of the future, [Formula: see text]. After correcting for selective reporting, we obtain a meta-analytic estimate of [Formula: see text] for money of 0.938, with 95% confidence interval [0.905, 0.972]. For nonmonetary rewards, our estimate of [Formula: see text] is 0.750, with 95% confidence interval [0.643, 0.857], and there is no evidence of selective reporting. We find that present bias for real effort, although stronger than for money, is weaker than for other rewards such as real consumption. This paper was accepted by Manel Baucells, behavioral economics and decision analysis. Funding: This research was partly supported by the Australian Government through the Australian Research Council’s Centre of Excellence for Children and Families over the Life Course [Project IDs CE140100027 and CE200100025]. S. L. Cheung received financial support from the Australian Research Council [Grant DP160101794]. A. Tymula received financial support from the University of Sydney [Bridging Grant G199763]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.04003 .",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "From Black to Gray: Improving Access to Antimalarial Drugs in the Presence of Deceptive Counterfeits",
+            "title_zh": "",
+            "url": "https://doi.org/10.1287/mnsc.2023.00885",
+            "abstract_en": "In malaria-endemic countries, the limited availability of affordable antimalarial medication has contributed to the widespread distribution of counterfeit drugs. This paper examines such markets to determine how philanthropic donors can best allocate limited funds to subsidize the purchase or sales of antimalarial drugs via private-sector distribution channels. We develop a game-theoretic model of the antimalarial supply chain wherein the retailer strategically sources legitimate drugs from a donor-certified supplier, potentially counterfeit drugs from an uncertified supplier, or both. In contrast with the extant literature, we demonstrate that, in the presence of counterfeits, exclusive reliance on purchase subsidies may no longer be optimal. Specifically, under donor budget constraints, offering sales subsidies that incorporate both legitimate and counterfeit drugs may be preferable or, in some cases, abstaining from subsidy provision completely. Additionally, we evaluate the implications of three pertinent nonsubsidy strategies deployed to combat counterfeit drugs: imposing penalties for sourcing counterfeits, eliminating subsidies on counterfeit drugs with traceability technology, and implementing price controls. Our study concludes with extensive numerical analysis calibrated to malaria data from Mozambique. Overall, this paper offers strategic guidance for improving outcomes in the presence of counterfeit drugs. Our results highlight the need for governments and donors to carefully consider market-specific factors, such as retailers’ pricing power and donors’ budget constraints, when designing subsidy schemes and access policies for life-saving medicines. These insights could potentially be extrapolated to address similar challenges in other endemic disease contexts, offering a broader framework for enhancing public health in resource-constrained environments. This paper was accepted by Jeannette Song, operations management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00885 .",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
@@ -1592,10 +1508,10 @@
             ]
           },
           {
-            "title_en": "The Trade-Offs of Letting Local Managers Make Hiring Decisions",
+            "title_en": "Collaboration, Workplace Practice Adoption, and Performance: Evidence from a Field Experiment",
             "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2020.03837",
-            "abstract_en": "Letting managers have more authority over hiring decisions is becoming an increasingly common management practice among business chains worldwide, yet both theoretical and empirical evidence on its effects remains limited. Local manager hiring (LMH) refers to decentralizing hiring decisions to local business unit managers, rather than relying on the headquarters’ human resource department to make decisions. To assess the impacts of LMH on employee recruitment, productivity, and firm performance, we partnered with a large Chinese firm operating 111 retail stores through a twelve-month field experiment. Results show that LMH leads to an increase in both the mean and variance of individual productivity, yielding a boost in store-level sales of approximately 7%–8%. Store-level performance gains were driven by both the direct effects of recruiting higher-performing workers and the indirect effects of positive spillovers from new hires to existing employees. In line with our theory, LMH achieved superior outcomes in stores with better-aligned managerial incentives, more repeat customers, and lower levels of busyness. However, the rise in variance indicates greater inconsistency in hiring outcomes, which led to worse outcomes in some stores. These findings highlight the central trade-off of decentralized hiring: While it can improve average performance by leveraging local knowledge, it also increases the risk of costly hiring mistakes. This paper was accepted by Isabel Fernandez-Mateo, organizations. Funding: This work was supported by The Chiang Ching-Kuo Foundation [Grant DD086-A-18]; Stanford Center at Peking University; Stanford King Center on Global Poverty and Development. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2020.03837 .",
+            "url": "https://doi.org/10.1287/mnsc.2024.08287",
+            "abstract_en": "Many performance-enhancing workplace practices require collaboration between managers and workers for successful adoption. However, managers and workers often have diverging incentives and misunderstandings regarding what needs to be done, impeding collaboration. We conduct a field experiment involving 12,761 small- and medium-sized firms, encouraging collaboration between owners/managers and workers on workplace safety. We find that the treatment increases safety training and reduces the rate and severity of accidents. Further, firms achieve these safety improvements without an increase in the number of workers. We explore heterogeneous treatment effects and find the following: At the managerial level, managers informed about safety yield stronger results; at the firm level, pre-existing intermediate levels of safety practices, low supervisory span of control, and low worker turnover enhance the effectiveness of the collaboration treatment; and at the environmental level, low market competition strengthens the treatment’s impact. Overall, we provide evidence on the importance of manager-worker collaboration and its contingencies for practice adoption and performance. This paper was accepted by Maria Guadalupe, business strategy. Funding: This work was supported by the Agencia Nacional de Investigacion y Desarrollo [Grant NC2024-021, M-NEW]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08287 .",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
@@ -1603,13 +1519,45 @@
             ]
           },
           {
-            "title_en": "The Hidden Costs of Fairness in Platform Markets: The Dynamics of Lowering Developer Royalty Rates",
+            "title_en": "Shared or Solo? Platform Pricing and Rider Choices in Ride-Hailing",
             "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2024.05861",
-            "abstract_en": "Multisided platforms crucially rely on indirect network effects. When trying to strengthen these effects, platform owners face a fundamental challenge, namely, designing incentives to enhance developer effort and simultaneously ensuring the release of high-quality products on the platform. This paper highlights the costs associated with lowering royalty rates to boost developer effort, as such reductions increase the relative supply of lower-quality offerings, worsening information congestion problems and amplifying the importance of visibility-enhancing investments. We leverage the quasi random announcements made by Apple and Google, declaring their intention to reduce the royalty rate applied to small app developers from 30% to 15%. We analyze the implications of these reforms using a difference-in-differences approach, finding a substantial increase in small developers’ likelihood of releasing lower-quality and less original apps on iOS and Android after the announcements. These effects are neither paralleled by a comparable increase in high-quality app releases nor by an increase in small developers’ likelihood of launching venture-backed apps. Consistent with worsening information congestion problems because of an influx of low-quality apps, our findings show an increase in the marginal value of experienced user certifications and developers’ app store optimization efforts post announcement. Additionally, we observe that venture capitalists are increasingly concentrating their investments in ventures with higher (observable) quality. This paper was accepted by Anita McGahan, business strategy. Funding: This work was supported by the Spanish Ministry of Education [Project PID2022-138710NB-I00 funded by MCIU/AEI/10.13039/501100011033/FEDER, UE]. A. Conti acknowledges financial support from the Swiss National Science Foundation [Grant 100013_197807]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.0586 .",
+            "url": "https://doi.org/10.1287/mnsc.2024.04324",
+            "abstract_en": "As ride-sharing becomes an integral part of ride-hailing platforms, understanding its operational and economic implications is crucial. Although shared rides can improve system efficiency and reduce congestion, they also introduce trade-offs, such as longer wait times and rider discomfort. In this paper, we develop a game-theoretic queueing model to examine how a platform operating with one of three objectives, i.e., volume, revenue, or social welfare maximization, sets prices for solo and shared rides, while self-interested riders decide whether to request a ride and, if so, whether to share. Our analysis uncovers a counterintuitive pricing pattern in stark contrast to the standard pricing theory: a platform that aims to maximize volume or social welfare may charge higher prices for both solo and shared rides than when it pursues revenue maximization. Because ride-sharing expands service capacity and improves society-wide service access (particularly for riders not so sensitive to the discomfort of sharing), a volume-maximizing platform and a social planner tend to induce more ride-sharing than a revenue-centric platform. Increased ride-sharing, in turn, further relieves platform congestion, decreases riders’ average wait times, and boosts their willingness to pay for both shared and solo services. That said, a platform may shut down shared services in small markets with low arrival rates of riders, as the extended rider-pairing process can make the entire system less efficient than one with only solo services. Finally, although ride-sharing always (weakly) enhances a specific targeted performance metric desired by the platform, its effect on rider welfare is more nuanced. Under volume or revenue maximization, ride-sharing expands service access and benefits riders overall. However, under social welfare maximization, it may reduce total rider surplus, as the platform restricts service access to prevent excessive discomfort borne by sharing riders from outweighing the overall gains in the platform’s operational efficiency. We calibrate the model and illustrate our insights using the Chicago ride-hailing data. This paper was accepted by Karan Girotra, operations management. Funding: This research was supported by the Natural Sciences and Engineering Research Council of Canada [Grant RGPIN-2021-04295]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04324 .",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
+              "产业经济",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Does AI Cheapen Talk? Theory and Evidence from Global Entrepreneurship and Hiring",
+            "title_zh": "",
+            "url": "https://doi.org/10.1287/mnsc.2024.07027",
+            "abstract_en": "Screening human capital based on signals such as job applications or entrepreneurial pitches is crucial for organizations. Signals are often informative insofar as they require differential knowledge and effort to produce. Generative AI (GAI) complicates screening by lowering the cost of producing impressive signals. We model the informational effects of GAI, showing that applicants’ access to GAI can increase—and also decrease—an evaluator’s screening mistakes. This result depends on how GAI affects experts’ signals compared with nonexperts’. Using experiments in hiring and start-up investing, we estimate that senders’ access to GAI (ChatGPT) lowers screening accuracy by 4%–9% for employers and start-up investors. Consistent with our model, senders’ access to GAI also improves screening accuracy in some settings, in our case, among senders from non–English-speaking countries. These results show that GAI can profoundly shape screening accuracy. This paper was accepted by Anindya Ghose, information systems. Funding: We are grateful for the Columbia Business School Digital Future Initiative Grant for helping fund this project. B. Cowgill thanks the Kauffman Foundation Emerging Scholars Program, the Columbia Center for Political Economy, the NET Institute, and the Stellar Development Foundation. P. Hernandez-Lagos thanks the Yeshiva University Sy Syms Dean’s Research Fund. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07027 .",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Can Information Sharing Reduce Diagnostic Disparate Impact? Evidence from a Health Information Exchange",
+            "title_zh": "",
+            "url": "https://doi.org/10.1287/mnsc.2024.05617",
+            "abstract_en": "The literature has documented qualitative evidence of disparities in physician diagnoses, which can lead to disparities in healthcare delivery, patients’ perception of care, and health outcomes. In this research, we seek to understand whether (a) disparities in physician diagnoses can be attributed to disparate impact based on patient race, and (b) information technology–enabled health information sharing among healthcare providers can mitigate such disparate impact. Our empirical context focuses on racial disparities in diagnoses of heart disease between Hispanic patients and non-Hispanic, White patients. Utilizing patient-level, emergency room (ER) encounter data from 2015 to 2022, we find statistical evidence of diagnostic disparate impact where the likelihood of Hispanic patients being diagnosed with heart disease is around three percentage points lower than White patients after accounting for their underlying race-specific risk of heart disease. However, we find that health information sharing can reduce the level of diagnostic disparate impact against Hispanic patients by 18% and the likelihood of severe disparate impact by seven percentage points. We evaluate the robustness of our results using a range of specifications, such as instrumental variable estimation, falsification tests, and alternative measures of disparate impact. We also highlight the underlying mechanism that explains the role of health information sharing in mitigating diagnostic disparate impact. Specifically, we show that health information sharing between healthcare providers can reduce diagnostic uncertainty, especially for Hispanic patients, and low-skilled physicians benefit more from health information sharing compared with highly skilled physicians. This paper was accepted by D. J. Wu, information systems. Funding: The authors gratefully acknowledge the McCombs Dean’s Excellence Research Grant for this research. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05617 .",
+            "abstract_zh": "",
+            "matched_topics": [
+              "医疗创新"
+            ]
+          },
+          {
+            "title_en": "Choosing Scenarios to Estimate Resilience and Stress Test Financial Institutions",
+            "title_zh": "",
+            "url": "https://doi.org/10.1287/mnsc.2024.06126",
+            "abstract_en": "We provide a systematic, data-driven methodology for choosing test scenarios among a set of potential scenarios. The test scenarios can be used to accurately estimate measures of tail risk of financial institutions, such as conditional value at risk (CVaR), and can also simultaneously be used for stress testing, that is, to identify conditions for large losses. We validate the methodology on historical data used in stress tests by the Commodity Futures Trading Commission and the Federal Reserve and connect it to the design of experiments methodology with a risk-based objective. The methodology does not require detailed knowledge of financial institutions’ portfolios and can aid regulators in evaluating the resilience of multiple institutions using uniform risk assessment standards. This paper was accepted by Giesecke Kay, finance. Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2024.06126 .",
+            "abstract_zh": "",
+            "matched_topics": [
               "创新药"
             ]
           }
@@ -1621,72 +1569,29 @@
         "query_name": "Journal of Business Venturing",
         "issn": "0883-9026",
         "resolved_name": "Journal of Business Venturing",
-        "issue_title": "Volume 42, Issue 1",
+        "issue_title": "Volume 42, Issue 2",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-business-venturing",
-        "matched_count": 6,
-        "total_in_issue": 14,
+        "matched_count": 2,
+        "total_in_issue": 3,
         "papers": [
           {
-            "title_en": "Between mission pull and governance burden: Geographic distance and deal realisation in impact investing",
+            "title_en": "Digital transformation and entrepreneurial boundary formation: Evidence from foreign-partner sourcing in international new ventures",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106642",
-            "abstract_en": "Impact investing is widely expected to direct capital to locations where social and environmental challenges are most severe. Yet such opportunities are often found in places geographically distant from major pools of investment capital. We examine how geographic distance affects the realisation of impact investment deals and how host-country conditions alter that relationship. Integrating transaction cost economics with the location logic of the eclectic paradigm, we argue that impact investment decisions reflect the joint consideration of anticipated transaction value and governance costs. Distance raises the costs of screening, contracting, monitoring, and supporting ventures, while severe sustainability challenges can increase a location's mission-specific attractiveness by signaling greater unmet need and potential scope for additionality. By contrast, trade and investment risk increases transaction hazards that make distant deals harder to execute. We test these arguments using PitchBook data on 3126 impact deals closed in 2022–2023. We analyse 3606 realised investor–venture ties against matched unrealised alternatives in a choice-based sampling design. Distance reduces the likelihood of deal realisation. Challenge severity modestly weakens the distance penalty for a subset of sampled dyads, whereas trade and investment risk strengthens it across most observations. These findings contribute to impact investing by explaining why severe unmet need does not automatically translate into realised investment relationships. They extend transaction cost reasoning in entrepreneurial finance by incorporating mission-adjusted transactional value. They refine international business location logic by distinguishing mission-specific locational attractiveness from host-country transaction hazard.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Who will I be? Refugee entrepreneurship and founder identity",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106657",
+            "url": "https://doi.org/10.1016/j.jbusvent.2026.106665",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "The judgment-based approach to entrepreneurship: The uncertainty–heterogeneity nexus",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106660",
-            "abstract_en": "The judgment-based approach (JBA) has emerged as an important contemporary perspective in management and entrepreneurship research. The JBA offers a distinctive theoretical account of entrepreneurship, centered on the formation and implementation of subjective theories of value creation under conditions of Knightian uncertainty, which highlights resource ownership, heterogeneous capital structure, organization and the firm, institutions, uncertainty, and the overarching need to appraise and coordinate all these factors using judgment. We present and develop the JBA by articulating the uncertainty–heterogeneity nexus, in which the joint presence of fundamental uncertainty and heterogeneous resources gives rise to the need for entrepreneurial judgment and makes its exercise economically consequential. Because judgment is subjective, tacit, and difficult to communicate or contract upon, entrepreneurs must rely on ownership and residual control rights to create value, linking judgment to the combination and deployment of resources, profit and loss, and organizational structure. The purpose of this article is threefold. First, we provide a systematic statement of the JBA as a theoretical framework, clarifying its core constructs, causal mechanisms, and domain of application. Second, we engage with key critiques and distinguish the JBA from related approaches, including opportunity-based, effectuation, and bricolage perspectives. Third, we outline directions for future research that build on the JBA's emphasis on judgment, ownership, and the organization and deployment of heterogeneous resources under uncertainty. By integrating these elements, we position the JBA as a coherent and distinctive theory of entrepreneurship with broad implications for research in management, organization, and strategy.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "企业创新",
               "创新药"
             ]
           },
           {
-            "title_en": "Dismantling organized crime's “protective umbrella”: How the downfall of corrupt officials fuels urban entrepreneurship in China",
+            "title_en": "Even taxpayers benefit from subsidising credit-rationed entrepreneurs",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106667",
-            "abstract_en": "",
+            "url": "https://doi.org/10.1016/j.jbusvent.2026.106669",
+            "abstract_en": "This paper asks whether taxpayers gain from subsidising loans to credit-rationed entrepreneurs. It shows that, when consumer demand is downward sloping, price reductions resulting from a lending subsidy more than compensate taxpayers for its financial cost, at least if the subsidy is not too large. This applies whether rationing is due to hidden types or hidden action, and whether it involves partial or full exclusion from the credit market. It cannot happen in regular competitive loan markets. The results extend to the non-pecuniary benefits of entrepreneurship and partially apply to redlining and credit scoring.",
             "abstract_zh": "",
             "matched_topics": [
               "企业创新"
-            ]
-          },
-          {
-            "title_en": "Understanding multi-level dynamics in rural entrepreneurial ecosystems: A conceptual framework and research agenda",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106664",
-            "abstract_en": "Rural regions occupy vast territories and often exhibit spatial dispersion, limited institutional support, constrained resources, and scarce market opportunities. Yet entrepreneurial activity develops under these conditions. This coexistence creates a theoretical puzzle for entrepreneurial ecosystem (EE) research, as rural EE operate despite several conditions commonly associated with effective ecosystem functioning being comparatively weak or dispersed. We conduct a bibliometric–systematic review of 71 articles on rural EE, identifying four thematic clusters and synthesizing them into a multi-level conceptual framework and eight research propositions. Grounded in complex adaptive systems theory and informed by a multi-level mechanisms perspective, we conceptualize rural EE as compensatory cross-level systems operating under conditions of structural thinness. We theorize that structural thinness changes the functional logic of EE as available ecosystem elements assume broader, more interdependent, and compensatory roles. Whereas denser EE, often associated with urban environments, may rely comparatively more on abundant and specialized ecosystem elements, rural EE functioning becomes relatively more dependent on adaptive alignment. We conceptualize adaptive alignment as an emergent system-level mechanism through which ecosystem elements continually adjust their roles and relationships via recurring processes of coordination, feedback, resource recombination, and mutual adjustment across analytical levels. Adaptive alignment sustains rural EE functioning, thereby supporting entrepreneurial activity and shaping regional value creation. By theorizing that structural thinness changes not merely the availability of ecosystem elements but the functional logic through which they become connected and collectively sustain ecosystem functioning, we extend the boundary conditions of prevailing EE explanations and inform more context-sensitive research, policy, and practice in rural regions worldwide.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "The Penrosean spinout: A new spin on the theory of the entrepreneurial firm",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106663",
-            "abstract_en": "We integrate Penrose's (1959) theory of firm growth with the spinout literature to identify a previously overlooked type of new venture: the Penrosean spinout. Penrose identified the accumulation of managerial capacity as a natural byproduct of routine firm operations and a catalyst of firm growth. However, managerial capacity may also accumulate in non-managerial employees, particularly in low-tech sectors such as the trades, where workers readily observe and absorb the full range of activities required to run an enterprise. When it does accumulate, excess managerial capacity may catalyze not firm growth but new firm formation — a spinout. In a pure Penrosean spinout, employer and employee need not disagree about the product, the market, or the production process; they disagree about whether to expand the business, and on what terms. Our framework makes three contributions. First, it identifies an endogenous mechanism of entrepreneurial entry: the seeds of new firm formation are sown continuously in the normal course of business, not only in response to technological disruption or novel market insight. Second, it explains persistent industry fragmentation in low-tech sectors as a structural consequence of the routine leakage of managerial capacity through spinouts. Third, it offers a novel account of why noncompete agreements and occupational licensing are prevalent among low-wage workers who possess little proprietary technical knowledge. By extending spinout theory beyond high-tech contexts, we contribute to a more comprehensive understanding of the emergence of entrepreneurial firms.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
             ]
           }
         ],
@@ -1699,9 +1604,40 @@
         "resolved_name": "Technovation",
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/technovation",
-        "matched_count": 3,
-        "total_in_issue": 4,
+        "matched_count": 9,
+        "total_in_issue": 12,
         "papers": [
+          {
+            "title_en": "Innovation and Entrepreneurial ecosystems: A study on SMEs and technological innovation for the Industrial Internet of Things",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103787",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "Leveraging AI orientation for firms’ substantive innovation: What roles do TMT attention to innovation and CEO openness play?",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103788",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "Deep-Tech entrepreneurial and innovation ecosystem for a sustainable society in Morocco: The case of MAScIR-UM6P",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103786",
+            "abstract_en": "Deep technologies (“deep-tech”) stem from major scientific and technological breakthroughs with the potential to transform industries and society. Their capacity to generate broad value depends on the development of robust entrepreneurial and innovation ecosystems, yet the conditions enabling such ecosystems remain widely debated. This article examines how an ecosystem approach can support the conceptualization, development, and commercialization of deep-tech solutions by integrating economic and sustainability dimensions. Drawing on ecological and biological roots, entrepreneurial and innovation ecosystems can be understood as complex adaptive systems in which heterogeneous actors learn, interact, and co-evolve over time. Although typically conceptualized as distinct constructs, they complement each other within dynamic and nested configurations. To explore this interplay, we analyze the case of MAScIR-UM6P in Morocco, a successful ecosystem that hybridizes breakthrough scientific research with technology development and commercialization to foster a sustainable society. Based on structured interviews and participatory engagement with key actors, the study examines its foundations, technological platforms, stakeholder cooperation mechanisms, governance processes, and the socio-economic impacts generated in advancing Morocco's sustainable economy. Academically, the paper contributes to the debate on sustaining entrepreneurial and innovation ecosystems for deep-tech commercialization. Practically, it offers innovation managers and ecosystem leaders a concrete example of technology-driven societal development. From a policy perspective, it highlights the distinctive features of deep-tech ecosystems compared to traditional ones and outlines related support policies.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "创新药"
+            ]
+          },
           {
             "title_en": "The innovation trade-offs of CSR specialization: Evidence from independent and collaborative innovation",
             "title_zh": "",
@@ -1722,6 +1658,37 @@
             "matched_topics": [
               "企业创新",
               "创新药"
+            ]
+          },
+          {
+            "title_en": "Sustainable business model innovation through organizational boundary spanning: The case of Natural Workshop",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103799",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "How AI reshapes the entrepreneurial process: A systematic literature review",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103785",
+            "abstract_en": "Artificial intelligence (AI) is increasingly embedded in entrepreneurial action, yet research remains fragmented across entrepreneurial activities, theorized mechanisms, and outcomes, limiting cumulative theory development and a coherent understanding of how AI reshapes entrepreneurial action. To address this gap, we conduct a systematic literature review of 56 peer-reviewed studies published in ABS-ranked journals up to and including 2026, focusing specifically on AI as a tool used within the entrepreneurial process rather than as a venture output or business model. Drawing on Affordance Theory as an overarching theoretical lens, we synthesize how AI affordances generate both enabling and constraining entrepreneurial outcomes across different stages of the entrepreneurial process and identify recurring tensions that transcend individual stages. We integrate these insights in a theoretical framework linking AI affordances, their actualization, and entrepreneurial outcomes. We identify two priorities for future research: strengthening empirical understanding of AI's constraining effects and examining the processes and conditions through which entrepreneurs actualize AI affordances. Our review provides a theoretically integrated account of AI's dual role in the entrepreneurial process and derives implications for entrepreneurship research and practice.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "Digital transformation in new product development: Impact on performance and the moderating role of management commitment",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103789",
+            "abstract_en": "Digital transformation (DT) is reshaping how firms manage new product development (NPD), yet its stage-specific effects and complementary enablers remain underexplored. Drawing on survey data from 279 German executives, managers, and professionals, we develop and test a model that links stage-specific DT to digitally enabled improvements (DEI), NPD performance, and, in turn, to firm success. Using PLS-SEM, we find that DT is positively associated with DEI across the NPD process, with a distinctive pattern across stages: the effect is strongest in concept development, is weaker during product development, and increases again during implementation. DEI is positively associated with portfolio, market, and process performance, which are in turn positively related to firm success. The results also support a positive moderating role of management commitment in the DEI–NPD performance relationship. These findings advance research by (1) unpacking DT’s uneven yet positive associations with DEI across NPD stages, (2) clarifying how DEI functions as a proximal mechanism linking stage-specific DT to performance outcomes, and (3) positioning management commitment as a critical moderator consistent with a resource-based view of complementary assets. For managers, results suggest prioritizing digital investments early in the NPD cycle (e.g., ideation, concept testing, trend analytics), maintaining targeted digital support through development, and leveraging digital customer and market interfaces at launch. Simultaneously, cultivating visible top-management commitment through strategic prioritization, communication, and empowerment may support the performance potential of DT initiatives. Overall, the study offers stage-contingent guidance for aligning digital technologies and managerial commitment to maximize innovation outcomes and firm-level returns.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
             ]
           },
           {
@@ -1883,77 +1850,11 @@
         "query_name": "Journal of Health Economics",
         "issn": "0167-6296",
         "resolved_name": "Journal of Health Economics",
-        "issue_title": "Published 2026-12",
+        "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-health-economics",
-        "matched_count": 6,
-        "total_in_issue": 16,
-        "papers": [
-          {
-            "title_en": "Does advertising expand the market for hospital services? Evidence from Medicare",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jhealeco.2026.103191",
-            "abstract_en": "Direct-to-consumer advertising is pervasive in US healthcare markets, but little evidence exists on the effects of advertising by hospitals, second only to drug manufacturers in medical marketing. Advertising may help facilities increase market share by stealing existing patients, expanding the market for hospital care, or both. Regardless, it has important public finance implications due to the large sums of taxpayer funds spent by federal and state governments to subsidize hospital operations and finance care through public insurance programs. This paper provides the first causal evidence on the market expansion effects of hospital advertising. To obtain causal estimates, we leverage the fact that spikes in political advertising significantly crowd out hospital advertising in the same market, motivating an instrumental variables design. Using claims data on the universe of Traditional Medicare beneficiaries, we find that advertising expands aggregate patient volume and spending on inpatient care - though to a modest degree (implied elasticities are 0.06 and 0.05, respectively). Although the overall effect of advertising on hospital outpatient care is small and imprecise, for-profit hospitals obtain higher outpatient Medicare volume and revenue.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Place-based variation in health care: evidence from mandatory movers in the U.S. military health system",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jhealeco.2026.103192",
-            "abstract_en": "There is increasing evidence on regional variations in US Medicare health care utilization based on older patients who move. Yet moving for the elderly population is typically endogenous, and evidence is limited for younger populations. In this paper, we harness the mandatory migration of military personnel to estimate supply and demand factors in a system of care for younger enrollees in which military physicians are salaried and copayments and deductibles are negligible. Our preferred estimates imply that supply effects explain between one-half and two-thirds of overall regional variation. These variations cannot be explained by differences in quality of care, but appear consistent with location-specific differences in physician beliefs. We are grateful for financial support from the Department of Defense (DoD) (Award HT94022210005) and for very helpful comments from Amy Finkelstein, Robert Kaestner, Edward Norton, two anonymous reviewers, and the editor. The contents, views or opinions expressed in this publication or presentation are those of the author(s) and do not necessarily reflect official policy or position of Uniformed Services University of the Health Sciences, the DoD, or Departments of the Army, Navy, or Air Force. Mention of trade names, commercial products, or organizations does not imply endorsement by the U.S. Government.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "External reference pricing versus price controls under endogenous product quality",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jhealeco.2026.103195",
-            "abstract_en": "Motivated by the high prices of branded/patented pharmaceuticals in many parts of the world, this paper analyzes price regulations in a two-country (home and foreign) model where a single home firm serves both markets and its R&D investment determines product quality. We study two types of price regulations: direct price controls (PCs) and external reference pricing (ERP) under which the price that the firm is permitted to charge locally depends upon its price abroad. We show that although ERP undermines R&D incentives, its implementation can raise home welfare. However, home's optimal ERP policy is too restrictive from a joint welfare perspective. Furthermore, if the foreign market is subject to a PC, home prefers ERP to a PC due to strategic considerations that come into play due to the international price linkage created by ERP.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济",
-              "企业创新",
-              "医药产业"
-            ]
-          },
-          {
-            "title_en": "Subsidies for innovative technology adoption: Experimental evidence on malaria in Burkina Faso",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jhealeco.2026.103193",
-            "abstract_en": "We evaluated both the demand for and impact of a prevention tool against malaria that requires repeated purchase and overcomes the limits of mosquito bed nets. We used a randomized experiment to examine the effects of subsidies for a mosquito repellent ointment that protects against mosquito bites and malaria on product use and malaria cases in Burkina Faso. Around 3100 households were randomly allocated to one of the three experimental groups defined by level of subsidy: 0, 50 or 100%. Subsidies strongly and significantly increase the probability of acquiring a jar of mosquito repellent ointment and using it regularly during the rainy season. We find no substitution with bed nets, but a strong effect on the use of mosquito coils. The treatment effects on usage are heterogeneous, including more positive outcomes for young children as reported by their caregiver. The impact on use continues even after the end of the subsidy, with effects on demand and willingness to pay elicited through a Becker-DeGroot-Marschak approach eight months after the end of the intervention. Our intervention induces a significant reduction in declared malaria occurrence during the rainy season, but no effect at the very end of the rainy season when blood tests were taken. The seemingly discrepancy will be partly explained by timing and sample size.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Downstream effects of restricted access to contraception: Evidence from hospitals with religious directives",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jhealeco.2026.103198",
-            "abstract_en": "As demand for postpartum contraception increases, a growing number of hospitals are adopting religious restrictions known as the Ethical and Religious Directives (ERDs) that explicitly prohibit contraception provision. Yet, despite ongoing state and federal policy debates, causal evidence on the longer term health consequences of institutional religious restrictions remains scarce. We use quasi-random variation in geographic proximity to hospitals with and without ERDs to evaluate the effect of giving birth at an ERD-adherent hospital on postpartum contraception and downstream reproductive health outcomes. Our instrumental variable approach uses data on 11 million birth hospitalizations from 2010-2023 across ten states. We find giving birth at an ERD-adherent hospital reduces permanent contraception by 3.72 percentage points (pp), a 60% decrease relative to the mean, with insignificant effects on non-permanent contraception in the full sample. However, this pooled estimate masks important differences by patient location: rural patients who delivered at an ERD-adherent hospital experienced 64% and 63% relative decreases in permanent and non-permanent contraception, respectively. Rural patients who gave birth at ERD-adherent hospitals were then 4.18 pp more likely to be pregnant within 18 months compared to those who delivered at non-ERD-adherent hospitals (a 30% relative increase), and also faced elevated risks of short-interval pregnancies complicated by severe maternal morbidity or preterm birth. For urban patients, ERD-adherent hospitalization did not significantly impact non-permanent contraception or short-interval pregnancy, consistent with greater access to non-hospital contraception options. These findings provide the first causal evidence linking hospital religious restrictions to adverse downstream health outcomes, informing policy debates on hospital transparency, merger oversight, and institutional conscience protections.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "Do Higher-Cost Settings Deliver Better Outcomes? Post-Acute Care Efficiency in Medicare Skilled Nursing Facilities and Home Health Agencies",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jhealeco.2026.103177",
-            "abstract_en": "Determining the value of different post-acute care settings for clinically similar patients is important for providers and payers. This study examines the causal effect of post-acute care (PAC) setting on Medicare spending and short-term patient outcomes among beneficiaries discharged from hospitals following treatment for stroke or congestive heart failure (CHF). Using 2013-2017 Medicare claims data, we implement an instrumental variable strategy that exploits daily variation in skilled nursing facility (SNF) bed occupancy at the hospital service area level to estimate the local average treatment effect of SNF versus home health agency (HHA) care. Our findings reveal no significant differences, on average, in 30-day mortality or rehospitalization rates between SNF and HHA care among stroke and CHF patients. However, the 95% confidence intervals do not exclude clinically meaningful reductions in 30-day mortality. Meanwhile, SNF care is associated with approximately $4700 more in Medicare spending per PAC episode. The spending gap is larger in markets with more constrained SNF capacity, particularly in states with Certificate of Need regulations, rural areas, and low-income neighborhoods. However, we do not detect statistically significant differences in short-term health outcomes across these markets on average, suggesting that supply constraints may amplify the spending implications of SNF use while the relationship between PAC setting and short-term clinical outcomes remains uncertain. These findings highlight the importance of aligning PAC discharge decisions with both clinical needs and local capacity considerations, particularly under value-based payment models.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
-            ]
-          }
-        ],
+        "matched_count": 0,
+        "total_in_issue": 3,
+        "papers": [],
         "error": null
       },
       {
