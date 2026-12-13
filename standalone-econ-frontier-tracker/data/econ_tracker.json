@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 12:50:08",
+  "updated_at": "2026-12-13 18:40:30",
   "translation": {
     "engine": "kimi",
     "model": "moonshot-v1-8k",
     "enabled": true,
     "success_count": 0,
-    "fail_count": 320,
+    "fail_count": 344,
     "failed_examples": [
       "Difference-in-Differences with a Continuous Treatment :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
       "This paper analyzes difference-in-differences designs with a continuous treatmen :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
@@ -361,6 +361,16 @@
             ]
           },
           {
+            "title_en": "Quota Mechanisms: Finite-Sample Optimality and Robustness",
+            "title_zh": "",
+            "url": "https://doi.org/10.1086/742716",
+            "abstract_en": "A quota mechanism, such as a mandatory grading curve, links together multiple decisions. We analyze the performance of quota mechanisms when the number of linked decisions is finite and the designer has imperfect knowledge of the type distribution. Using a new optimal transport approach, we derive an ex-post decision error guarantee for quota mechanisms. This guarantee cannot be improved by any mechanisms without transfers. We quantify the sensitivity of quota mechanisms to errors in the designer's estimate of the type distribution. Finally, we show that quotas are robust to a range of agents' beliefs about each other.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
             "title_en": "The Impact of Unions on Nonunion Wage Setting: Threats and Bargaining",
             "title_zh": "",
             "url": "https://doi.org/10.1086/742712",
@@ -390,16 +400,6 @@
             "matched_topics": [
               "国际贸易",
               "产业经济"
-            ]
-          },
-          {
-            "title_en": "Peer Effects and Rank Concerns in the Classroom",
-            "title_zh": "",
-            "url": "https://doi.org/10.1086/742714",
-            "abstract_en": "I examine how disruptions to students' environments propagate to their classmates to understand the mechanisms behind peer interactions in the classroom.I combine administrative and survey data from Chile with detailed measures of housing damages from the 2010 earthquake, one of the most violent ever recorded. Damages to a student's own home reduced achievement and raised self-reported cost of study effort. Average damages among classmates induced schools to reallocate resources towards student support and increased achievement. In contrast, dispersion in classmates' damages had heterogeneous achievement effects across the prior performance distribution, which schools did not appear to mitigate, pointing to peer interactions. Motivated by evidence suggesting students value classroom rank, I show that a game-of-status model of competition for grades rationalizes the findings. The results suggest that, beyond production complementarities and a desire to conform, a desire to compete could shape peer effects on learning.2 Examples of studies using naturally occurring exogenous variation in peer characteristics to account for confounding effects are Hoxby (2000); Angrist and Lang (2004); Hoxby and Weingarth (2005); Lavy, Paserman, and Schlosser (2012); Imberman, Kugler, and Sacerdote (2012).3 I gratefully acknowledge Prof. Sergio Ruiz of the Geology Department at the University of Chile, a leading expert on the seismic vulnerability of Chilean buildings, for feedback on the damage measure. The measure falls within Deterministic Earthquake Loss Estimation, which aims to estimate losses from a specific seismic event. It stands in contrast to Probabilistic Earthquake Loss Estimation, which aims to predict potential losses from many possible seismic events (McGuire (2004)).",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
             ]
           }
         ],
@@ -883,8 +883,8 @@
         "resolved_name": "Journal of International Economics",
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-international-economics",
-        "matched_count": 1,
-        "total_in_issue": 1,
+        "matched_count": 2,
+        "total_in_issue": 2,
         "papers": [
           {
             "title_en": "“Oh, give me a home (trade share)”: Differential import price inflation and gains from trade across U.S. households",
@@ -895,6 +895,16 @@
             "matched_topics": [
               "国际贸易",
               "创新药"
+            ]
+          },
+          {
+            "title_en": "Shock transmission, global supply chains, and development: Assessing responses to trade shocks",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jinteco.2026.104355",
+            "abstract_en": "This paper bridges two literatures by combining a novel exact sales-growth decomposition, grounded in classical input–output analysis, with a dynamic quantitative general equilibrium trade model that maps staggered policy treatments to counterfactual outcomes through sluggish productivity dynamics. Applying this method to the abolition of NAFTA/USMCA individually and of all preferentialism globally, we find that: (i) dynamics play a crucial role, even reversing the sign of Mexico’s welfare effect from NAFTA; (ii) in all but the highest-income economies, preferentialism generates strong base multiplier effects, with sales changes driven by final demand dominating those from the reshaping of global supply chains; and (iii) abolishing all preferentialism has mild negative aggregate sales and welfare effects, though there are some winners, particularly among high-income countries, due to the removal of diversion effects.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易"
             ]
           }
         ],
@@ -908,7 +918,7 @@
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-development-economics",
         "matched_count": 12,
-        "total_in_issue": 36,
+        "total_in_issue": 35,
         "papers": [
           {
             "title_en": "Relative affluence and mental health: Evidence from quasi-random class assignments",
@@ -941,10 +951,10 @@
             ]
           },
           {
-            "title_en": "Incomplete markets, crop portfolios, and agricultural productivity",
+            "title_en": "Religious rituals, livestock mobility and infectious diseases: Evidence from Eid al-Adha",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jdeveco.2026.103944",
-            "abstract_en": "Using the Uganda National Panel Survey, I document that farmers face a trade-off between crop yields and risk, that most grow both high- and low-yield crops, and that poorer farmers concentrate on the low-yield, low-risk ones. I then develop an incomplete-markets model with a crop-portfolio choice, in which households trade off income returns against consumption smoothing. Wealth-poor households optimally under-invest in intermediates and shift toward safer crops. Crop portfolios, intermediate input use, and the wealth distribution are jointly determined in equilibrium. The model also reproduces the low pass-through of both income inequality and income volatility into consumption. Calibrated to rural Uganda, it implies that completing markets raises agricultural productivity by 12.8%, with 15.8% of the gain coming from eliminating the misallocation of inputs across farmers and crops. Consumption rises by 17.6% and welfare by 17.4%, with income inequality rising slightly and consumption inequality unchanged.",
+            "url": "https://doi.org/10.1016/j.jdeveco.2026.103969",
+            "abstract_en": "Religious rituals often generate synchronized economic activity and large-scale movement of people and goods with important public health consequences. This paper studies the link between the Islamic festival of Eid al-Adha, which mandates ritual animal sacrifice, and livestock infections. Using a new country–product–month panel comprising sixty Muslim countries and three halal livestock categories from 2004 to 2019, we examine whether Eid related international trade exposure or domestic livestock circulation result in higher livestock infections. Results show that country–product pairs with greater historical exposure to live animal imports during Eid periods experience significantly larger increases in livestock infections around Eid. Health impacts dissipate rapidly, vanishing after two months. In contrast, estimates based on domestic mobility exposure are sensitive to alternative functional forms, regional composition, and road infrastructure measures, precluding robust inference about this channel. The findings document a previously underexplored channel through which large-scale religious rituals may influence animal health and disease transmission.",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
@@ -952,10 +962,10 @@
             ]
           },
           {
-            "title_en": "Religious rituals, livestock mobility and infectious diseases: Evidence from Eid al-Adha",
+            "title_en": "Incomplete markets, crop portfolios, and agricultural productivity",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jdeveco.2026.103969",
-            "abstract_en": "Religious rituals often generate synchronized economic activity and large-scale movement of people and goods with important public health consequences. This paper studies the link between the Islamic festival of Eid al-Adha, which mandates ritual animal sacrifice, and livestock infections. Using a new country–product–month panel comprising sixty Muslim countries and three halal livestock categories from 2004 to 2019, we examine whether Eid related international trade exposure or domestic livestock circulation result in higher livestock infections. Results show that country–product pairs with greater historical exposure to live animal imports during Eid periods experience significantly larger increases in livestock infections around Eid. Health impacts dissipate rapidly, vanishing after two months. In contrast, estimates based on domestic mobility exposure are sensitive to alternative functional forms, regional composition, and road infrastructure measures, precluding robust inference about this channel. The findings document a previously underexplored channel through which large-scale religious rituals may influence animal health and disease transmission.",
+            "url": "https://doi.org/10.1016/j.jdeveco.2026.103944",
+            "abstract_en": "Using the Uganda National Panel Survey, I document that farmers face a trade-off between crop yields and risk, that most grow both high- and low-yield crops, and that poorer farmers concentrate on the low-yield, low-risk ones. I then develop an incomplete-markets model with a crop-portfolio choice, in which households trade off income returns against consumption smoothing. Wealth-poor households optimally under-invest in intermediates and shift toward safer crops. Crop portfolios, intermediate input use, and the wealth distribution are jointly determined in equilibrium. The model also reproduces the low pass-through of both income inequality and income volatility into consumption. Calibrated to rural Uganda, it implies that completing markets raises agricultural productivity by 12.8%, with 15.8% of the gain coming from eliminating the misallocation of inputs across farmers and crops. Consumption rises by 17.6% and welfare by 17.4%, with income inequality rising slightly and consumption inequality unchanged.",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
@@ -994,14 +1004,13 @@
             ]
           },
           {
-            "title_en": "FDI spillovers in history: Interwar Japanese “Zaikabo” investment in China's cotton spinning industry",
+            "title_en": "Gender differences in firm performance: Selection and misallocation in Mexico",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jdeveco.2026.103925",
-            "abstract_en": "We estimate productivity spillovers from Japanese cotton-spinning firms in China (known as Zaikabo) to local Chinese cotton-spinning mills based on plant-level data for 1925 to 1938. In order to capture the important role of distance in facilitating such spillovers we geo-localised the plants. Our results provide clear evidence for positive spillovers from Zaikabo to local Chinese mills, which go hand-in-hand with an upgrade in production technology towards greater use of capital. Spillovers are very localised, being strongest within a radius of up to 10 km around the Zaikabo and particularly strong for mills in Shanghai. Exploiting information on the workforce composition of the Japanese affiliates, we find suggestive evidence of a skilled-labour channel: spillovers tend to be larger from Zaikabo employing higher shares of skilled labour. We also find some evidence in line with the idea that these gains are larger for Chinese mills with higher initial productivity, consistent with a role for absorptive capacity. Our paper is the first to document FDI productivity spillovers in a historical context and to characterise the channels through which they operate.",
+            "url": "https://doi.org/10.1016/j.jdeveco.2026.103964",
+            "abstract_en": "We analyze micro-scale businesses in Mexico and find large gender gaps in sales, profit, and access to finance. Accounting for differences in education and entrepreneurial commitment, women-owned firms perform worse and receive less financing than comparable men-owned firms. We interpret these patterns using a model in which individuals with different managerial abilities choose between wage work and entrepreneurship, while women face discrimination in labor and credit markets. The model replicates observed gender differences in occupations and capital use. Quantitatively, equalizing female access to finance sharply reduces gender gaps in entrepreneurial earnings, but its aggregate effects are dampened by the negative selection of women into entrepreneurship induced by adverse labor market conditions.",
             "abstract_zh": "",
             "matched_topics": [
-              "国际贸易",
-              "国际经济"
+              "企业创新"
             ]
           },
           {
@@ -1015,24 +1024,25 @@
             ]
           },
           {
+            "title_en": "FDI spillovers in history: Interwar Japanese “Zaikabo” investment in China's cotton spinning industry",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jdeveco.2026.103925",
+            "abstract_en": "We estimate productivity spillovers from Japanese cotton-spinning firms in China (known as Zaikabo) to local Chinese cotton-spinning mills based on plant-level data for 1925 to 1938. In order to capture the important role of distance in facilitating such spillovers we geo-localised the plants. Our results provide clear evidence for positive spillovers from Zaikabo to local Chinese mills, which go hand-in-hand with an upgrade in production technology towards greater use of capital. Spillovers are very localised, being strongest within a radius of up to 10 km around the Zaikabo and particularly strong for mills in Shanghai. Exploiting information on the workforce composition of the Japanese affiliates, we find suggestive evidence of a skilled-labour channel: spillovers tend to be larger from Zaikabo employing higher shares of skilled labour. We also find some evidence in line with the idea that these gains are larger for Chinese mills with higher initial productivity, consistent with a role for absorptive capacity. Our paper is the first to document FDI productivity spillovers in a historical context and to characterise the channels through which they operate.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "国际经济"
+            ]
+          },
+          {
             "title_en": "Trade liberalisation and intergenerational educational mobility in India",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.jdeveco.2026.103974",
-            "abstract_en": "This study examines how India’s 1991 trade liberalisation affected intergenerational educational mobility. We construct a relative rank-based measure of mobility across two generations of the same household from the India Human Development Survey (2011-12) and use district tariff shocks as exogenous variation in trade exposure. Exposure is continuous: the share of an individual’s schooling-continuation years falling after the reform. In a within-district design, a 10-percentage-point tariff cut raises the probability that a household remains in the same educational quintile across generations by 4.1 percentage points at full exposure, against 3.6 under a binary coding. Upward mobility is unaffected. Attainment in years moves by a similar amount but is imprecisely estimated, because the response is concentrated where a year of schooling moves rank most. Tariff cuts fell disproportionately on skill-intensive industries, compressing regional skill premia and household education spending, weakening the incentive for investment that would have changed relative position.",
+            "abstract_en": "This study examines how India's 1991 trade liberalisation affected intergenerational educational mobility. We construct a relative rank-based measure of mobility across two generations of the same household from the India Human Development Survey (2011-12) and use district tariff shocks as exogenous variation in trade exposure. Exposure is continuous: the share of an individual's schooling-continuation years falling after the reform. In a within-district design, a 10-percentage-point tariff cut raises the probability that a household remains in the same educational quintile across generations by 4.1 percentage points at full exposure, against 3.6 under a binary coding. Upward mobility is unaffected. Attainment in years moves by a similar amount but is imprecisely estimated, because the response is concentrated where a year of schooling moves rank most. Tariff cuts fell disproportionately on skill-intensive industries, compressing regional skill premia and household education spending, weakening the incentive for investment that would have changed relative position.",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
               "创新药"
-            ]
-          },
-          {
-            "title_en": "Detecting tariff evasion: Evidence from matched container data",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jdeveco.2026.103952",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
             ]
           }
         ],
@@ -1298,8 +1308,8 @@
         "resolved_name": "International Journal of Industrial Organization",
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/international-journal-of-industrial-organization",
-        "matched_count": 1,
-        "total_in_issue": 3,
+        "matched_count": 2,
+        "total_in_issue": 4,
         "papers": [
           {
             "title_en": "Asymmetric information, liquidity constraints, and efficient trade",
@@ -1309,6 +1319,16 @@
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易"
+            ]
+          },
+          {
+            "title_en": "Who bears the loss from technological innovation? Evidence from used car auctions",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.ijindorg.2026.103359",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
             ]
           }
         ],
@@ -1321,8 +1341,8 @@
         "resolved_name": "Research Policy",
         "issue_title": "Volume 56, Issue 2",
         "issue_url": "https://www.sciencedirect.com/journal/research-policy",
-        "matched_count": 5,
-        "total_in_issue": 7,
+        "matched_count": 9,
+        "total_in_issue": 9,
         "papers": [
           {
             "title_en": "From connectivity to capability: The impact of structured support on internet use in underserved areas",
@@ -1332,6 +1352,17 @@
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易"
+            ]
+          },
+          {
+            "title_en": "Development of university technology transfer ecosystems: A longitudinal analysis of policy, system, and organisational structure",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105687",
+            "abstract_en": "This study examines the long-term evolution of university technology transfer (UTT) ecosystems through a comparative, longitudinal analysis of Sweden and the United Kingdom (UK). While UTT is widely institutionalised in research-intensive universities, its developmental trajectories and underlying institutional mechanisms remain insufficiently understood. Drawing on 106 retrospective interviews conducted between 2003 and 2015, complemented by policy and documentary analysis, this study investigates how national policy regimes, institutional logics, and organisational structures co-evolve to shape commercialisation practices and intellectual property rights (IPR) governance. The analysis is guided by an integrated conceptual framework combining insights from institutional theory, ecosystem theory, and the technology transfer literature. The findings reveal significant cross-national differences in the organisation and evolution of UTT ecosystems. In the UK, a university-owned IPR regime supports a centralised and strategically coordinated model, characterised by embedded technology transfer offices, strong institutional alignment, and incremental, path-dependent policy development. In Sweden, the researcher-owned IPR regime has produced a decentralised and service-oriented system, marked by fragmentation, weaker institutional integration, and a greater reliance on bottom–up initiatives and policy entrepreneurship. Despite these differences, both systems show signs of convergence towards more hybrid and entrepreneurial models that integrate licensing, spin-offs, and broader ecosystem engagement. The study identifies four institutional mechanisms, i.e., legal structure, strategic choice, activism, and opportunism, that mediate the translation of policy into organisational practice and explain divergent ecosystem outcomes. It demonstrates that UTT ecosystems evolve not through policy design alone but also through recursive interactions among institutional contexts, organisational structures, and agent-level dynamics. By advancing an integrated institutional–ecosystem perspective, the study contributes to theory by conceptualising UTT systems as dynamic, path-dependent, and multi-level configurations shaped by co-evolutionary processes. The findings have implications for policy design, organisational strategy, and future comparative research on innovation-oriented universities.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "创新药"
             ]
           },
           {
@@ -1358,13 +1389,24 @@
             ]
           },
           {
-            "title_en": "Product cannibalization, corporate restructuring, and innovation: A theory of how existing product lines affect firms’ innovation and commercialization incentives",
+            "title_en": "Can technology transfers save innovation? Evidence from China",
             "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105666",
+            "url": "https://doi.org/10.1016/j.respol.2026.105686",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
               "企业创新"
+            ]
+          },
+          {
+            "title_en": "Technological change with constrained prior-technology displacement: The case of tissue-specific drug discovery to treat cancer",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105664",
+            "abstract_en": "We leverage the period 1989–2017 when anticancer drug discovery faced the biotechnology roll-out but was limited to tissue-specific discovery (limited to the organ in which cancer originated) to contribute novel empirical qualifications to existing theories of R&D competition during technological change. Based on a dataset of global drug pipelines in anticancer drug discovery, we uncover two empirical qualifications. As expected, incumbent firms struggle and then adapt to the biotechnology roll-out. But unexpectedly, we find incumbents revert to the prior paradigm after adapting to the rise of biotech. Moreover, as expected, incumbents profit from the prior paradigm as a bridging strategy while they adapt to the new one. But surprisingly, we find most discoveries in the prior paradigm as biotech rolls out are done by startups, often by startups that focus on the prior paradigm without parallel investment in biotech. We explore possible contributing factors for these novel empirical qualifications. Based on a dataset matching US/UK pharmacopeias 1951–2011 to epidemiology results from the US Surveillance, Epidemiology, and End Results (SEER) Program, we document that the restriction to tissue-specific discovery resulted in the number of cancer patients treated per biotech drug being systematically smaller than those of prior-paradigm drugs. Therefore, biotechnology's displacement of the prior paradigm was only partial. New drugs from both paradigms turn out to be economically viable investments whose different project characteristics make their probability of economic success lowly correlated. Incumbent executives and startup investors hence improve their portfolios by investing across such similarly viable but lowly-correlated paradigms.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "医药产业"
             ]
           },
           {
@@ -1375,6 +1417,26 @@
             "abstract_zh": "",
             "matched_topics": [
               "企业创新"
+            ]
+          },
+          {
+            "title_en": "Product cannibalization, corporate restructuring, and innovation: A theory of how existing product lines affect firms’ innovation and commercialization incentives",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105666",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "The moving optimum: How internal organizing and market opening reshape cognitive distance in knowledge search–Sonera, 1980–2010",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105671",
+            "abstract_en": "An incumbent firm can identify a coming technological shift, build expertise in it, and commercialize it early, then lose that capacity even as its technical competence keeps improving. Cognitive distance theory offers one explanation: knowledge close to a firm's existing knowledge teaches little, whereas knowledge far from it cannot be absorbed. Research has established an intermediate optimum in cognitive distance, but the evidence is almost entirely cross-sectional. The optimum is therefore generally treated as a fixed property of the knowledge landscape. Whether the optimum moves, and whether firms or public authorities can move it, remains unexamined. We ask what shifts the distance at which knowledge search remains productive. We examine a Finnish telecommunications incumbent over thirty years, from 1980 to 2010, drawing on 93 interviews conducted in two rounds a decade apart, dated internal records, and a coding procedure anchored in evidence produced before the relevant outcomes were known. The analysis began with two theoretically derived relationships and identified a third, organizational mechanism inductively. Absorptive capacity sets the operative bound on productive distance. Market opening moves the optimum by reversing the value that knowledge capable of displacing an incumbent's installed base holds for that incumbent. The operative bound is set by the least absorptive unit whose assent a search requires, which in this case was the executive group rather than the technical units. Inductively, we find that internal organizing determines how much of the productive interval the firm can afford to attempt. Sheltering exploratory units, licensing failure, and containing the risk of distant sourcing enable search nearer the operative bound. For theory, the study establishes optimal cognitive distance as a dynamic construct and relocates its operative bound from the firm to the unit whose assent a search requires. For policy, it shows that market opening and public standard commitments alter the value and recoverability of distant knowledge for incumbents.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
             ]
           }
         ],
@@ -1552,10 +1614,10 @@
             ]
           },
           {
-            "title_en": "Choosing Scenarios to Estimate Resilience and Stress Test Financial Institutions",
+            "title_en": "Government Debt Maturity and Term Structure of Credit Spreads",
             "title_zh": "",
-            "url": "https://doi.org/10.1287/mnsc.2024.06126",
-            "abstract_en": "We provide a systematic, data-driven methodology for choosing test scenarios among a set of potential scenarios. The test scenarios can be used to accurately estimate measures of tail risk of financial institutions, such as conditional value at risk (CVaR), and can also simultaneously be used for stress testing, that is, to identify conditions for large losses. We validate the methodology on historical data used in stress tests by the Commodity Futures Trading Commission and the Federal Reserve and connect it to the design of experiments methodology with a risk-based objective. The methodology does not require detailed knowledge of financial institutions’ portfolios and can aid regulators in evaluating the resilience of multiple institutions using uniform risk assessment standards. This paper was accepted by Giesecke Kay, finance. Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2024.06126 .",
+            "url": "https://doi.org/10.1287/mnsc.2020.01979",
+            "abstract_en": "We investigate how government borrowing behaviors influence private sectors by exploring the relationship between government debt maturity and credit term structures. Using individual corporate bonds data between 1987 and 2015, we find that a longer government debt maturity is associated with a steeper credit term structure in both the primary and secondary corporate bond markets. An instrumental variable approach and an exogenous event study help us establish a causality. Our findings are more pronounced among riskier corporate bonds, and the influences of Treasury bond supply on credit term spreads are more pronounced near the maturity where this supply shock originates, suggesting that the credit risk and the maturity clientele channels together drive our findings. This paper was accepted by Victoria Ivashina, finance. Supplemental Material: The internet appendix and data files are available at https://doi.org/10.1287/mnsc.2020.01979 .",
             "abstract_zh": "",
             "matched_topics": [
               "创新药"
@@ -1571,8 +1633,8 @@
         "resolved_name": "Journal of Business Venturing",
         "issue_title": "Volume 42, Issue 2",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-business-venturing",
-        "matched_count": 2,
-        "total_in_issue": 3,
+        "matched_count": 4,
+        "total_in_issue": 8,
         "papers": [
           {
             "title_en": "Digital transformation and entrepreneurial boundary formation: Evidence from foreign-partner sourcing in international new ventures",
@@ -1581,6 +1643,28 @@
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Venture formalization in postcolonial states: The village as an informal institutional filter",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jbusvent.2026.106666",
+            "abstract_en": "Venture formalization is widely promoted by governments as essential for economic development and resource access. Yet formalization efforts persistently fall short, particularly in postcolonial states, where formal institutions inherited from colonial administrations coexist with deeply rooted pre-colonial customary orders whose legitimacy often rivals that of the state. Through an embedded multiple-case study of 29 ventures across five rural villages in Mali, we investigate what role the village plays in shaping venture formalization within postcolonial states. We find that the village acts as an informal institutional filter that stands between formal state institutions and venture formality outcomes, and whose permeability is consistent with historically patterned colonial penetration. Institutionally homogeneous villages, where limited colonial penetration left cohesive customary orders intact, act as impermeable filters that render formal institutions counter-normative, making informality locally endorsed. Institutionally fragmented villages , shaped by deeper colonial penetration and weakened customary authority, act as permeable filters that render formal institutions locally legitimate, making formalization the locally endorsed option. Within each village type, this filtering effect is moderated by entrepreneurial alignment with the village's normative stance: aligned entrepreneurs reproduce the endorsed local pattern, while misaligned entrepreneurs deviate from it. This alignment is in turn shaped by entrepreneurs' growth aspirations , which orient them toward the state, driving formalization against the grain in homogeneous villages, and deeper formal engagement in fragmented ones. Our findings advance a theory of the village as an informal institutional filter, connecting colonial history and entrepreneurship to explain why formalization efforts produce systematically uneven outcomes within the same postcolonial state.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Accelerated entrepreneurship: Towards an algorithmic capabilities theory",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jbusvent.2026.106681",
+            "abstract_en": "This paper develops Algorithmic Capabilities Theory (ACT) , an extension of Dynamic Capabilities Theory. ACT explains that capabilities are activated rather than accumulated and that they are enacted across a human–AI configuration rather than by human actors alone. Our central claim is that the linear, staged model of venture creation, in which capabilities must be accumulated before they can be deployed, no longer describes how a growing class of ventures is (or can be) formed because algorithmic systems allow capabilities to be accessed at the point of need rather than built in advance. We decompose venture creation stage by stage and show that AI currently produces efficiency gains across some stages of the process, but also structural change at four junctures: capability access at formation, the sequencing of internationalization, the unit of operational execution, and the adaptation cycle. We propose a framework of three algorithmic capabilities ( prediction, orchestration, and adaptation ) that operate through four mechanisms ( algorithmic convergence, global-first orientation, platformification, and cyborg teams ) and are conditioned by five moderators ( data quality and availability, algorithm sophistication, AI integration, feedback and learning mechanisms, and human absorptive capacity ). We set out the boundary conditions of the framework, the venture creation activities it explains, and a research agenda for testing it.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
               "创新药"
             ]
           },
@@ -1604,8 +1688,8 @@
         "resolved_name": "Technovation",
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/technovation",
-        "matched_count": 9,
-        "total_in_issue": 12,
+        "matched_count": 12,
+        "total_in_issue": 15,
         "papers": [
           {
             "title_en": "Innovation and Entrepreneurial ecosystems: A study on SMEs and technological innovation for the Industrial Internet of Things",
@@ -1618,12 +1702,33 @@
             ]
           },
           {
+            "title_en": "Where experts draw the line: Designers at the threshold of generative AI",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103783",
+            "abstract_en": "Technological advances are challenging established conventions for creating, managing, and disseminating expertise. Central to many occupations, technology helps expert communities generate, communicate, and protect knowledge. The design sector includes many communities experiencing technological change as artificial intelligence (AI) becomes more accessible and more powerful. Nonetheless, AI has not yet significantly competed with designers' expertise. That changed with the emergence of generative AI (GenAI), whose broad capabilities can imitate human knowledge and expertise. This paper analyses 80 in-depth, first-hand interviews with the same 40 expert designers in the UK across two phases, 12 months apart, to reveal shifts in how designers make sense of their relationship with GenAI. The study finds that the closer a task is to designers' signature expertise, the more they rely on tacit knowledge and the less useful they perceive GenAI to be. Conversely, the further GenAI's expertise is perceived to be beyond the threshold of their own expertise, the more capable and useful they perceive it to be. The paper contributes to the sensemaking and boundary-work literatures by employing an affordance lens to perceptions of expertise within knowledge boundaries, and by showing what this framing process looks like with technology's affordances. It also contributes the proximity of designers' expertise as a qualitative model for analysing how designers' expertise shapes their use of GenAI.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
             "title_en": "Leveraging AI orientation for firms’ substantive innovation: What roles do TMT attention to innovation and CEO openness play?",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.technovation.2026.103788",
             "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "The innovation trade-offs of CSR specialization: Evidence from independent and collaborative innovation",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103780",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
               "企业创新"
             ]
           },
@@ -1639,17 +1744,6 @@
             ]
           },
           {
-            "title_en": "The innovation trade-offs of CSR specialization: Evidence from independent and collaborative innovation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103780",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "企业创新"
-            ]
-          },
-          {
             "title_en": "Addressing Grand Challenges through Co-Creation: The Biodiversity-STI Policy Paradox across Nested Arenas",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.technovation.2026.103781",
@@ -1661,10 +1755,41 @@
             ]
           },
           {
+            "title_en": "Facilitator or inhibitor? The differential impact of state ownership on AI breakthrough and incremental innovation",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103806",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "Hybridity in action: Unpacking the tactics of implementation of innovation intermediaries",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103802",
+            "abstract_en": "We advance innovation management theory by introducing a process perspective on innovation intermediation that explains how intermediary organisations implement their functions to shape innovation ecosystems. Although prior research catalogues intermediary functions, it offers limited insight into the mechanisms through which this work is carried out. To address this gap, we draw on the tactics of implementation as an analytical lens and examine how implementation unfolds in practice through an in-depth qualitative case study of a smart city innovation intermediary. The examination is informed by 40 interviews and four years of participant observation. Our analysis shows that implementation is not a discrete, function-by-function activity but a tactically hybrid process. Intermediaries combine four interlinked forms of action: anticipatory sensing of ecosystem shifts, structured participation in collaborative processes, persuasive shaping of shared meanings, and soft orchestration. These tactics operate as a connected system that enables intermediaries to coordinate distributed innovation and influence ecosystem trajectories. The study contributes by conceptualising tactical hybridity as a core process through which innovation intermediaries exercise agency and shape innovation outcomes. For practitioners, the findings provide system-level guidance on managing innovation intermediation.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "Sustainability drivers in entrepreneurial ecosystems. A systematic literature review and synthesis of design propositions",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103792",
+            "abstract_en": "The relationship between entrepreneurial ecosystems and sustainable development is a subject of ongoing debate. While recent scholarship has conceptualized this link, actionable knowledge translating it into practice remains limited. The present systematic literature review addresses the field problem: How can sustainability be fostered in entrepreneurial ecosystems? We apply a design-synthesis approach based on 119 peer-reviewed articles. Following a CIMO approach for general and particular contextual challenges, we delineate interventions including creating awareness, enabling access, facilitating complementarity, distributing risk, adding diversity, and sourcing sustainably. These interventions bring about transformative mechanisms of proximity, embeddedness, legitimization, synchronization, open innovation, and absorption, which entail the outcomes of sustainable development, ecosystem regeneration, and ecosystem resilience. Our review findings are formulated as design propositions to drive sustainability in entrepreneurial ecosystems. These design propositions extend the body of knowledge on sustainability drivers and offer a general template that scholars and practitioners can adapt to their own field problems, tailored to the specific situation through further empirical examination. Given the epistemological heterogeneity of the studies considered – a limitation of this review – we advise entrepreneurs and policymakers to treat these propositions not as technological rules, but as guidance when taking regional idiosyncrasies into consideration. In practical terms, our findings suggest that ecosystem actors drive sustainability through ecosystem-level interventions that align actors, redistribute risks, and enable complementary resource mobilization. We conclude with a mechanism-based research agenda.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "创新药"
+            ]
+          },
+          {
             "title_en": "Sustainable business model innovation through organizational boundary spanning: The case of Natural Workshop",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.technovation.2026.103799",
-            "abstract_en": "",
+            "abstract_en": "This study aims to generate a systematic understanding of creating and integrating economic, social, and environmental value in sustainable business model innovation (BMI). Adopting an organizational boundary lens, we examine the complex processes through which multiple forms of value are co-created with stakeholders holding diverse value priorities in boundary-spanning BMI practices. The study is based on a longitudinal case study of Natural Workshop, which evolved from a social media-enabled B2C seller of environmentally friendly tissue into a digital platform for green businesses. Our findings identify efficiency, competence, power, and identity boundary mechanisms underpinning the digital venture's transition from economically driven value creation to the integration of multiple value. We propose a theoretical model that shows the dynamics and interactions of these boundary mechanisms. The study responds to the urgent call for scholarship on the broad impact of BMI by extending sustainable BMI studies and incorporating stakeholder value priorities into theorizing. Moreover, we contribute to the organizational boundary theory by uncovering the interactive space between the multiple boundary concepts over time. The findings offer managerial guidelines for firms by providing a comprehensive view of achieving economic prosperity and societal purposes through BMI.",
             "abstract_zh": "",
             "matched_topics": [
               "企业创新",
@@ -1686,16 +1811,6 @@
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.technovation.2026.103789",
             "abstract_en": "Digital transformation (DT) is reshaping how firms manage new product development (NPD), yet its stage-specific effects and complementary enablers remain underexplored. Drawing on survey data from 279 German executives, managers, and professionals, we develop and test a model that links stage-specific DT to digitally enabled improvements (DEI), NPD performance, and, in turn, to firm success. Using PLS-SEM, we find that DT is positively associated with DEI across the NPD process, with a distinctive pattern across stages: the effect is strongest in concept development, is weaker during product development, and increases again during implementation. DEI is positively associated with portfolio, market, and process performance, which are in turn positively related to firm success. The results also support a positive moderating role of management commitment in the DEI–NPD performance relationship. These findings advance research by (1) unpacking DT’s uneven yet positive associations with DEI across NPD stages, (2) clarifying how DEI functions as a proximal mechanism linking stage-specific DT to performance outcomes, and (3) positioning management commitment as a critical moderator consistent with a resource-based view of complementary assets. For managers, results suggest prioritizing digital investments early in the NPD cycle (e.g., ideation, concept testing, trend analytics), maintaining targeted digital support through development, and leveraging digital customer and market interfaces at launch. Simultaneously, cultivating visible top-management commitment through strategic prioritization, communication, and empowerment may support the performance potential of DT initiatives. Overall, the study offers stage-contingent guidance for aligning digital technologies and managerial commitment to maximize innovation outcomes and firm-level returns.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Developing human capability with artificial intelligence: Toward a recursive capability-development theory of AI-enabled technological innovation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103790",
-            "abstract_en": "",
             "abstract_zh": "",
             "matched_topics": [
               "企业创新"
@@ -1852,9 +1967,20 @@
         "resolved_name": "Journal of Health Economics",
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-health-economics",
-        "matched_count": 0,
-        "total_in_issue": 3,
-        "papers": [],
+        "matched_count": 1,
+        "total_in_issue": 6,
+        "papers": [
+          {
+            "title_en": "Do pandemics change healthcare? Evidence from the Great Influenza",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jhealeco.2026.103210",
+            "abstract_en": "Using newly digitized U.S. city-level data on hospitals, we explore how pandemics alter preferences for healthcare. We find that cities in the top half of the mortality distribution during the Great Influenza of 1918–1919 subsequently increased hospital capacity by 12–14 percent more than cities with lower levels of mortality. This growth persisted until the 1970s, and was driven by the construction and expansion of non-governmental hospitals and smaller cities with less well-developed hospital systems before the pandemic. Other types of public expenditure in healthcare did not respond to pandemic intensity, suggesting that large health shocks may not lead to increased public provision of health services.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          }
+        ],
         "error": null
       },
       {
@@ -1862,46 +1988,76 @@
         "query_name": "Health Economics",
         "issn": "1057-9230",
         "resolved_name": "Health Economics",
-        "issue_title": "Volume 35, Issue 12",
+        "issue_title": "Volume 36, Issue 1",
         "issue_url": "https://onlinelibrary.wiley.com/journal/10991050",
-        "matched_count": 4,
-        "total_in_issue": 9,
+        "matched_count": 7,
+        "total_in_issue": 12,
         "papers": [
           {
-            "title_en": "The Importance of Treatment Adherence and Long‐Term Outcomes in Health Economic Impact Evaluations",
+            "title_en": "Does College Education Promote Healthier Behaviors? Evidence From Demographic Distortion Caused by Japanese Superstition",
             "title_zh": "",
-            "url": "https://doi.org/10.1002/hec.70152",
-            "abstract_en": "ABSTRACT Wydick et al. recently estimated the impact of Ponseti clubfoot treatment on human flourishing in Ethiopia, providing important evidence for scaling clubfoot programs in low‐ and middle‐income countries. However, their definition of “treated” warrants scrutiny. Considering children in the final stages of casting as treated, only captures outcomes during the early stage of a 4‐year treatment course, implicitly assuming full bracing adherence and no relapse. This is inconsistent with relapse rates of 30%–40% and two‐year discontinuation rates exceeding 50% in comparable settings. This choice of definition likely underestimates late‐initiated treatment impact and overestimates early‐initiated treatment impact. Modeling the clubfoot care pathway as a probabilistic value model incorporating dropout, non‐adherence, and relapse, I re‐estimate population‐level functional outcomes at mid‐childhood. In settings without additional surgical care availability the mean level of functionality is estimated at 55.2% of normal function (95% CI 54.6%–55.9%), showing that enrollment expansion alone cannot achieve impact at the scale implied. Achieving clubfoot treatment's full potential at scale requires comprehensive, longitudinal care beyond initial Ponseti treatment, and stronger collaboration between clinical and health‐economics communities to ground future estimates in clinical reality.",
+            "url": "https://doi.org/10.1002/hec.70164",
+            "abstract_en": "ABSTRACT We investigated the causal effects of a college education on smoking, drinking alcohol, sleeping, and site‐specific cancer‐screening behaviors in Japan. To adjust for endogeneity, we leveraged a unique instrument—demographic distortion caused by a behavior based on a superstition. A superstition held by some Japanese people caused a demographic shift in 1967 that led to an increase in college educational attainment among a certain cohort. Using a recursive bivariate probit approach, we found that having a college education reduced smoking and increased some types of cancer‐screening behaviors. Additionally, we found that the causal relationship may be mediated by an improvement in economic and social resources.",
             "abstract_zh": "",
             "matched_topics": [
-              "国际贸易"
+              "创新药"
             ]
           },
           {
-            "title_en": "Null Effects of the State Pension Age on Mortality in the Netherlands",
+            "title_en": "Racial Disparities in Severe Maternal Morbidity: The Role of Maternal Comorbidities",
             "title_zh": "",
-            "url": "https://doi.org/10.1002/hec.70149",
-            "abstract_en": "ABSTRACT Increasing the state pension (SP) age in the Netherlands from 65 years in 2012 to 67 in 2024 has been shown to cause individuals to work longer. This study addresses a concern regarding possible adverse health effects of an increased SP‐age, for example, because individuals trade health investments for working time. We empirically investigated the effects of individuals' SP‐age on their annual probability of dying (mortality)—our health measure—by using data for the period 2012–2022 of 1.6 million individuals born in the years 1950–1957. For estimating causal effects we used a regression discontinuity framework which exploited that individuals' SP‐age depends on their year and month of birth. Our empirical findings show negative associations of mortality with the SP‐age and work, and do not support a causal effect of the SP‐age on mortality, nor a causal effect of work on mortality. These findings hold for both genders, across socioeconomic groups, and for different causes of death. Hence, our findings suggest null effects of the SP‐age on mortality.",
+            "url": "https://doi.org/10.1002/hec.70158",
+            "abstract_en": "ABSTRACT The U.S. maternal health crisis disproportionately affects Black women, who face nearly twice the risk of severe maternal morbidity (SMM) compared with White women. Using 2016–2022 Texas hospital discharge data and a validated obstetric comorbidity score, the analysis first documents that the prevalence of SMM increased by 18% between 2016 and 2022, whereas maternal comorbidity burden increased by 42% over the same period. To better assess the role of comorbidities, the comorbidity score is disaggregated into underlying health and pregnancy‐specific conditions. Oaxaca–Blinder decompositions indicate that the former accounts for the largest share—49 to 53%—of the Black–White SMM gap, while the latter accounts for an additional third of the disparity. After accounting for these factors, a residual Black–White SMM gap of 17%–20% persists across and within hospitals, including among women treated by the same physician. Overall, the findings underscore the critical need to improve women's health well before childbirth hospitalization and throughout the reproductive life course, while also strengthening prenatal care to prevent and effectively manage conditions that arise during pregnancy.",
             "abstract_zh": "",
             "matched_topics": [
-              "国际贸易"
+              "创新药"
             ]
           },
           {
-            "title_en": "The Fertility Reduction Effects of the Colorado Family Planning Initiative by Age and Parity",
+            "title_en": "The Impact of Repealing Certificate‐of‐Need Laws on Healthcare Spending: A Causal Analysis",
             "title_zh": "",
-            "url": "https://doi.org/10.1002/hec.70147",
-            "abstract_en": "ABSTRACT We use restricted‐access birth records from the National Vital Statistics System (NVSS) to document the full age and parity fertility effects of the Colorado Family Planning Initiative (CFPI). The CFPI provided access to every FDA approved method of contraception for free to anyone living below approximately 200% of the federal poverty line from 2009 to 2015. Previous research has demonstrated important effects on fertility at ages 15–29. We estimate the statewide fertility effect of the CFPI for all age groups (15–44) and for all births and for first and non‐first births using the synthetic control method. We find large and statistically significant reductions in birth rates for 15–24‐year‐olds that largely line up with other recent studies, but we find important heterogeneity across parity. For teenagers, we find reductions in first birth rates of about 9%, but much larger reductions in non‐first birth rates of 17%–25%. We also find reductions in overall fertility for 20–24 and 25–29‐year‐olds, but these are entirely driven by reductions of 5%–9% in non‐first birth rates, with no significant changes in first births. For 30–39‐year‐olds, we find small but statistically significant reductions in fertility of 3%–7% across parity levels, and we find a 6% reduction in fertility for 40–44‐year‐olds. We also conduct inference using synthetic difference‐in‐differences (SDID) and placebo‐based methods. When we do this, our coefficient estimates are similar, though confidence intervals are wider, with specifications on older age groups no longer statistically significant.",
+            "url": "https://doi.org/10.1002/hec.70160",
+            "abstract_en": "ABSTRACT Certificate‐of‐Need laws in 35 US states require healthcare providers to obtain government approval before building new facilities or expanding services. Their stated goal is to ensure a genuine community need and avoid redundant services, with the aim of controlling healthcare costs and distributing resources fairly, although their effectiveness is debated. Our study differs from previous literature as we present the causal effects of repealing Certificate‐of‐Need laws on various healthcare expenses using modern difference‐in‐differences techniques and event studies. Our findings suggest that repealing Certificate‐of‐Need laws can reduce the burden of healthcare spending.",
             "abstract_zh": "",
             "matched_topics": [
-              "国际贸易"
+              "创新药"
             ]
           },
           {
-            "title_en": "What Can Providers' Motivations Tell Us About Healthcare Quality?",
+            "title_en": "What Are the Impacts of Certificate‐of‐Need Laws? A Review of the Evidence",
             "title_zh": "",
-            "url": "https://doi.org/10.1002/hec.70144",
-            "abstract_en": "ABSTRACT Agency theory suggests that variation in providers' quality of care may be explained by their heterogeneous motivations. We provide novel empirical evidence on the links between different sources of provider motivation and quality of care by combining a unique 4‐year survey dataset on Danish general practitioners' motivations with quality indicators and control variables from rich register data. Using a within‐between regression specification, we estimate the associations between two key sources of motivation (financial motivation and non‐paternalistic altruism toward patients) and seven quality indicators related to accreditation standards in general practice. We find that providers' financial motivation is associated with high‐quality care that relates to remunerated services. We further find that non‐paternalistic altruism toward patients associates with lower‐quality prescribing for drugs that may be highly demanded by patients and fewer annual control visits for chronic disease. These links are mostly found when we compare heterogeneously motivated practices (between estimates) rather than when we look at changes within the same practices over time (within estimates). The findings can help policymakers address agency problems that may arise from patient demands and design policies that motivate delivery of high‐quality care.",
+            "url": "https://doi.org/10.1002/hec.70155",
+            "abstract_en": "ABSTRACT This study reviews the literature on the impacts of Certificate‐of‐Need (CON) laws on outcomes related to hospitals. CON laws require the approval of states' health planning agencies for health care providers to engage in regulated actions such as opening or expanding facilities or purchasing equipment. Economic theory suggests that barriers to entry should reduce competition, leading to higher prices, greater per‐firm quantity but lower market quantity, and larger net revenues for incumbent providers. However, defenders of CON laws argue that they ensure high quality standards for new entrants, while also offsetting distortions that disadvantage hospitals and put some at risk of closure. The preponderance of available evidence points toward CON laws restricting entry of new competitors, which in turn increases the number of procedures per hospital. At the same time, CON laws also appear to inhibit hospital expansion, and there is little evidence of increased prices or higher hospital profitability. Studies on hospital efficiency and quality of care for procedures performed exclusively at hospitals mostly point to null or negative effects, but evidence on quality is more mixed for services that can be provided outside of hospitals. With that said, there is a need for new research that utilizes the latest tools for identifying causal effects and better accounts for the wide variation in CON laws across states.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Symbolic Incentives Can Affect the Frequency of Blood and Plasma Donations: Evidence From 12 Years of Donors' Behavior",
+            "title_zh": "",
+            "url": "https://doi.org/10.1002/hec.70159",
+            "abstract_en": "ABSTRACT We investigate how donors respond to symbolic incentives, specifically medals, tied to donation intensity and duration. To this aim, we employ panel data encompassing the entire population of blood and plasma donors affiliated with the primary donor association (AVIS) in Tuscany, Italy, covering the period from 2008 to 2019. The structure of the award scheme adopted by AVIS enables us to examine the impact of two distinct characteristics of the symbolic incentives: the assignment as either private or public and the criterion of assignment based exclusively on the number of donations (donation‐only) or, under less demanding donation requirements, also on the years of membership (donation‐and‐membership). After controlling for time‐constant unobservable individual traits that may influence the level and the evolution of performance over a donor's career, we find that (i) these symbolic awards do not affect behavior before their obtainment, (ii) receiving an award through the donation‐and‐membership criterion leads to a subsequent increase in donation frequency, and (iii) receiving an award through the donation‐only criterion, regardless of whether it is announced publicly or privately, does not boost donors' performance. These findings suggest that symbolic awards are effective when bestowed upon less accomplished donors by making their attainment not solely contingent on performance but also on membership, and are related to community identification and self‐image concerns rather than status‐seeking behavior.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "The Effects of Political Misalignment With the Government on Individual Well‐Being and Mental Health",
+            "title_zh": "",
+            "url": "https://doi.org/10.1002/hec.70157",
+            "abstract_en": "ABSTRACT While psychological well‐being and life satisfaction have been widely studied, the mental health effects of political events remain understudied. This paper examines how the ideological distance between individuals and their government affects well‐being and mental health. We use 11 years of panel data from the SHARE survey across 21 European countries, merged with cabinet ideology data from ParlGov. A two‐way fixed‐effects model reveals that greater ideological distance negatively impacts life satisfaction and mental health, and, to a lesser extent, overall well‐being, especially in polarized countries, among left‐leaning individuals after a right‐wing shift in the government, among younger adults in our sample (50–66 years) and when government identity is least predictable ex ante.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Birth Order Effects in Maternal Health‐Seeking Behavior: Evidence From India",
+            "title_zh": "",
+            "url": "https://doi.org/10.1002/hec.70154",
+            "abstract_en": "ABSTRACT Can maternal health‐seeking behavior change with subsequent births? Using two rounds of India's National Family Health Survey and within‐mother comparisons, we document a decline in institutional delivery, skilled attendance, and antenatal care after the first birth. We distinguish between learning about individual‐specific risk, learning about average childbirth risk through experience and information, and efficient response to biomedical differences across children at different birth orders as potential reasons behind the birth order gradient. The gradient is attenuated among mothers with adverse early birth experiences and among those informed about complications during antenatal care, consistent with belief updating. However, it cannot be fully explained by differences in biomedical risk. Exploiting plausibly exogenous improvements in road connectivity and financial access, we show that credit and supply constraints can amplify the gradient, and improved infrastructure attenuates it.",
             "abstract_zh": "",
             "matched_topics": [
               "创新药"
@@ -2090,66 +2246,16 @@
         "query_name": "Health Affairs",
         "issn": "0278-2715",
         "resolved_name": "Health Affairs",
-        "issue_title": "Volume 45, Issue 11",
+        "issue_title": "Volume 45, Issue 12",
         "issue_url": "https://www.healthaffairs.org/journal/hlthaff",
-        "matched_count": 10,
-        "total_in_issue": 21,
+        "matched_count": 7,
+        "total_in_issue": 19,
         "papers": [
           {
-            "title_en": "Not-For-Profit Hospitals’ Patient Financial Assistance And Alignment With Community Need: A National Study",
+            "title_en": "Implementing California’s Community Health Worker Benefit: Early Experiences And Challenges",
             "title_zh": "",
-            "url": "https://doi.org/10.1377/hlthaff.2026.00268",
-            "abstract_en": "Not-for-profit hospitals receive tax exemptions in exchange for providing community benefits and are legally required to establish financial assistance policies that determine eligibility for free or discounted care. Yet little is known about whether income-based eligibility for these policies aligns with community need or how it relates to charity care and bad debt. Using hospital-level data from the period 2013-22, we examined variation in financial assistance policy eligibility and its association with charity care and bad debt. Hospitals in high-need communities maintained eligibility thresholds similar to those in lower-need areas, but they devoted a larger share of operating expenses to charity care. Higher eligibility thresholds were associated with greater charity care spending and less bad debt, particularly in high-need communities. These findings suggest that although financial assistance policy eligibility thresholds may signal charitable intent, realized charity care is driven largely by community demand. Thus, aligning financial assistance policy standards with local need may better achieve the goal of this Internal Revenue Service financial assistance requirement.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Opening The Black Box Of Medicaid Physician Payment: Medicaid Managed Care And State-Directed Payments",
-            "title_zh": "",
-            "url": "https://doi.org/10.1377/hlthaff.2026.00382",
-            "abstract_en": "Provider payment rates in Medicaid are often assessed by comparing Medicaid fee-for-service rates with Medicare rates. However, this approach may poorly approximate payments in Medicaid managed care, where most enrollees receive coverage. State-directed payments (SDPs)-requirements that managed care plans increase Medicaid payments-have become a major means of increasing provider payment in Medicaid managed care. We used Centers for Medicare and Medicaid Services preprints from the period 2023-25 to estimate Medicaid managed care payments for primary care services and professional services at academic medical centers. For primary care services not performed in academic medical centers, most SDPs raised Medicaid managed care payment levels toward Medicare rates. In contrast, SDPs for services performed at academic medical centers varied widely across states and often raised payments well above Medicare rates, placing them above the caps established by the One Big Beautiful Bill Act. These patterns suggest that SDPs are being used both to bolster primary care payment and to deliver large supplemental payments to academic medical centers, underscoring a need for monitoring and policy guardrails to align SDPs with access and value in Medicaid.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Financial, Environmental, And Health Benefits Of Environmental Sustainability Strategies For Hospitals",
-            "title_zh": "",
-            "url": "https://doi.org/10.1377/hlthaff.2025.01691",
-            "abstract_en": "Many environmental sustainability strategies are available to hospitals and health systems, but their full impacts are not well understood. We modeled the financial, health, and environmental impacts of eleven commonly recommended hospital sustainability strategies for five common hospital profiles and all US hospitals. Results showed large differences between interventions across all outcome measures. Eight of the interventions showed positive or neutral financial impacts on the hospital level, with one intervention saving an estimated $5.2 billion across all US hospitals over the course of ten years. Moreover, implementing all interventions across the US would lead to a nearly 12 percent reduction in all health system greenhouse gas emissions and avoid nearly 70,000 worldwide deaths annually. These results show that meaningful reductions in the negative environmental and health impacts of hospitals are achievable through financially sustainable interventions.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Challenges In Weathering The Storm: The Mismatch Between Climate-Health Burdens And Social Protection Policies",
-            "title_zh": "",
-            "url": "https://doi.org/10.1377/hlthaff.2025.01657",
-            "abstract_en": "Climate change adaptation has historically been defined narrowly, emphasizing actions such as built environment and early warning system improvements. The integration of social protection policies into climate change adaptation policies has the potential to reduce climate-health risks, but no prior study has investigated social protection policies within an adaptation context. Our study examined how climate-health burdens have affected US states and the extent to which social protection policies have positioned states to adapt to climate change. We assessed and ranked states by climate-health burdens (2005-24), as well as the maturity of twenty-one social protection policies (2019-25) across five domains. Our analysis also included a qualitative policy review (2019-25) of climate risks and social protection policy implementation in ten states. Results showed a mismatch between regions with the greatest climate-health burdens and those with the most mature social protection policies, with higher burdens accumulated in southern and southeastern states and more mature policies clustered on the western and northeastern coasts. None of the ten states in our policy reviews had developed a comprehensive approach to social protection to reduce the climate-health burden. These findings suggest that climate adaptation frameworks should be broadened to include social protection policies, which strengthen climate resilience across sectors.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Removal Of Medicare Advantage Broker Commissions Associated With A 21 Percent Enrollment Decline, 2025–26",
-            "title_zh": "",
-            "url": "https://doi.org/10.1377/hlthaff.2026.00910",
-            "abstract_en": "Brokers can help Medicare beneficiaries navigate complex insurance choices. However, brokers may also be influenced by financial incentives. In 2025 and 2026, some Medicare Advantage plans announced that they would stop paying broker commissions for new enrollments. These decisions may have been motivated by the desire to retain existing enrollees while not attracting new enrollees who may be less profitable for insurers. Yet removing commissions would only reduce enrollment if brokers responded by steering beneficiaries away from these plans. Plan-level data indicate that 16 percent of plans removed commissions for brokers in late 2025 and early 2026. Using a difference-in-differences design, we found that the removal of broker commissions led to a 21 percent decline in enrollment from mid-2025 to January 2026. Our results suggest that broker responses to financial incentives play an important role in driving beneficiaries' enrollment decisions.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
-            ]
-          },
-          {
-            "title_en": "Medicare Increased Reimbursement Values For 10 Percent Of Physician Services After Public Comments, 2023–25",
-            "title_zh": "",
-            "url": "https://doi.org/10.1377/hlthaff.2026.00531",
-            "abstract_en": "The process that the Centers for Medicare and Medicaid Services (CMS) uses to determine relative values for each physician service has been critiqued for undervaluing primary care relative to specialty care. CMS assigns a relative value unit (RVU) to each service, with higher RVU values leading to higher payment. CMS frequently relies on RVU recommendations from the American Medical Association/Specialty Society Relative Value Scale Update Committee (RUC), but little is known about the impact of CMS's interaction with other stakeholders during the public notice-and-comment process for RVUs. In this analysis of CMS's work RVU (wRVU) valuations for 2023-25, we found that CMS increased wRVUs for 10 percent of services after public comments. These changes increased CMS's agreement with the RUC from 68 percent to 74 percent. Current Procedural Terminology codes for procedures were more likely to have their wRVUs increased after public comments than evaluation and management codes. These findings suggest that the public comment process may be biased toward increasing valuations for specialty services, which the commenters perceive to be undervalued, while not addressing the larger issue of overvaluations of specialty services and the corresponding undervaluations of evaluation and management services. These findings underscore the need for a more objective payment-setting process.",
+            "url": "https://doi.org/10.1377/hlthaff.2026.00939",
+            "abstract_en": "In 2022, California added community health worker, promotora/e, and community health representative (CHW/P/R) services as a covered benefit in Med-Cal (California Medicaid). We examined early implementation of this benefit through thirteen semistructured interviews conducted during May and June 2026 with CHW/P/Rs and representatives from managed care plans, community-based organizations, and other stakeholder groups. We also used data from three managed care plans and data on statewide utilization. Participants described variation in implementation across plans and communities. They identified low reimbursement, nonbillable travel and outreach, limited billing capacity among community-based organizations, and administrative requirements as barriers to service delivery. Available statewide data suggest that service use increased during 2025 after a standing order allowing the first twelve units of service without an individual referral took effect in April, although reporting and data quality limitations make the trend difficult to interpret. Even in the quarter with the highest reported use, however, fewer than 0.6 percent of Medi-Cal members received CHW/P/R services. These exploratory findings suggest that Medicaid coverage alone might not be sufficient to ensure broad access to CHW/P/R services. We offer policy recommendations for California and other states considering how to finance and integrate community-rooted CHW/P/R services through Medicaid.",
             "abstract_zh": "",
             "matched_topics": [
               "医药产业",
@@ -2157,20 +2263,10 @@
             ]
           },
           {
-            "title_en": "System-Affiliated Outpatient Mental Health Sites Linked To Clinical And Community Supports",
+            "title_en": "Using Medicaid To Address Health-Related Social Needs: Early Lessons Learned From California’s Community Supports",
             "title_zh": "",
-            "url": "https://doi.org/10.1377/hlthaff.2026.00420",
-            "abstract_en": "National evidence on the vertical integration of outpatient mental health facilities within health systems is limited. We linked the Agency for Healthcare Research and Quality Compendium of U.S. Health Systems and the Substance Abuse and Mental Health Services Administration's National Directory of Mental Health Treatment Facilities to characterize health system affiliation among outpatient mental health facilities and compared treatment and services by system affiliation. We found minimal integration.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济"
-            ]
-          },
-          {
-            "title_en": "Public Comment Moves CMS Toward AMA Relative Value Scale Update Committee Values: The Case For Independent Data",
-            "title_zh": "",
-            "url": "https://doi.org/10.1377/hlthaff.2026.01463",
-            "abstract_en": "Medicare's Physician Fee Schedule sets prices for roughly 9,000 services, and those prices ripple through the entire US health system. The analysis by Sarah Tingley, Sanket Dhruva, and Rita Redberg of 2023-25 fee schedule rulemaking fills an important gap in our understanding of what happens after the American Medical Association/Specialty Society Relative Value Scale Update Committee (RUC) makes recommendations and how the Centers for Medicare and Medicaid Services (CMS) addresses public comments on those values. The authors show that stakeholder engagement is high when CMS proposes reductions but that comments and subsequent revisions tend to raise valuations and move CMS back toward RUC recommendations. Although notice-and-comment rulemaking, beginning in 2016, made the process more open and accountable, the greatest technical capacity and financial stake in preserving higher values remain with groups opposing valuation reductions. I suggest reforms that would give CMS independent data, broader stakeholder input, and stronger technical capacity when it evaluates physician work values.",
+            "url": "https://doi.org/10.1377/hlthaff.2026.00941",
+            "abstract_en": "In 2022, California used the \"in lieu of services and settings\" authority within its Section 1915(b) Medicaid waiver and its Section 1115 waiver authority to implement fourteen health-related social needs services in Medicaid managed care. Six services address housing-related needs, and the remainder address other needs such as nutrition security, safe and healthy living environments, and support during high-risk care transitions. We examined mixed-methods data to assess Medicaid managed care plans' service offerings and members' utilization and to identify early lessons learned in implementation. Between January 2022 and September 2024, managed care plans contracted with 960 providers and delivered services to 323,549 Medicaid members (1.2 percent of all members). Plans and providers perceived positive impacts on service integration and local systems of care, and they emphasized the importance of initial state investment in provider capacity and infrastructure development, as well as efforts to ensure providers' and members' awareness of service availability and eligibility criteria. Our findings demonstrate that the \"in lieu of services and settings\" option can successfully be used to offer and enable the use of Medicaid-funded health-related social needs services.",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
@@ -2178,24 +2274,57 @@
             ]
           },
           {
-            "title_en": "Orphan Blockbuster Drug Development: The Authors Reply",
+            "title_en": "California’s Medi-Cal Expansion To Undocumented Adults Was Associated With Greater Primary Care Physician Participation",
             "title_zh": "",
-            "url": "https://doi.org/10.1377/hlthaff.2026.01425",
-            "abstract_en": "Topics : Pharmaceuticals Prescription drug costs Clinical trials Prescription drugs Costs and spending Diseases Markets Cost reduction Government programs and policies",
+            "url": "https://doi.org/10.1377/hlthaff.2026.00945",
+            "abstract_en": "California expanded Medi-Cal, its Medicaid program, to income-eligible undocumented adults ages 50 and older in May 2022 and to adults ages 26-49 in January 2024. This study examined whether these expansions were followed by changes in primary care physician participation and billed primary care services. Using county-month data for the period October 2020-October 2024, we compared physicians and billed services in California counties that had higher shares of low-income noncitizen adults, which is a proxy for the population most likely to include newly eligible adults, with physicians and billed services in other counties. After the 2022 expansion, counties in the higher-exposure group had 2.1 additional primary care physicians participating in Medi-Cal per 100,000 residents, a 10.5 percent increase over the preexpansion mean. Age-specific analyses showed increases in physician participation after both expansion phases, with a less precise estimate for 2024. Billed service volume increased most clearly after the 2024 expansion, although the evidence was less consistent than for physician participation. The results suggest that the expansions were accompanied by increased primary care physician participation in Medi-Cal in the communities most likely to experience increased demand. These findings are important as California scales back parts of these policies, because reductions in coverage could affect not only uninsurance but also physician participation in Medi-Cal.",
             "abstract_zh": "",
             "matched_topics": [
-              "医药产业",
+              "国际贸易"
+            ]
+          },
+          {
+            "title_en": "California’s Commitment To Health Equity: Maintaining And Expanding Gender Identity Data Infrastructure In A Hostile Era",
+            "title_zh": "",
+            "url": "https://doi.org/10.1377/hlthaff.2026.00951",
+            "abstract_en": "California is consistently ranked highly for its strong legal protections and welcoming policy environment for transgender and gender-expansive people. A key step in creating an equitable health care system for this population is the development of a data infrastructure that makes their experiences visible. California has passed a series of bills that have expanded requirements to collect gender identity information. This article reviews the history of California legislation mandating the collection of gender identity data and assesses the implementation of this legislation across three sectors: vital statistics data, population health survey data, and administrative data. We found that California has developed a robust data infrastructure that has largely withstood the effects of federal disinvestment in measures of gender identity. This was possible because legislation mandated data collection not only by state agencies but also by third-party entities using standardized guidelines, built in accountability measures, and strengthened data privacy protections.",
+            "abstract_zh": "",
+            "matched_topics": [
               "创新药"
             ]
           },
           {
-            "title_en": "For Emergency Medical Services, An Old Threat Resurfaces: Medicaid Cuts",
+            "title_en": "Sustaining California’s Health Policy Achievements While Confronting Its Challenges",
             "title_zh": "",
-            "url": "https://doi.org/10.1377/hlthaff.2026.01419",
-            "abstract_en": "Local communities expect H.R. 1 and subsequent Centers for Medicare and Medicaid Services rules to place financial strain on a system already struggling with inadequate reimbursement.",
+            "url": "https://doi.org/10.1377/hlthaff.2026.00970",
+            "abstract_en": "California is a national leader in health care innovation. Among its achievements, the state has expanded Medicaid, implemented delivery system reform, launched the Master Plan for Aging, established the Office of Health Care Affordability, and made major investments in behavioral health. Supported by a growing health data infrastructure, these reforms have the potential to transform care for millions of Californians. Yet the state's health policy ecosystem remains a microcosm of the nation's challenges, facing persistent stresses in workforce and delivery capacity, financing amid federal pressure, housing and economic security, and its health data infrastructure. The complexity of California's multilayered approach to policy development has created its own implementation challenges. Enactment of the federal budget reconciliation bill, H.R. 1, in July 2025 dramatically shifted the health policy landscape in California and nationwide. As California grapples with challenges in the context of H.R. 1, its experiences can inform policy making in other states. In this Overview, we examine California's health policy progress and challenges, and we provide policy recommendations to defend, adapt, and sustain the state's achievements and build resilience in a time of federal retrenchment.",
             "abstract_zh": "",
             "matched_topics": [
-              "医药产业"
+              "企业创新",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Education To Workforce: Racial, Ethnic Representation Shifts Across California’s Health Workforce, 2013–24",
+            "title_zh": "",
+            "url": "https://doi.org/10.1377/hlthaff.2026.00969",
+            "abstract_en": "A high-performing health care system requires a workforce that reflects the population it serves, yet legal constraints on race-conscious admissions to public institutions threaten progress toward this goal in California. Using a diversity index, we descriptively assessed racial and ethnic representation across California's medical, dental, and physician assistant pathways from education through practice during the period 2013-24. Diversity among graduates has improved, but underrepresentation of Black, Hispanic, and American Indian/Alaska Native and Native Hawaiian or other Pacific Islander people in these professions persists relative to population benchmarks. Our findings suggest that workforce diversification-a key input to access, quality, and equity-remains uneven and insufficiently sustained. Policy makers and institutional leaders should enhance longitudinal data monitoring and commit to durable investments. Absent these efforts, recent gains may prove difficult to sustain, limiting the system's ability to provide effective care for all Californians.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "The California Health Care Innovation Ecosystem",
+            "title_zh": "",
+            "url": "https://doi.org/10.1377/hlthaff.2026.00837",
+            "abstract_en": "California shares many of the problems facing other states in the financing and delivery of health care services but excels in the development of new biopharmaceutical and digital health products. This Analysis describes the state's innovation ecosystem for the laboratory-based biotechnology and engineering-based digital health sectors, with an emphasis on research universities, start-ups and scale-ups, and diversified life sciences corporations. It begins with the organizational and financial underpinnings of innovation and then quantifies the California ecosystem in terms of firms, venture capital funding, jobs, patents, and other metrics of performance. The analysis is illustrated using a research university that prioritizes entrepreneurship and a start-up whose products target needs in health care, biodefense, and environmental remediation. The article concludes with the challenges facing California as it struggles with rising domestic costs and increasing competition from China. No innovation ecosystem is forever.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "医药产业",
+              "医疗创新",
+              "创新药"
             ]
           }
         ],
