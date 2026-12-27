@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 10:41:14",
+  "updated_at": "2026-12-27 11:21:57",
   "translation": {
     "engine": "kimi",
     "model": "moonshot-v1-8k",
     "enabled": true,
     "success_count": 0,
-    "fail_count": 344,
+    "fail_count": 324,
     "failed_examples": [
       "Difference-in-Differences with a Continuous Treatment :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
       "This paper analyzes difference-in-differences designs with a continuous treatmen :: HTTP 429: {\"error\":{\"message\":\"Your account org-f5cb2249a1e745759f8188d8670859b4 \\u003cak-f8nrxz4yo6ti11ajt86i\\u003e is suspended due to insufficient balance, p",
@@ -649,118 +649,57 @@
         "query_name": "American Economic Journal: Applied Economics",
         "issn": "1945-7782",
         "resolved_name": "American Economic Journal Applied Economics",
-        "issue_title": "Volume 18, Issue 4",
+        "issue_title": "Volume 19, Issue 1",
         "issue_url": "https://www.aeaweb.org/journals/app",
-        "matched_count": 11,
-        "total_in_issue": 16,
+        "matched_count": 5,
+        "total_in_issue": 12,
         "papers": [
           {
-            "title_en": "Do Workfare Programs Live Up to Their Promises? Experimental Evidence from Côte d'Ivoire",
+            "title_en": "Who Knows? Information Access and Endogenous Network Formation",
             "title_zh": "",
-            "url": "https://doi.org/10.1257/app.20240586",
-            "abstract_en": "We study contemporaneous and post-program impacts of a public works program which provides urban youth seven months of employment at the formal minimum wage with complementary training in entrepreneurship or job search. During the program, the employment rate only increases slightly, but we find a shift toward wage jobs, higher earnings and savings, as well as positive changes in work habits, behaviors, and well-being. After the program, we find no lasting impact on employment or behaviors, with only limited gains in earnings stemming from independent activities. Using machine learning to analyze heterogeneity, we show that alternative targeting approaches can substantially improve welfare. (JEL C45, G51, H53, I38, J13, J64, O15)",
+            "url": "https://doi.org/10.1257/app.20230126",
+            "abstract_en": "Networks play a key role in information diffusion, yet the impact of information on network formation is not well understood. We conducted a randomized experiment in Malawian boarding secondary schools, providing one-fifth of students with exclusive access to an online information source. Using a complete panel of detailed network data, we show that changes in information access affect network structure, as students form and maintain strategic links. At the endline, treated students are more well-connected than control students. We calibrate and simulate a model of strategic network formation to demonstrate implications for network-based targeting, information diffusion, academic welfare, and inequality. (JEL D63, D83, D85, I21, I24, O15, Z13)",
             "abstract_zh": "",
             "matched_topics": [
-              "企业创新"
+              "创新药"
             ]
           },
           {
-            "title_en": "Innovation through Inventor Mobility: Evidence from Noncompete Agreements",
+            "title_en": "Scars of War: The Legacy of WWI Deaths on Civic Capital and Combat Motivation",
             "title_zh": "",
-            "url": "https://doi.org/10.1257/app.20240804",
-            "abstract_en": "Proponents of labor mobility restrictions argue that innovation incentives more than offset harm to workers. Yet the causal effect of such policies on innovation is an open empirical question. Leveraging plausibly exogenous state-level changes in the enforceability of noncompete agreements (NCAs), we find a significant negative effect on innovation. This effect is even larger for the most novel and innovative patents and firms. Further analysis shows these negative effects on innovation cannot be explained by entry alone and instead likely result from reduced knowledge flows. Our findings suggest that labor mobility plays a crucial role in spreading knowledge across firms. (JEL E24, J08, J21, K31, O31, O33)",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "All Roads Lead to Rome: Global Air Connectivity and Bilateral Trade",
-            "title_zh": "",
-            "url": "https://doi.org/10.1257/app.20240370",
-            "abstract_en": "Using itinerary-level global air traffic data, this paper proposes a novel instrumental variable to estimate the effect of in-person interactions on bilateral trade. By exploiting exogenous variations in air connectivity that are driven by third-country connecting capacities, we show that increased air connections boost trade, especially for complex industries and new products. Online interactions appear to be a limited substitute for in-person contact. These findings confirm the role of in-person communications in reducing information-sharing barriers. Our estimation approach also provides a useful tool for evaluating the social and economic impacts of a complex transport network. (JEL D83, F14, L93, R41)",
+            "url": "https://doi.org/10.1257/app.20250070",
+            "abstract_en": "We study how the legacy of WWI deaths affected British communities and the next generation of soldiers. Our IV estimates show that servicemen from localities that suffered heavier losses in WWI were considerably more likely to die or win gallantry medals in WW II. To contextualize these findings, we show that the mortality shock increased communities’ interwar civic capital, as demonstrated by the creation of war memorials, veterans’ associations, and charities, and by increases in prosocial participation. Our results highlight the importance of past conflicts in fostering prosocial behaviors that in turn can shape the motivation of soldiers in future wars. (JEL D74, D91, I12, N34, N44, Z13)",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易"
             ]
           },
           {
-            "title_en": "Money, Time, and Grant Design",
+            "title_en": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Reply",
             "title_zh": "",
-            "url": "https://doi.org/10.1257/app.20240477",
-            "abstract_en": "We conduct survey experiments to test how the design of scientific grants—the money and time awarded—can be used to manage researchers. On average, researchers are relatively unwilling to trade off money for time when choosing among grants. However, there is significant heterogeneity in researchers' preferences. Conditional on receiving a grant, different designs cause only minor changes in researchers' plans for how they would use the funding. Marginal changes in grant design are more relevant for selection effects (funders' ability to attract certain researchers) than treatment effects (funders' ability to change researchers' strategies). (JEL C83, I23, O31)",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易"
-            ]
-          },
-          {
-            "title_en": "Disastrous Displacement: The Long-Run Impacts of Landslides",
-            "title_zh": "",
-            "url": "https://doi.org/10.1257/app.20240759",
-            "abstract_en": "Natural disasters displace millions of people a year, but their economic impacts are difficult to study when the affected population becomes dispersed. This paper estimates the long-run impacts of six landslides in Uganda on nearly the full affected population. The analysis exploits the sharp boundaries between households residing along a landslide path and those on the same slopes but outside the path. Years after the landslides, affected households earn 50 percent less income and are 18 percentage points less likely to report being satisfied with their lives. Further analysis points to social capital as a determinant of successful post-disaster recovery. (JEL H84, J11, O12, O13, Q54, R23, Z13)",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Deadwood Labor? The Effects of Eliminating Employment Protection for Older Workers",
-            "title_zh": "",
-            "url": "https://doi.org/10.1257/app.20250414",
-            "abstract_en": "We analyze mandatory retirement in Sweden, which eliminates employment protection at age 67. Employment falls by about 10 percent and total average earnings by about 20 percent immediately at age 67. Eight percent of jobs separate immediately due to loss of protection, with effects stemming from jobs with stronger initial employment protection (long tenure, firms subject to “last in, first out” rules), and those in the public sector. We examine the effects on continuing jobs. While wages appear rigid, we uncover novel, sizable intensive-margin hours reductions, resulting in an 8 percent drop in earnings conditional on staying on the job. (JEL J14, J22, J26, J31, J63, K31)",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "University as a Melting Pot: Long-Term Effects of Internationalization",
-            "title_zh": "",
-            "url": "https://doi.org/10.1257/app.20250329",
-            "abstract_en": "This paper provides the first evidence on the impact of exposure to international students on the long-term outcomes of native students. I combine unique survey and administrative data from the Netherlands covering one million students across three decades and employ an across-cohort design. I find that exposure to international students leads natives to (i) form social ties with nonnatives, (ii) hold more positive attitudes towards migration and learning about other cultures, and (iii) seek opportunities abroad. Notably, I find precisely estimated zero effects on employment, income, entrepreneurship, and the share of international coworkers up to 25 years after university entry. (JEL F22, I23, I26, J15, Z13)",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Who Profits from Amateurism? Rent Sharing in Modern College Sports",
-            "title_zh": "",
-            "url": "https://doi.org/10.1257/app.20220595",
-            "abstract_en": "Intercollegiate amateur athletics in the United States have historically prevented student-athletes from receiving market wages, creating substantial economic rents that are primarily generated by men's football and basketball programs. Using financial data from college athletic departments, we estimate rent-sharing elasticities to measure how rents flow to women's sports and other men's sports and lead to increased spending on athletic facilities and coaches' salaries. Using player-level data, we find that the rent-sharing transfers spending away from students who are more likely to be Black and come from poor neighborhoods toward students more likely to be White and come from higher-income neighborhoods. (JEL I23, J15, J16, J31, L83, Z21, Z22)",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Globalization, Capital Taxation, and Development: Evidence from a Macrohistorical Database",
-            "title_zh": "",
-            "url": "https://doi.org/10.1257/app.20240746",
-            "abstract_en": "This paper builds and analyzes a new global macrohistorical database of effective tax rates on capital and labor in 154 countries. We establish a new stylized fact: While effective capital tax rates fell in developed countries between 1965 and 2018, they rose in developing countries after 1990. Multiple country-, sector-, and firm-level research designs suggest that trade openness contributed to this rise by increasing the share of output produced in corporations and larger firms, where effective capital taxation is higher. In contrast to a common view, globalization appears in many countries to have supported governments' ability to tax capital. (JEL F41, F62, H24, H25, O19, O23)",
+            "url": "https://doi.org/10.1257/app.20240791",
+            "abstract_en": "We update the results of Lipscomb, Mobarak, and Barham (2013) to improve the stability of the instrument, to reconcile differences in definitions of the Amazon used in controls, and to update the standard errors based on the Lee, McCrary, Moreira, and Porter (2022) procedure. We show that the instrument remains strong in the revised specification. The impact of electricity access is positive and important in magnitude though smaller and less precisely estimated than originally estimated in Lipscomb, Mobarak, and Barham (2013). (JEL H54, L94, O11, O13, Q41, Q43).",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
-              "国际经济",
               "创新药"
             ]
           },
           {
-            "title_en": "Early Grade Retention Harms Adult Earnings",
+            "title_en": "There Goes the Neighborhood? The Local Impacts of State Policies That Override Municipal Zoning",
             "title_zh": "",
-            "url": "https://doi.org/10.1257/app.20230121",
-            "abstract_en": "This paper provides new causal evidence on the effects of grade retention on educational attainment, behavioral outcomes, and labor market performance by analyzing Texas's reading test–based retention policy. Using a fuzzy regression discontinuity design, I find that third-grade retention significantly reduces annual earnings at age 26 by $3,477 (19 percent). While temporarily improving test scores, retention increases absenteeism, violent behavior, and juvenile crime, and reduces the likelihood of high school graduation. Moreover, retained students exhibit higher community college enrollment but lower public university attendance, though neither estimate is statistically significant. (JEL D91, H75, I21, I26, I28, J31)",
+            "url": "https://doi.org/10.1257/app.20250044",
+            "abstract_en": "Zoning regulations drive rising regional housing costs and residential segregation in the United States. In response, governments are passing laws to override local regulations that limit housing density, despite entrenched opposition from incumbent residents. We study how residents living near housing permitted under one such law, Massachusetts’s Chapter 40B, are affected by and respond to this new, denser housing. Exploiting hyperlocal variation in proximity to 40B developments, we find that the average development does not affect these residents’ property values (95 percent CI: [−0.4%, 2.4%]). For larger developments that do decrease values, out-migration and political responses are small or nonexistent. (JEL R23, R31, R38, R52)",
             "abstract_zh": "",
             "matched_topics": [
               "创新药"
             ]
           },
           {
-            "title_en": "The Long-Term Effects of Cash Assistance",
+            "title_en": "Luck of the Draw: The Causal Effect of Physicians on Birth Outcomes",
             "title_zh": "",
-            "url": "https://doi.org/10.1257/app.20210064",
-            "abstract_en": "We investigate the long-term effects of cash assistance on beneficiaries and their children among participants in the Seattle-Denver Income Maintenance Experiment. Treated families in this randomized experiment received thousands of dollars in extra government benefits for three or five years in the 1970s. We match experimental records to Social Security Administration data using a novel algorithm, finding that treatment decreased adults' postexperimental annual earnings by $1,800 and increased their disability benefit applications. Effects were strongest around retirement age; evidence suggests possible occupational mechanisms. In contrast, children experienced no significant effects on earnings or interaction with the disability system. (JEL G51, H55, H75, I32, I38, J12, J14)",
+            "url": "https://doi.org/10.1257/app.20240092",
+            "abstract_en": "This paper studies whether more-skilled physicians improve birth outcomes. We exploit a natural experiment in Colombia where newly graduated physicians were randomly assigned to Local Health Centers (LHCs), to estimate the causal effect of being treated by a more-skilled physician — measured using medical graduation exam scores—on newborn health. We find that mothers treated at LHCs assigned physicians with exam scores one standard deviation higher were 9.14 percent less likely to give birth to an unhealthy newborn. Suggestive evidence indicates that more-skilled physicians achieve these results by better targeting prenatal care toward high-risk mothers without reducing care for others. (JEL I11, I12, J13, J16, J24, J44, O15)",
             "abstract_zh": "",
             "matched_topics": [
               "创新药"
@@ -881,8 +820,8 @@
         "resolved_name": "Journal of International Economics",
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-international-economics",
-        "matched_count": 3,
-        "total_in_issue": 3,
+        "matched_count": 4,
+        "total_in_issue": 4,
         "papers": [
           {
             "title_en": "Trading around geopolitics",
@@ -915,6 +854,16 @@
             "matched_topics": [
               "国际贸易"
             ]
+          },
+          {
+            "title_en": "Currency risk under capital controls",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.jinteco.2026.104363",
+            "abstract_en": "Currencies of emerging markets with stricter capital controls exhibit lower average returns, unexplained by other country characteristics and currency risk factors. This relation is pronounced in debtor countries with high foreign currency liability shares. Capital controls mitigate currency risk by preventing depreciation during market turmoil. We propose an equilibrium asset pricing model with an occasionally binding credit constraint for borrowing countries. Capital controls lower crisis probability and reduce currency crashes. The model replicates the empirical findings and quantifies the financial impact of the pecuniary externality. Based on the model, currency risk premia serve as a tool for policy evaluation.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "产业经济"
+            ]
           }
         ],
         "error": null
@@ -927,7 +876,7 @@
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-development-economics",
         "matched_count": 12,
-        "total_in_issue": 34,
+        "total_in_issue": 38,
         "papers": [
           {
             "title_en": "Relative affluence and mental health: Evidence from quasi-random class assignments",
@@ -1338,8 +1287,8 @@
         "resolved_name": "Research Policy",
         "issue_title": "Volume 56, Issue 2",
         "issue_url": "https://www.sciencedirect.com/journal/research-policy",
-        "matched_count": 11,
-        "total_in_issue": 11,
+        "matched_count": 12,
+        "total_in_issue": 12,
         "papers": [
           {
             "title_en": "From connectivity to capability: The impact of structured support on internet use in underserved areas",
@@ -1363,6 +1312,29 @@
             ]
           },
           {
+            "title_en": "User innovators' unfairness perceptions when firms commercialize their innovations",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105691",
+            "abstract_en": "Many user innovators freely reveal their innovations, yet sometimes perceive firms' subsequent commercialization of these innovations as unfair, even when firms seek to reward their contributions. Drawing on organizational justice theory and relational models theory, we develop a conceptual framework that moves beyond explanations focusing on insufficient appreciation. We distinguish between two dimensions of appreciation: its level, referring to how strongly firms acknowledge users' contributions, and its form, referring to the relational logic according to which appreciation is expressed. Mismatches between firms' appreciation behavior and user innovators' expectations give rise to three qualitatively distinct types of unfairness perceptions. Exploitation unfairness arises when firms provide insufficient appreciation within a shared relational model. Transgression unfairness arises when firms apply a market logic while users expect a community relationship, thereby violating users' communal values. Moral constriction unfairness occurs when firms apply a community logic while users expect a market relationship, invoking norms that constrain users' perceived ability to claim individual compensation. Importantly, higher levels of appreciation may even reinforce perceived unfairness when appreciation is expressed in a misaligned relational form. Our framework advances user innovation research by identifying distinct mechanisms underlying fairness perceptions in the commercialization of user innovations. It extends organizational justice research by identifying relational misalignment as a source of perceived unfairness and contributes to relational models theory by explaining why different directions of relational mismatch may give rise to qualitatively different fairness perceptions.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "企业创新",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Greening the host economy: Empirical evidence on knowledge spillovers from renewable energy FDI",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105697",
+            "abstract_en": "The global green transition hinges on the rapid international diffusion of renewable energy technologies, yet the precise channels facilitating cross-border green knowledge transfer remain understudied. This paper investigates how Green Foreign Direct Investment (GFDI) fosters localized green knowledge spillovers within host economies. Utilizing a novel patent-investor dataset covering 1309 GFDIs across 66 countries from 1997 to 2020, we track spillovers by analysing forward citations of foreign investors' green patents by local inventors in host countries. Our empirical results show that higher GFDI activity significantly increases forward citations to multinational enterprises' (MNEs) renewable energy patents, suggesting that green investments actively drive international knowledge diffusion. We find that this spillover effect is moderated by geography and technology type: spillovers are intensified across greater geographic distances and are more pronounced in wind power technologies than in solar. Furthermore, a comparative analysis against non-green FDI underscores the distinct role of green investments in enriching local knowledge ecosystems. To address endogeneity, we employ a shift-share instrumental variable approach à la Bartik (1991), providing evidence in favour of the robustness of our core findings. Overall, this study offers novel empirical evidence on MNE-driven technology transfer and delivers key policy insights for leveraging foreign investment to accelerate global decarbonization.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际经济",
+              "企业创新"
+            ]
+          },
+          {
             "title_en": "The role of firms in the emergence of complementary innovation ecosystems — An architectural perspective",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.respol.2026.105680",
@@ -1371,6 +1343,17 @@
             "matched_topics": [
               "企业创新",
               "创新药"
+            ]
+          },
+          {
+            "title_en": "Visa uncertainty and the selection of skilled immigrant workers: Evidence from the H-1B lotteries",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105692",
+            "abstract_en": "As global competition for talent intensifies, understanding how immigration policy shapes the pool of incoming foreign workers has become central to national competitiveness. This paper examines how visa uncertainty affects the selection and sorting of high-skilled immigrants in the U.S. H-1B program. I develop a multidestination migration framework with admission uncertainty, which predicts that rationing screens out lower-skilled workers while deterring top talent with strong outside options. Exploiting the H-1B lotteries, I find that visa uncertainty reduces average worker quality, proxied by wages, by 4.0 percent. Quantile estimates trace the predicted double-truncation pattern: wages rise at the bottom of the distribution, change little near the middle, and fall sharply toward the top. This pattern recurs within education, occupation, and employer groups and is strongest among bachelor’s-degree workers, workers in computer-related occupations, and high-volume sponsors. These findings show that visa rationing does more than limit the number of skilled immigrants admitted. The upper-tail losses are broad-based, extending to advanced-degree holders and workers in innovation-related occupations. They underscore the importance of accounting for selection when designing skilled-immigration policy.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "企业创新"
             ]
           },
           {
@@ -1394,6 +1377,16 @@
             "matched_topics": [
               "国际贸易",
               "创新药"
+            ]
+          },
+          {
+            "title_en": "Stability without certainty: Firm R&amp;D choices and bureaucratic science, technology, and innovation activity amidst military coups",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.respol.2026.105684",
+            "abstract_en": "How does political turmoil that enhances stability but increases uncertainty impact R&D investments? Prior studies tend to conflate stability with certainty when analyzing firm R&D behavior amidst political turmoil. We deploy a mixed methods approach that combines firm and bureaucratic perspectives to analyze R&D activity in the context of Thailand's 2014 military coup. From the firm perspective, we quantitatively analyze a nationwide Thai firm R&D survey. From the bureaucratic perspective, we qualitatively analyze elite interviews with key decision-makers in Thailand's science, technology, and innovation (STI) policy apparatus during the coup. We find that firms are associated with sustained, post-coup increases in R&D investment that are more reversible (i.e., variable) to de-risk such investments amidst this political uncertainty. We find that bureaucrats engage in what we term restructuration, whereby they use the coup as an “occasion” to expand their institutional footprint. We use these findings to propose a unified framework that integrates the prevailing view that political turmoil can bring harm with our study's findings that turmoil may also present opportunities in ways that combine both bureaucratic and firm activity. In so doing, we contribute to the literature around firm R&D and STI bureaucracy amidst political uncertainty.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
             ]
           },
           {
@@ -1425,36 +1418,6 @@
             "abstract_zh": "",
             "matched_topics": [
               "企业创新"
-            ]
-          },
-          {
-            "title_en": "Does training in AI affect PhD students' careers? Evidence from France",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105667",
-            "abstract_en": "The rise of Artificial Intelligence (AI) urges us to better understand its impact on the labor market. This paper is the first to analyze the supply of individuals with AI training entering the labor market. We estimate the relationship between AI training and individuals' careers for the entire population of French STEM PhD graduates who graduated between 2010 and 2018. After matching on observable characteristics, we compare the careers of PhD students trained in AI with those of a control sample of similar students who had no AI training. We find that AI training is not associated with the probability of pursuing a career in research and development (R&D) after graduation. However, students who receive AI training during their PhD and pursue an R&D career show a greater probability of publishing on AI topics and higher research impact after graduation than their non-AI counterparts. We also observe heterogeneity across disciplines. In Computer Science, AI-trained students are less likely to join private research organizations after graduation than their non-AI counterparts, whereas in disciplines other than Computer Science, AI training is associated with greater patenting activity and international mobility after graduation.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Product cannibalization, corporate restructuring, and innovation: A theory of how existing product lines affect firms’ innovation and commercialization incentives",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105666",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "The moving optimum: How internal organizing and market opening reshape cognitive distance in knowledge search–Sonera, 1980–2010",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.respol.2026.105671",
-            "abstract_en": "An incumbent firm can identify a coming technological shift, build expertise in it, and commercialize it early, then lose that capacity even as its technical competence keeps improving. Cognitive distance theory offers one explanation: knowledge close to a firm's existing knowledge teaches little, whereas knowledge far from it cannot be absorbed. Research has established an intermediate optimum in cognitive distance, but the evidence is almost entirely cross-sectional. The optimum is therefore generally treated as a fixed property of the knowledge landscape. Whether the optimum moves, and whether firms or public authorities can move it, remains unexamined. We ask what shifts the distance at which knowledge search remains productive. We examine a Finnish telecommunications incumbent over thirty years, from 1980 to 2010, drawing on 93 interviews conducted in two rounds a decade apart, dated internal records, and a coding procedure anchored in evidence produced before the relevant outcomes were known. The analysis began with two theoretically derived relationships and identified a third, organizational mechanism inductively. Absorptive capacity sets the operative bound on productive distance. Market opening moves the optimum by reversing the value that knowledge capable of displacing an incumbent's installed base holds for that incumbent. The operative bound is set by the least absorptive unit whose assent a search requires, which in this case was the executive group rather than the technical units. Inductively, we find that internal organizing determines how much of the productive interval the firm can afford to attempt. Sheltering exploratory units, licensing failure, and containing the risk of distant sourcing enable search nearer the operative bound. For theory, the study establishes optimal cognitive distance as a dynamic construct and relocates its operative bound from the firm to the unit whose assent a search requires. For policy, it shows that market opening and public standard commitments alter the value and recoverability of distant knowledge for incumbents.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
             ]
           }
         ],
@@ -1682,75 +1645,12 @@
         "query_name": "Journal of Business Venturing",
         "issn": "0883-9026",
         "resolved_name": "Journal of Business Venturing",
-        "issue_title": "Volume 42, Issue 2",
+        "issue_title": "Latest issue (Crossref)",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-business-venturing",
-        "matched_count": 6,
-        "total_in_issue": 9,
-        "papers": [
-          {
-            "title_en": "Commercial–technology fit: How markets condition venture entry",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106671",
-            "abstract_en": "Why can making an offering more commercially attractive make it harder to bring to market? Conversely, why can making an offering technologically compatible sometimes undermine its commercial appeal? Many entrepreneurs seek entry into markets whose commercial expectations and technological arrangements predate them. We develop commercial–technology fit (CTF) to explain why satisfying one set of entry requirements sometimes helps entrepreneurs satisfy the other, yet at other times makes doing so more difficult. Commercial logics vary in their relative emphasis on assurance (reliability and predictability) versus adaptability (flexibility and responsiveness), while technological architectures vary in their relative reliance on integration , where interoperability depends on coordination across interdependent components, versus modularity , where interoperability is largely specified through interfaces and standards. Crossing these dimensions reveals when commercial and technological requirements reinforce one another, when they conflict, and where compatibility work may help entrepreneurs reconcile them. CTF thereby shows that commercial and technological conditions of entry cannot be understood independently: the same entrepreneurial action can advance entry in one market system yet accomplish little—or even intensify the entry problem—in another. CTF thus shifts attention from how much entrepreneurs do to whether their actions take advantage of reinforcing requirements or reconcile conflicting ones.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Gradient judgment: Microfoundations and AI boundaries",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106684",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Digital transformation and entrepreneurial boundary formation: Evidence from foreign-partner sourcing in international new ventures",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106665",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Venture formalization in postcolonial states: The village as an informal institutional filter",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106666",
-            "abstract_en": "Venture formalization is widely promoted by governments as essential for economic development and resource access. Yet formalization efforts persistently fall short, particularly in postcolonial states, where formal institutions inherited from colonial administrations coexist with deeply rooted pre-colonial customary orders whose legitimacy often rivals that of the state. Through an embedded multiple-case study of 29 ventures across five rural villages in Mali, we investigate what role the village plays in shaping venture formalization within postcolonial states. We find that the village acts as an informal institutional filter that stands between formal state institutions and venture formality outcomes, and whose permeability is consistent with historically patterned colonial penetration. Institutionally homogeneous villages, where limited colonial penetration left cohesive customary orders intact, act as impermeable filters that render formal institutions counter-normative, making informality locally endorsed. Institutionally fragmented villages , shaped by deeper colonial penetration and weakened customary authority, act as permeable filters that render formal institutions locally legitimate, making formalization the locally endorsed option. Within each village type, this filtering effect is moderated by entrepreneurial alignment with the village's normative stance: aligned entrepreneurs reproduce the endorsed local pattern, while misaligned entrepreneurs deviate from it. This alignment is in turn shaped by entrepreneurs' growth aspirations , which orient them toward the state, driving formalization against the grain in homogeneous villages, and deeper formal engagement in fragmented ones. Our findings advance a theory of the village as an informal institutional filter, connecting colonial history and entrepreneurship to explain why formalization efforts produce systematically uneven outcomes within the same postcolonial state.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Accelerated entrepreneurship: Towards an algorithmic capabilities theory",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106681",
-            "abstract_en": "This paper develops Algorithmic Capabilities Theory (ACT) , an extension of Dynamic Capabilities Theory. ACT explains that capabilities are activated rather than accumulated and that they are enacted across a human–AI configuration rather than by human actors alone. Our central claim is that the linear, staged model of venture creation, in which capabilities must be accumulated before they can be deployed, no longer describes how a growing class of ventures is (or can be) formed because algorithmic systems allow capabilities to be accessed at the point of need rather than built in advance. We decompose venture creation stage by stage and show that AI currently produces efficiency gains across some stages of the process, but also structural change at four junctures: capability access at formation, the sequencing of internationalization, the unit of operational execution, and the adaptation cycle. We propose a framework of three algorithmic capabilities ( prediction, orchestration, and adaptation ) that operate through four mechanisms ( algorithmic convergence, global-first orientation, platformification, and cyborg teams ) and are conditioned by five moderators ( data quality and availability, algorithm sophistication, AI integration, feedback and learning mechanisms, and human absorptive capacity ). We set out the boundary conditions of the framework, the venture creation activities it explains, and a research agenda for testing it.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Even taxpayers benefit from subsidising credit-rationed entrepreneurs",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.jbusvent.2026.106669",
-            "abstract_en": "This paper asks whether taxpayers gain from subsidising loans to credit-rationed entrepreneurs. It shows that, when consumer demand is downward sloping, price reductions resulting from a lending subsidy more than compensate taxpayers for its financial cost, at least if the subsidy is not too large. This applies whether rationing is due to hidden types or hidden action, and whether it involves partial or full exclusion from the credit market. It cannot happen in regular competitive loan markets. The results extend to the non-pecuniary benefits of entrepreneurship and partially apply to redlining and credit scoring.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          }
-        ],
-        "error": null
+        "matched_count": 0,
+        "total_in_issue": 0,
+        "papers": [],
+        "error": "GET failed for https://api.crossref.org/journals: 400 Client Error: Bad Request for url: https://api.crossref.org/journals?query.title=Journal+of+Business+Venturing&rows=8"
       },
       {
         "name": "Technovation",
@@ -1760,8 +1660,18 @@
         "issue_title": "Published 2027-02",
         "issue_url": "https://www.sciencedirect.com/journal/technovation",
         "matched_count": 12,
-        "total_in_issue": 15,
+        "total_in_issue": 13,
         "papers": [
+          {
+            "title_en": "Not all multilateral coopetition is alike: Governance mechanisms in European aerospace innovation projects",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103812",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
           {
             "title_en": "Corrigendum to “Moving forward while swaying left and right: How to govern national innovation systems-catalysed innovation ecosystems?” [Technovation 153, (2026), 103539]",
             "title_zh": "",
@@ -1770,6 +1680,17 @@
             "abstract_zh": "",
             "matched_topics": [
               "企业创新"
+            ]
+          },
+          {
+            "title_en": "Fit over volume in open innovation: Anchored boundary spanning across intellectual property rights",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103819",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "创新药"
             ]
           },
           {
@@ -1846,6 +1767,16 @@
             ]
           },
           {
+            "title_en": "Can firms learn from setbacks? A study on firms' safety-related innovation following safety incidents",
+            "title_zh": "",
+            "url": "https://doi.org/10.1016/j.technovation.2026.103818",
+            "abstract_en": "",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
             "title_en": "Addressing Grand Challenges through Co-Creation: The Biodiversity-STI Policy Paradox across Nested Arenas",
             "title_zh": "",
             "url": "https://doi.org/10.1016/j.technovation.2026.103781",
@@ -1854,36 +1785,6 @@
             "matched_topics": [
               "企业创新",
               "创新药"
-            ]
-          },
-          {
-            "title_en": "Facilitator or inhibitor? The differential impact of state ownership on AI breakthrough and incremental innovation",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103806",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Post-digital entrepreneur: Rethinking human agency, cognition, and strategy in AI-augmented environments",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103805",
-            "abstract_en": "",
-            "abstract_zh": "",
-            "matched_topics": [
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Hybridity in action: Unpacking the tactics of implementation of innovation intermediaries",
-            "title_zh": "",
-            "url": "https://doi.org/10.1016/j.technovation.2026.103802",
-            "abstract_en": "We advance innovation management theory by introducing a process perspective on innovation intermediation that explains how intermediary organisations implement their functions to shape innovation ecosystems. Although prior research catalogues intermediary functions, it offers limited insight into the mechanisms through which this work is carried out. To address this gap, we draw on the tactics of implementation as an analytical lens and examine how implementation unfolds in practice through an in-depth qualitative case study of a smart city innovation intermediary. The examination is informed by 40 interviews and four years of participant observation. Our analysis shows that implementation is not a discrete, function-by-function activity but a tactically hybrid process. Intermediaries combine four interlinked forms of action: anticipatory sensing of ecosystem shifts, structured participation in collaborative processes, persuasive shaping of shared meanings, and soft orchestration. These tactics operate as a connected system that enables intermediaries to coordinate distributed innovation and influence ecosystem trajectories. The study contributes by conceptualising tactical hybridity as a core process through which innovation intermediaries exercise agency and shape innovation outcomes. For practitioners, the findings provide system-level guidance on managing innovation intermediation.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
             ]
           }
         ],
@@ -1894,16 +1795,16 @@
         "query_name": "Industrial and Corporate Change",
         "issn": "0960-6491",
         "resolved_name": "Industrial and Corporate Change",
-        "issue_title": "Volume 35, Issue 5",
+        "issue_title": "Volume 35, Issue 6",
         "issue_url": "https://academic.oup.com/icc",
-        "matched_count": 12,
+        "matched_count": 11,
         "total_in_issue": 12,
         "papers": [
           {
-            "title_en": "Integrated management for long-term performance improvement in complex systems",
+            "title_en": "Time to accelerate or slow down: how the German automotive industry copes with the entry of Chinese electric vehicles into the European market",
             "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag039",
-            "abstract_en": "Abstract Considerable research has emphasized the difficulty of achieving large-scale change and performance improvement in complex systems. Neither of two standard theoretical approaches—modularity theory and complex products and systems theory—have explained how management can drive sustained progress. We address this gap by examining how Varian Medical internalized a previously decentralized cancer radiation therapy ecosystem and over multiple decades upgraded patient outcomes and financial performance dramatically. From Varian’s experience, we derive a new innovation-driven hierarchical approach and contrast it with other approaches to complex systems integration.",
+            "url": "https://doi.org/10.1093/icc/dtag060",
+            "abstract_en": "Abstract Understanding the acceleration of global energy transitions requires closer attention to the role of international dynamics in socio-technical transitions. Pushed by technological advances in other countries, incumbent industries may be mobilized to speed up their strategic re-orientations. Drawing on recent insights from green industrial policy competition and global innovation systems, this research investigates how the German automotive industry perceives and responds to the entry of Chinese electric vehicles into Europe. Based on 24 in-depth interviews and secondary data sources, we find that German automotive actors acknowledge both the latecomer disadvantages and home market advantages in mobilizing different types of system resources. These resources shape their resulting business strategies and policy preferences. We find a complex picture that helps to explain tendencies to slow down the e-mobility transition in Germany, thereby contributing to emerging debates on the role of green industrial policy in accelerating net-zero transitions, particularly in the context of increasing geopolitical tensions.",
             "abstract_zh": "",
             "matched_topics": [
               "企业创新",
@@ -1911,10 +1812,30 @@
             ]
           },
           {
-            "title_en": "Government financial support and innovation in firms: additionality or crowding-out?",
+            "title_en": "Rethinking innovation policy: three interacting tensions and new governance challenges",
             "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag036",
-            "abstract_en": "Abstract A positive effect of government financial support on firm innovation can emerge through two different mechanisms: “additionality,” which is desirable, and “crowding-out,” which is inefficient. We attempt to disentangle these two mechanisms to understand which one likely drives empirical observations of a positive effect of government funding on firm innovation in a sample of Australian small and medium enterprises (SMEs). We use firms’ financial constraints as a moderator variable to assess which mechanism is likely to dominate on average. Our empirical analysis uses a 5-year (2011–2016) firm-level panel dataset from the Business Longitudinal Database (BLD) compiled by the Australian Bureau of Statistics (ABS), and an econometric approach that corrects for the endogeneity of both government funding and financial constraints, as well as unobserved firm heterogeneity and selection effects. Our analyses show a positive effect of government financial support on innovation. However, this effect is stronger among financially unconstrained firms than among their constrained counterparts, suggesting evidence more consistent, on average, with crowding-out or partial additionality than with full additionality.",
+            "url": "https://doi.org/10.1093/icc/dtag061",
+            "abstract_en": "Abstract Innovation policy has entered a qualitatively new phase. The simultaneous pressure of the twin digital and green transitions, intensifying geopolitical competition over strategic technologies, and persistent spatial unevenness in economic development confronts existing frameworks with challenges they were not designed to address individually nor in combination. This article argues that this simultaneity requires a reconceptualization of innovation policy around three constitutive tensions: between transformative ambition and micro-economic effects, between supply-side and demand-side orientations, and between the universality of policy design and the place-specificity of its effects. To map the governance challenges each tension poses, we develop three original analytical concepts: the directionality–accountability gap, policy-driven demand regimes, and contextualized directionality. We further show that these three tensions interact and amplify one another. The governance implication is a shift from optimizing to satisficing, accepting the costs of partial strategies and building in the capacity to develop remedies as unintended effects emerge. The article calls for integrated analytical frameworks spanning firm-level heterogeneity, demand-side dynamics, and spatial context.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "Business models for digital innovation intermediaries: evidence from the digital innovation hubs initiative",
+            "title_zh": "",
+            "url": "https://doi.org/10.1093/icc/dtag042",
+            "abstract_en": "Abstract Innovation intermediaries are increasingly mobilized in policy programs to support the adoption and diffusion of digital technologies. Yet we still have a limited understanding of how different types of organizations enact this role and which business models they adopt. Drawing on qualitative interviews with 20 (European) Digital Innovation Hubs in Italy, Spain, France, Germany, and the UK, we investigate how intermediaries create and deliver value in policy-driven digital transition initiatives. We identify four recurrent business model configurations that combine technology/sector, or territorial focus (value proposition) with centralized or decentralized governance (value delivery), each associated with specific organizational forms such as Research and Technology Organizations (RTOs), business associations, territorial development organizations, and technology and knowledge transfer networks. The study clarifies how organizational characteristics shape the enactment of digital intermediation and offers guidance for the design and targeting of future policy initiatives.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新"
+            ]
+          },
+          {
+            "title_en": "Digital economy policy and corporate sustainable development: evidence from China’s national big data comprehensive pilot zone",
+            "title_zh": "",
+            "url": "https://doi.org/10.1093/icc/dtag028",
+            "abstract_en": "Abstract Drawing on institutional theory and resource dependence theory, this paper examines how China’s National Big Data Comprehensive Pilot Zone (CBDPZ) policy influences corporate carbon performance and explores key moderating contingencies. Using a staggered difference-in-differences (DID) approach on panel data from Chinese A-share listed firms (2011–2023), we find that the CBDPZ policy significantly improves corporate carbon performance. Mechanism analysis reveals that the policy promotes carbon reduction through three pathways: digital transformation, green innovation, and human capital upgrading. Furthermore, we find these effects are amplified in firms led by environmentally aware executives and those receiving government environmental subsidies. Heterogeneity analysis indicates more pronounced effects among non-high-tech firms, state-owned firms, eastern-region firms, and those in high-regulation, high public-concern, or heavily polluting sectors. This study contributes to the literature by illuminating how non-environmental digital policies generate environmental co-benefits and offering empirical evidence for evaluating the sustainability implications of digital economy policies in emerging economies.",
             "abstract_zh": "",
             "matched_topics": [
               "企业创新",
@@ -1922,41 +1843,10 @@
             ]
           },
           {
-            "title_en": "Beyond the platform: the consumer platform and enterprise software divide in China and Europe",
+            "title_en": "Assessing the impact of public innovation support on SMEs productivity: the critical role of regional disparities",
             "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag025",
-            "abstract_en": "Abstract Despite an already abundant scholarly literature on digital capitalism, analyses have overlooked enterprise software and SaaS as a distinct business model, focusing overwhelmingly instead on consumer platforms. Using regression analysis on firms founded between 2000 and 2020, this article shows that while China’s digital economy is disproportionately oriented towards the consumer platforms, Europe’s is more heavily weighted toward enterprise software/SaaS. I argue that labor regimes, regulatory environments, and domestic market structures explain this divide. China’s flexible labor regime and permissive regulation are better suited for the platform business model, whereas Europe’s stronger protections support the stable inter-firm relationships enterprise software/SaaS requires. These differences have important distributional consequences: whereas consumer platform firms disrupt legacy industries and capture the benefits of digitization for themselves, enterprise software/SaaS firms diffuse those benefits to other industries by providing them with tools to digitize and compete.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "The direction of digital transformation: labor-saving versus time-saving trajectories in industrial dynamics",
-            "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag034",
-            "abstract_en": "Abstract The paper develops a theoretical framework with some skill heterogeneity to investigate the way the direction of process innovation, labor-saving versus time-saving, shapes the evolution of the industrial structure, firm dynamics, and macroeconomic performance in a digitally transforming economy. We find that labor-saving innovations deliver higher capital deepening but engender structural fragility. Conversely, when firms focus on time-saving innovations, the economy grows more slowly but exhibits greater resilience: lower downtime supports higher firm survival, reduces volatility, and sustains a more competitive and inclusive market structure. These dynamics are emphasized when labor shortage constrains production capacity. We also discuss the design of more targeted and effective innovation policies, capable of steering digital transformation in directions that are economically robust and socially inclusive.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Temporal dynamic effects of public innovation subsidies on firms’ significant innovation outcomes",
-            "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag027",
-            "abstract_en": "Abstract Longitudinal studies examining dynamic effects of research, development, and innovation (RDI) subsidies on firm-level outcomes—particularly their role in promoting significant innovations—remain limited. This has left policymakers at a disadvantage in coordinating complementary innovation policy instruments. Using a literature-based innovation output measure, we address these shortcomings by means of a nationally representative panel study of Finnish enterprises’ significant innovation outcomes observed over 22 years. Relative to confounding factors, we find that the average dynamic effects of RDI grant subsidies on companies’ probability to commercialize a significant innovation are modest but mostly positive, persisting, and dynamically increasing, peaking around five to eight years after first receiving a grant. Robustness tests, including results based on counts of granted patents, generally support the main findings of the study. Based on our empirical insights, we provide an economic interpretation of our results, suggesting that a consistent long-term innovation subsidy policy plays a meaningful role in advancing innovation output.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "The evolution of the nuclear industry in Korea: A dynamic model of sectoral innovation system perspective",
-            "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag030",
-            "abstract_en": "Abstract This article examines the evolution of the Korean nuclear industry from the dynamic sectoral innovation system perspective, which integrates the sectoral innovation system (SIS) perspective and industrial dynamics. We analyze the Korean nuclear sector and conclude that it has developed dynamically in three stages: Imitation, Specialization, and Stabilization. During the Imitation stage, key public innovation actors emerged to absorb imported technologies, although interactive learning among them remained limited. In the Specialization stage, enough actors emerged to facilitate close collaboration and begin accumulating technological capabilities. In the Stabilization stage, Korea implemented a competent nuclear SIS, producing sufficient interactive learning among actors and attaining world-level technological capabilities.",
+            "url": "https://doi.org/10.1093/icc/dtag022",
+            "abstract_en": "Abstract This study examines regional disparities in both the allocation and impact of a French financial innovation support program for SMEs, assessing its effects on firm-level Total Factor Productivity, labor productivity, and intangibles-to-assets ratio as indicators of firm efficiency and innovativeness. Using a quasi-experimental design, our analysis reveals that firms in the Paris region experience significantly greater benefits from innovation support compared to those in other regions. This disparity in policy effectiveness is strongly influenced by localization and urbanization economies, as well as substantial knowledge spillovers, which are more prevalent in highly agglomerated regions like Paris. These factors amplify the effectiveness of public support, suggesting that densely networked innovation ecosystems enhance firms’ ability to leverage public funding for productivity and innovation gains. Our findings underscore the importance of considering regional agglomeration effects in the design of innovation policies to address existing heterogeneity in policy impact.",
             "abstract_zh": "",
             "matched_topics": [
               "国际贸易",
@@ -1964,67 +1854,69 @@
             ]
           },
           {
-            "title_en": "Varieties of regional innovation systems around the world and catch-up by latecomers",
+            "title_en": "Tensions in transforming an innovation policy paradigm: contextual variation and reflexive governance",
             "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag029",
-            "abstract_en": "Abstract This study represents one of the first attempts to develop a global typology of regional innovation systems (RIS) across both advanced and catching-up economies, identifying distinct pathways for regional technological catch-up. Utilizing United States Patent and Trademark Office (USPTO) patent citation data from 33 regions worldwide over the period 2000–2017, we construct several RIS indicators, including intra-regional, inter-regional, and international knowledge sourcing, alongside domestic ownership of innovation. Through cluster analysis, we identify four primary RIS configurations and examine their relationship with economic performance: Group 1: large and mature RIS, characterized by long-cycle technology specialization and high domestic ownership; Group 2: mixed RIS, featuring long-cycle specialization but low domestic ownership; Group 3: strong catch-up RIS, defined by short-cycle technology specialization and high domestic ownership; Group 4: weak catch-up RIS, involving short-cycle specialization with low domestic ownership. While Groups 3 and 4 consist exclusively of emerging economies specializing in similar short-cycle technology sectors, they exhibit divergent levels of economic performance. Ultimately, the analysis identifies two empirically distinct catch-up trajectories: a “stronger” pathway driven by increasing domestic ownership and the localization of knowledge creation and a “weaker” pathway characterized by persistent dependence on foreign knowledge sources. Our findings suggest that domestic ownership and the emergence of large-scale enterprises are critical drivers of localized knowledge sourcing and sustained catch-up.",
+            "url": "https://doi.org/10.1093/icc/dtag023",
+            "abstract_en": "Abstract Dominant innovation policy paradigms are undergoing significant shifts as emerging sustainability objectives challenge traditional techno-economic approaches, necessitating reflection on the foundations of existing policies. However, translating such high-level ambitions into practice is complicated with tensions arising from different interpretations of policy goals and required interventions. We explore a paradigm shift in Finland, where sustainability goals have been introduced as major priorities in the national innovation policy, though the new paradigm is still in transition and not yet fully integrated across innovation contexts. We conduct a case study analyzing three distinct problem-solution constellations: the battery value chain, food packaging, and AI in public services. We analyze the underlying views of policy agendas and understandings of the innovation process and identify tensions arising from the conflict between the traditional innovation policy paradigm and the emerging sustainability-oriented one in each case. We develop reflexive questions that can guide innovation actors in resolving these tensions, enabling second-order policy learning. Our study contributes to the literature on the normative turn in innovation policy by showing how tensions during paradigm shifts, and the reflection they require, vary by context, highlighting the need for deliberate mechanisms to surface and address fundamental differences in innovation policy framings. This contextual variety also creates opportunities for cross-domain policy learning.",
             "abstract_zh": "",
             "matched_topics": [
-              "国际贸易",
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Quality- or/and category-based output control strategies for user-generated content platforms",
-            "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag026",
-            "abstract_en": "Abstract Digital platforms provide arenas in which autonomous participants produce and consume content, and the design of their governance constitutes a critical source of firm performance. This study focuses on output control strategies in user-generated content platforms and introduces a novel theoretical framework that goes beyond the traditional quality-based approach by incorporating category-based mechanisms. Specifically, we classify output control strategies along two domains—quality and category—and introduce a fourfold typology consisting of open, quality-based, category-based, and dual control strategies. Furthermore, we examine two boundary conditions—user composition and revenue models—and conduct an agent-based simulation to compare the relative effectiveness of each strategy. This study makes two theoretical contributions. First, by incorporating participants’ within-category preferences, we establish the theoretical validity of category-based control and refine the conventional open/closed governance dichotomy. Second, we demonstrate that dual control strategies can simultaneously pursue both participant numbers and utility, offering a new perspective of compatibility that challenges the traditional view of governance strategies as a trade-off between the two. Through these contributions, this research extends the theoretical scope of platform governance studies.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "国际贸易",
-              "创新药"
-            ]
-          },
-          {
-            "title_en": "Product and process innovation in the United States from 1980 to 2015 and over the firm’s life cycle",
-            "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag024",
-            "abstract_en": "Abstract This paper uses machine learning techniques to classify patent claims as product or process innovations and documents that the overall process share of innovation in the United States was on a secular decline from 1980 to 2015. The reallocation of patenting activity from the chemical to the computer & communication category explains much of the declining process share from 1980 to 2000. This paper rules out the rise of China as an explanation for the declining process share from 2000 to 2015. Instead, this paper finds evidence that a large contributor to the decline in the process share from 2000 to 2015 is patents in the semiconductor and electrical circuit topics becoming less process focused. This paper finds that the process share is low at the beginning of a firm’s product life cycle, peaks in the middle, before plateauing at an intermediate level at the end of the life cycle. Firm size is positively associated with the process share of innovation. These relationships between life cycle, size, and the process share of innovation are not present for alternative classifications of product and process patents.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "企业创新"
-            ]
-          },
-          {
-            "title_en": "Positioning firms along the capabilities ladder",
-            "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag021",
-            "abstract_en": "Abstract A major challenge for innovation scholars is the measurement of capabilities. We develop and apply a novel methodology for quantifying the capability development of firms, where capabilities are measured in terms of expenditures on specific activities. These activities can be sorted in a hierarchy of increasing difficulty, and firms can be sorted according to their positions on the capabilities ladder. Our nestedness algorithm, inspired by biology and network science, defines an activity as complex if it is performed by only a few firms at the upper rungs of the ladder. We analyze company annual reports of almost 45,000 Indian firms for the time period 2000–2020, and observe significant nestedness. Lower rungs of the capabilities ladder correspond to basic managerial and production activities. Mid-level rungs correspond to internationalization and acquiring absorptive capacity. Higher-level rungs are more related to Mergers & Acquisitions (M&A) and innovation. Information and Communication Technology (ICT) capabilities seem to have become more fundamental lower-level rungs on the capabilities ladder in recent years. There is a close relationship between size and capabilities for small firms, but this weakens for larger firms. Some heterogeneity is observed across industrial sectors and across regions. We find that capability ranking can explain future growth patterns and survival probability of firms, summing up in one number their future potential trajectories.",
-            "abstract_zh": "",
-            "matched_topics": [
-              "产业经济",
               "企业创新",
               "创新药"
             ]
           },
           {
-            "title_en": "Uncovering collaborative patterns and transition dynamics in R&amp;D projects: a longitudinal analysis of EU Framework Programmes",
+            "title_en": "Single Champions policy and corporate digital innovation: evidence from China",
             "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag016",
-            "abstract_en": "Abstract Policymakers have increasingly supported collaborative R&D, recognizing its role in enhancing the innovation performance and scientific reputation of organizations. This paper proposes a three-step procedure to examine collaborative patterns and participation dynamics over consecutive research programs by integrating Social Network Analysis and statistical methods. First, participants in R&D projects are ranked based on their centrality in the collaborative network. Second, transition probabilities between classes of centrality across consecutive programs are estimated. Third, the Markovian nature of collaborative patterns, which is controversial across methodological, theoretical, and empirical contributions, is tested. Using data from the first eight European Union Framework Programmes (EU FPs), we analyze the relationship between EU funding mechanisms and the micro-level behaviors of participants. Our findings provide an integrated understanding of co-evolving micro- and macro-level dynamics, reflected in the emergence of core–periphery structures, and emphasize the role of EU-funded projects in strengthening organizations’ popularity. However, these dynamics also highlight the risk of “oligopolistic” behaviors that may limit the European Research Area. Exogenous mechanisms, such as R&D policies and funding, emerge as crucial mechanisms in shaping participation dynamics and organizational positions, emphasizing the need to promote openness and democratization in research funding.",
+            "url": "https://doi.org/10.1093/icc/dtag020",
+            "abstract_en": "Abstract How to effectively stimulate enterprise digital innovation has long been a critical research question. This study posits that government industrial policy may serve as a key driver of such innovation. Focusing on enterprises recognized as “Single Champions” between 2014 and 2021, we employ a multi-period propensity score matching combined with difference-in-differences (PSM-DID) approach to empirically examine the impact of the Single Champions policy on corporate digital innovation. The findings reveal that being designated as a Single Champion exerts a significant positive incentive effect on firms’ digital innovation. Further analysis identifies market status and network centrality as important moderators that strengthen this relationship. This study contributes to the literature by demonstrating that government industrial policy can effectively incentivize and propel enterprise digital innovation.",
             "abstract_zh": "",
             "matched_topics": [
-              "企业创新"
+              "国际贸易",
+              "企业创新",
+              "创新药"
             ]
           },
           {
-            "title_en": "Circular platform orchestration in B2B markets: shaping competitive dynamics and collective industry benefits",
+            "title_en": "Industrial policy with conditionalities: a taxonomy and sample cases",
             "title_zh": "",
-            "url": "https://doi.org/10.1093/icc/dtag019",
-            "abstract_en": "Abstract Circular digital platforms can contribute to addressing the challenges of natural resource overexploitation and material waste accumulation. Circular digital platforms incorporate diverse, complementary, and even competitive actors; therefore, circular platform orchestration is a crucial phenomenon yet unstudied. This study examines the conditions of circular platform orchestration in diverse actor settings leading to collective industry benefits, and changes in competitive dynamics among industry actors. We utilize a multiple-case study on circular digital B2B platforms orchestrated by public and private actors in Finland, Italy, and Lithuania. The findings identify three orchestration conditions of B2B circular platforms: incentives and motivation to participate in the platform, control and operational rules, and homogeneity/heterogeneity of actors. The findings also show that these conditions manifest differently under private versus public orchestrators, with the former more motivated by economic goals and the latter more by public good goals; yet, with industry outcomes being relatively similar. Our study provides implications to the literature of circular economy business and platform orchestration by demonstrating how circular platforms help to ‘raise all boats’ in the industry while reconfiguring some competitive dynamics between primary and secondary markets.",
+            "url": "https://doi.org/10.1093/icc/dtaf063",
+            "abstract_en": "Abstract This paper looks at how industrial strategy can use conditionalities to make sure that public-private partnerships are goal-oriented with conditionalities that serve public purpose. Conditionality can be a key tool to shape markets and foster inclusive and sustainable economic growth. We develop a taxonomy to understand the range of conditionalities that governments and policymakers can consider when structuring calls for proposals, funding agreements, partnership contracts, tax incentives, regulatory frameworks, and other policies aimed at shaping the economy for the common good. The paper first provides an analytical framework for exploring the role that conditionality can play in modern industrial strategies. It then highlights a range of global case studies (lessons learned, both positive and negative) to explore the different dimensions of conditionalities and what they can achieve in practice.",
             "abstract_zh": "",
             "matched_topics": [
               "创新药"
+            ]
+          },
+          {
+            "title_en": "Toward an entrepreneurial state? A novel typology of government roles in venture capital",
+            "title_zh": "",
+            "url": "https://doi.org/10.1093/icc/dtag004",
+            "abstract_en": "Abstract Government intervention in venture capital markets is typically justified by “funding gaps” arising from market failures. However, recent policies do not neatly fit this logic, demonstrating more interventionist government roles that leverage venture capital to achieve broader societal goals, such as combating climate change and strengthening technological sovereignty. The current literature does not adequately capture these emerging government roles. Therefore, this paper adopts an abductive approach to explore legitimate government roles in venture capital markets. These roles are defined as coherent combinations of goals for venture capital policy, failures that justify government intervention, and associated policy means. Drawing on the innovation policy literature, which also identifies system failures, transformation failures, and technological sovereignty as legitimations for government intervention, along with insights from in-depth interviews with key actors in the Dutch venture capital market, the paper introduces a novel typology of four archetypal government roles: the laissez-faire government role, the nurturing government role, the conditioning government role, and the entrepreneurial government role. While each of these roles is endorsed by some respondents, the degree of endorsement varies. This typology encourages future studies on venture capital policy to adopt a more diversified understanding of government roles beyond the dominant market failure logic. Furthermore, innovation policy research should place greater emphasis on venture capital policy, especially within innovation policy mixes designed to achieve societal missions or strengthen technological sovereignty.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Do UK research and collaborations in R&amp;I promote economic prosperity and leveling-up? An analysis of UKRI funding between 2004 and 2021",
+            "title_zh": "",
+            "url": "https://doi.org/10.1093/icc/dtag007",
+            "abstract_en": "Abstract In this paper, we examine the extent to which public funding of research-related investments in the UK contributes to regional development and the fostering of regional convergence processes. This issue arises against the backdrop of the UK’s ‘Leveling Up’ agenda, in which there is an explicit mission to significantly increase the share of R&D public support in the regions outside of London and the Greater South East. Yet, whether such a policy is a realistic approach for driving regional development itself depends on how the impacts of publicly funded research play out across the economic development landscape. As such, our aim is to assess whether the funding logic and architecture over the last two decades has contributed to regional development and convergence or Leveling Up. To achieve this, we develop a novel multilevel structural equation modeling methodology applied to panel data constructed using social network analysis techniques. This novel methodology then enables us to uncover all the direct, indirect, and induced development effects operating both within and between regions, arising as a result of public funding. The analysis uses the UK Research and Innovation (UKRI) repository of funded projects between 2004 and May 2021, involving 25,122 projects and 44,406 participant firms and organizations, and accounting for approximately 32% of the total UK government-supported R&D over the period. The results from our analysis provide new evidence and insights into the regional development effects of different types of knowledge collaborations supported by publicly funded sources.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "企业创新",
+              "创新药"
+            ]
+          },
+          {
+            "title_en": "Demand regimes, innovation dynamics, and industrial leadership: a comparative analysis of wind turbine manufacturers in Europe",
+            "title_zh": "",
+            "url": "https://doi.org/10.1093/icc/dtaf064",
+            "abstract_en": "Abstract The paper advances a new framework to analyze how policy-driven changes in demand regimes trigger firm-level structural cycles of technological change and organizational reconfiguration, ultimately affecting industrial leadership. With a focus on renewable energy technologies, and Germany as a critical case, we study how the shift from feed-in tariffs to auctions triggered different industrial dynamics and strategic responses among key incumbents—Nordex, Enercon and Siemens-Gamesa. Demand-side industrial policy can have unintended effects, and the degree to which firms’ responses are aligned with changes in demand regimes has implications for their industrial leadership.",
+            "abstract_zh": "",
+            "matched_topics": [
+              "国际贸易",
+              "企业创新"
             ]
           }
         ],
@@ -2038,7 +1930,7 @@
         "issue_title": "Published 2027-01",
         "issue_url": "https://www.sciencedirect.com/journal/journal-of-health-economics",
         "matched_count": 1,
-        "total_in_issue": 7,
+        "total_in_issue": 9,
         "papers": [
           {
             "title_en": "Do pandemics change healthcare? Evidence from the Great Influenza",
